@@ -4,7 +4,7 @@ import * as Voz from "./voz.js";
 
 /* ============================ estado ============================ */
 const CHAVE = "arrais.v1", CHAVE_SESSAO = "arrais.sessao";
-const S = Object.assign({ stats: {}, fav: [], estudado: {}, hist: [], tema: "", ocultarRevisar: false, embaralhar: true, vozAuto: false, vozEspera: 6, vozVel: 1 }, ler(CHAVE));
+const S = Object.assign({ stats: {}, fav: [], estudado: {}, hist: [], tema: "", ocultarRevisar: false, embaralhar: true, vozAuto: false, vozEspera: 6, vozVel: 1, vozNome: "" }, ler(CHAVE));
 function ler(k) { try { return JSON.parse(localStorage.getItem(k) || "null") || {}; } catch { return {}; } }
 function salvar() { localStorage.setItem(CHAVE, JSON.stringify(S)); }
 let Q = [], QID = {}, CFG = {}, sessao = ler(CHAVE_SESSAO).itens ? ler(CHAVE_SESSAO) : null, ultimoResultado = null;
@@ -61,7 +61,9 @@ function dicaPara(q) {
 
 /* ============================ leitura em voz alta ============================ */
 Voz.cfg.vel = S.vozVel || 1;
-let navLeitor = false;
+Voz.cfg.nome = S.vozNome || "";
+let navLeitor = false, painelVoz = false;
+Voz.aoMudarVozes(() => { if (leitor.tipo && painelVoz) pintarPlayer(); });
 const leitor = { tipo: null, pausado: false, titulo: "", chave: null, retomar: null, proximo: null, anterior: null };
 const player = document.createElement("div"); player.id = "player"; player.hidden = true; document.body.append(player);
 function pintarPlayer() {
@@ -72,7 +74,12 @@ function pintarPlayer() {
     <button data-pl="pp" aria-label="${leitor.pausado ? "Continuar" : "Pausar"}">${leitor.pausado ? "▶" : "⏸"}</button>
     ${leitor.proximo ? `<button data-pl="prox" aria-label="Avançar">⏭</button>` : ""}
     <select data-pl="vel" aria-label="Velocidade da voz">${[0.8, 1, 1.2, 1.4, 1.7].map((v) => `<option value="${v}" ${v == Voz.cfg.vel ? "selected" : ""}>${String(v).replace(".", ",")}×</option>`).join("")}</select>
-    <button data-pl="stop" aria-label="Parar leitura">⏹</button>`;
+    <button data-pl="voz" aria-label="Escolher a voz" title="Escolher a voz" class="${painelVoz ? "on" : ""}">🗣</button>
+    <button data-pl="stop" aria-label="Parar leitura">⏹</button>
+    ${painelVoz ? painelVozHTML() : ""}`;
+  player.querySelector('[data-pl=voz]').onclick = () => { painelVoz = !painelVoz; pintarPlayer(); };
+  const sv = player.querySelector("#plVoz");
+  if (sv) sv.onchange = () => { Voz.cfg.nome = S.vozNome = sv.value; salvar(); Voz.calar(); leitor.pausado = false; pintarPlayer(); leitor.retomar?.(); };
   player.querySelector('[data-pl=pp]').onclick = () => { if (leitor.pausado) { leitor.pausado = false; pintarPlayer(); leitor.retomar?.(); } else { Voz.calar(); leitor.pausado = true; pintarPlayer(); } };
   player.querySelector('[data-pl=stop]').onclick = () => pararLeitor(true);
   const a = player.querySelector('[data-pl=ant]'), pr = player.querySelector('[data-pl=prox]');
@@ -80,11 +87,21 @@ function pintarPlayer() {
   if (pr) pr.onclick = () => { leitor.pausado = false; leitor.proximo(); };
   player.querySelector('[data-pl=vel]').onchange = (e) => { Voz.cfg.vel = S.vozVel = +e.target.value; salvar(); if (!leitor.pausado) leitor.retomar?.(); };
 }
+function painelVozHTML() {
+  const vs = Voz.vozes(), atual = Voz.nomeVoz(), temNatural = vs.some(Voz.natural);
+  const nome = (v) => v.name.replace(/^(Microsoft|Google)\s+/, "").replace(/\s*[-–]\s*Portuguese.*$/i, "").replace(/\s*\(Brazil\)|\s*Portuguese \(Brazil\)/i, "");
+  return `<div class="pl-vozes" role="dialog" aria-label="Escolher a voz">
+    <label for="plVoz"><b>Voz da leitura</b></label>
+    <select id="plVoz">${vs.map((v) => `<option value="${esc(v.name)}" ${v.name === atual ? "selected" : ""}>${Voz.natural(v) ? "★ " : ""}${esc(nome(v))}${/br/i.test(v.lang) ? "" : " (Portugal)"}</option>`).join("") || `<option>Nenhuma voz em português</option>`}</select>
+    <small>${temNatural ? "★ = voz natural (neural), a mais agradável de ouvir."
+      : "Este navegador só tem vozes simples. Para uma voz bem mais natural, abra o site no <b>Microsoft Edge</b> (vozes Francisca, Thalita e Antonio) ou no <b>Google Chrome</b>. No celular, use o Chrome ou o Safari."}</small>
+  </div>`;
+}
 function iniciarLeitor(tipo, titulo, f) { Voz.calar(); Object.assign(leitor, { tipo, titulo, pausado: false, retomar: null, proximo: null, anterior: null }, f); pintarPlayer(); }
 function pararLeitor(peloUsuario) {
   Voz.calar(); if (!leitor.tipo) return;
   const eraQuiz = leitor.tipo === "quiz-auto";
-  Object.assign(leitor, { tipo: null, chave: null, pausado: false }); pintarPlayer();
+  Object.assign(leitor, { tipo: null, chave: null, pausado: false }); painelVoz = false; pintarPlayer();
   $$(".lendo").forEach((e) => e.classList.remove("lendo")); $("#contagem")?.remove();
   if (eraQuiz && peloUsuario && sessao) { sessao.auto = false; salvarSessao(); toast("Modo automático desligado"); if (location.hash === "#/quiz") quiz(); }
 }
@@ -132,7 +149,7 @@ async function lerEnunciado(q, it) {
   if (!(await Voz.falar(`Questão ${sessao.i + 1}. ${q.enunciado}`))) return false;
   for (let j = 0; j < it.ordem.length; j++) {
     const b = $$(".alt")[j]; $$(".alt.lendo").forEach((e) => e.classList.remove("lendo")); b?.classList.add("lendo");
-    if (!(await Voz.falar(`${"ABCDE"[j]}: ${q.alternativas[it.ordem[j]]}.`))) return false;
+    if (!(await Voz.falar(`Letra ${"ABCDE"[j]}. ${q.alternativas[it.ordem[j]]}.`))) return false;
   }
   $$(".alt.lendo").forEach((e) => e.classList.remove("lendo"));
   return true;

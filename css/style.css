@@ -257,6 +257,10 @@ details.card > summary { cursor: pointer; font-weight: 600; }
 #player button, #player select { background: var(--azul2); color: #fff; border: 0; border-radius: 99px; min-width: 38px; height: 38px; font-size: 1rem; cursor: pointer; }
 #player select { padding: 0 6px; font-size: .85rem; }
 #player button:hover { background: var(--azul3); }
+#player button.on { background: var(--laranja); }
+#player .pl-vozes { position: absolute; bottom: calc(100% + 10px); right: 0; width: min(340px, calc(100vw - 20px)); background: var(--card); color: var(--tx); border-radius: 14px; padding: 12px 14px; box-shadow: 0 8px 28px rgba(0,0,0,.35); display: grid; gap: 8px; }
+#player .pl-vozes select { width: 100%; background: var(--bg); color: inherit; border: 1px solid var(--borda); border-radius: 10px; height: 40px; font-size: .95rem; }
+#player .pl-vozes small { font-size: .8rem; line-height: 1.35; opacity: .85; }
 #player .pl-ic.falando { animation: pulsa 1s infinite alternate; }
 @keyframes pulsa { from { opacity: .45; } to { opacity: 1; } }
 @media (max-width: 700px) { #player { bottom: 78px; } #player .pl-tit { max-width: 30vw; } }
