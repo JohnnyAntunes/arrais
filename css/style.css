@@ -203,6 +203,7 @@ input[type=range] { width: 100%; accent-color: var(--laranja); }
 .timer { font-family: ui-monospace, monospace; font-weight: 700; font-size: 1.1rem; background: var(--casco); padding: 6px 12px; border-radius: 10px; }
 .timer.pouco { background: var(--err-bg); color: var(--err); }
 .q-enun { font-size: 1.15rem; font-weight: 600; margin: 6px 0 16px; }
+.q-fig { display: block; margin: -6px 0 14px; border: 1px solid var(--borda, #ccc); border-radius: 8px; background: #fff; }
 .alts { display: grid; gap: 10px; }
 .alt { display: grid; grid-template-columns: 38px 1fr; gap: 12px; align-items: center; text-align: left; width: 100%; background: var(--card); border: 2px solid var(--borda); border-radius: 12px; padding: 12px; cursor: pointer; font: inherit; color: inherit; transition: .12s; }
 .alt:hover:not([disabled]) { border-color: var(--azul3); }

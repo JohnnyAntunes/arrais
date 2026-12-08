@@ -43,7 +43,7 @@ export const CURSO = [
     dicas: [],
   },
   {
-    id: "marinharia", tema: "marinharia", titulo: "Embarcação e Marinharia", resumo: "Partes do barco, medidas, leme, cabos de amarração, atracação e fundeio.",
+    id: "marinharia", tema: "marinharia", titulo: "Embarcação e Marinharia", resumo: "Partes do barco, leme e hélice, estabilidade, nós e voltas, atracação, fundeio, preparação para sair e noções de vela.",
     secoes: [
       { t: "Direções a bordo", html: `
         <div class="fig">${svgBarcoDirecoes()}</div>
@@ -64,11 +64,15 @@ export const CURSO = [
       { t: "Leme, hélice e governo", html: `
         <p>O <b>leme</b> fica na popa e tem três partes: <b>madre</b> (o eixo), <b>cana</b> (a alavanca) e <b>porta</b> (a chapa dentro d'água).</p>
         <p>Com o barco andando para vante, leme a boreste faz a proa ir para boreste. Um hélice de passo à direita, dando atrás, puxa a popa para bombordo e a proa vai para <b>boreste</b>, lentamente.</p>
-        <p><b>Curva de giro</b> é a trajetória que o barco faz com o leme todo para um bordo.</p>`,
+        <p><b>Curva de giro</b> é a trajetória que o barco faz com o leme todo para um bordo.</p>
+        <ul><li>O <b>leme</b> (de metal ou madeira) dá a direção e mantém o rumo. O <b>hélice</b> tem pás e, girando no eixo ligado ao motor, empurra a água para ré e o barco para vante.</li>
+        <li>Mudam a manobra: o tipo e o número de lemes e hélices, o vento, a corrente, o calado e a forma do casco. A <b>temperatura da água</b> não muda.</li>
+        <li><b>Efeito do hélice</b> (regra das provas): hélice de passo à direita (gira no sentido <b>horário</b>), com o leme a meio, faz a proa cair <b>para boreste, lentamente</b>. Passo à esquerda (<b>anti-horário</b>): para <b>bombordo</b>, lentamente.</li>
+        <li><b>Dois hélices</b>: um adiante e o outro atrás fazem o barco girar quase no lugar, com a proa indo para o bordo do hélice que dá atrás. Para atracar, aproxime-se num ângulo de <b>10° a 20°</b> com o cais, devagar.</li></ul>`,
         lembre: "Leme = Madre, Cana e Porta. Haste, cepo e anete são partes da ÂNCORA: é a pegadinha." },
       { t: "Estabilidade", html: `
         <p>O peso deve ficar <b>baixo, preso e bem distribuído</b>. Peso alto ou solto deixa o barco instável.</p>
-        <ul><li><b>Balanço</b>: o barco oscila de um bordo para o outro. <b>Caturro</b> (ou arfagem): a proa e a popa sobem e descem.</li>
+        <ul><li><b>Balanço</b>: o barco oscila de um bordo para o outro. <b>Caturro</b> (arfagem ou cabeceio): a proa e a popa sobem e descem.</li>
         <li><b>Abicado</b>: muito peso na proa (o "bico" afunda).</li><li><b>Derrabado</b>: muito peso na popa (o "rabo" afunda).</li>
         <li>No mau tempo, a pior condição é o <b>mar de través</b>. Para vencer a onda, <b>acelere na subida e alivie antes da descida</b>. Para enfrentar ondas de proa ("capear"), recebê-las a uns 45° da proa.</li>
         <li><b>Banda</b>: o barco inclinado para um bordo. <b>Adriçado</b>: sem inclinação lateral. Divida os pesos entre os bordos.</li>
@@ -80,6 +84,23 @@ export const CURSO = [
         <li><b>Efeito de superfície livre</b>: tanque pela metade, o líquido corre para o bordo que abaixou e aumenta a inclinação. Mantenha os tanques cheios ou vazios.</li>
         <li>Ao <b>tirar peso</b> de bordo, o calado diminui e a borda livre aumenta.</li></ul>`,
         lembre: "Abicado = bico (proa) pesado. Derrabado = rabo (popa) pesado. Peso alto ou tanque pela metade = barco que vira." },
+      { t: "Preparação para navegar", html: `
+        <ul><li><b>Previsão do tempo</b>: consulte antes de sair, no app <b>Boletim ao Mar</b> da Marinha ou nos sites da DHN (<b>dhn.mar.mil.br</b>) e do <b>CPTEC/INPE</b>. Com aviso de mau tempo ou frente fria chegando, não saia.</li>
+        <li><b>Combustível</b>: use a <b>regra dos terços</b>: 1/3 para ir, 1/3 para voltar e 1/3 de reserva. Confira também óleo, água de refrigeração, bateria e bomba de porão.</li>
+        <li><b>Segurança</b>: coletes para todos, boia circular, extintores, luzes de navegação, VHF, âncora com amarra, pirotécnicos (se exigidos), caixa de primeiros socorros e lanterna.</li>
+        <li><b>Gêneros e água</b>: leve água potável e comida para a viagem e uma folga para imprevistos.</li>
+        <li><b>Lotação e pesos</b>: nunca exceda a lotação nem afunde a marca do limite de carga. Distribua as pessoas e os pesos entre os bordos, embaixo.</li>
+        <li><b>Plano de navegação</b>: a rota, os horários de saída e de chegada, os pontos de abrigo e a autonomia. Deixe uma cópia com alguém em terra (marina ou clube) e faça o <b>aviso de saída</b>, que pode ser feito pelo app NAVSEG.</li>
+        <li>Antes de dar a partida, <b>ventile o compartimento do motor</b>.</li></ul>`,
+        lembre: "Combustível em terços: ida, volta e reserva. Tempo ruim ou frente fria chegando: fique no cais." },
+      { t: "Noções de vela", html: `
+        <ul><li><b>Barlavento</b>: o lado de onde vem o vento. <b>Sotavento</b>: o lado para onde ele vai.</li>
+        <li>Partes: <b>mastro</b>, <b>retranca</b> (a vara horizontal presa ao pé da vela grande), <b>vela grande</b> (atrás do mastro), <b>buja</b> ou genoa (à frente do mastro), <b>quilha ou bolina</b> (a lâmina sob o casco que evita que o barco escorregue de lado e dá estabilidade) e o leme ou a cana do leme.</li>
+        <li><b>Orçar</b>: aproximar a proa da direção do vento. <b>Arribar</b>: afastar a proa do vento.</li>
+        <li>Rumos em relação ao vento: <b>contravento</b> (ninguém veleja de frente para o vento), <b>bolina</b> (o mais perto possível do vento, uns 45°), <b>través</b> (vento de lado), <b>largo</b> e <b>popa</b> (vento por trás).</li>
+        <li><b>Cambar</b> (ou virar por davante): mudar de bordo passando a proa pelo vento. <b>Jaibe</b> (ou virar em roda): mudar de bordo passando a popa pelo vento, que faz a retranca atravessar de repente. Abaixe a cabeça!</li>
+        <li>Veleiro com o motor ligado conta como barco a motor no RIPEAM.</li></ul>`,
+        lembre: "Orçar = a proa vai para o vento. Arribar = a proa sai do vento." },
       { t: "Cabos de amarração (espias)", html: `
         <div class="fig">${svgEspias()}</div>
         <ul><li><b>Lançantes</b>: saem das pontas e vão para longe. O de proa vai para vante, o de popa para ré.</li>
@@ -87,9 +108,24 @@ export const CURSO = [
         <li><b>Través</b> (travessa): perpendicular ao cais. Impede o barco de se afastar.</li></ul>
         <p>Onde a <b>amplitude da maré</b> é grande, alguém precisa ajustar as espias, porque o barco sobe e desce.</p>`,
         lembre: "Os 3 cabos principais: lançantes, springs e través. O través ATRAVESSA reto até o cais." },
+      { t: "Nós e voltas", html: `
+        <p>No cabo, o <b>chicote</b> é a ponta, o <b>seio</b> é a parte curva do meio e o <b>firme</b> é a parte que trabalha (o resto do cabo).</p>
+        <ul><li><b>Lais de guia</b>: faz uma <b>alça fixa</b>, que não corre nem aperta. É o nó do salvamento: passe a alça pelo corpo da pessoa. Desata fácil depois de usado.</li>
+        <li><b>Volta do fiel</b>: dois cotes, um dado contra o outro, com os chicotes saindo em sentidos contrários. Prende o cabo num mastro, poste, malagueta ou cunho, e é usada para pendurar as defensas.</li>
+        <li><b>Nó direito</b>: emenda dois cabos da <b>mesma bitola</b> (espessura).</li>
+        <li><b>Nó de escota</b>: emenda cabos de <b>bitolas diferentes</b>.</li>
+        <li><b>Volta redonda com dois cotes</b>: amarra o cabo numa argola, boia ou poste. Aguenta bem e se solta mesmo sob tensão.</li>
+        <li><b>Nó de oito</b>: faz um "batente" no chicote para o cabo não escapar do moitão ou do olhal.</li>
+        <li><b>Volta de cunho</b>: prende a espia no cunho do barco ou do cais, em forma de 8, terminando com uma volta trincada.</li>
+        <li><b>Catau</b>: encurta um cabo sem cortá-lo.</li></ul>`,
+        lembre: "Lais de guia = alça que não corre (salvamento). Volta do fiel = prender em poste. Nó direito = mesma bitola. Escota = bitolas diferentes." },
       { t: "Atracar e desatracar", html: `
         <ul><li>A regra geral é aproximar do cais num ângulo de uns <b>45°</b>, com pouca velocidade.</li>
         <li><b>Atracar contra a corrente</b> (ou contra o vento): ela funciona como freio e dá mais controle. Passe um cabo para vante e outro para ré.</li>
+        <li><b>Vento ou corrente empurrando para o cais</b> (aproximação a <b>barlavento</b> do cais): chegue <b>paralelo ao cais, com pouco seguimento</b>, e deixe o vento encostar o barco.</li>
+        <li><b>Vento ou corrente afastando do cais</b> (aproximação a <b>sotavento</b>): chegue num ângulo de uns <b>45°</b>, passe logo o cabo de proa e use leme e máquina para trazer a popa.</li>
+        <li><b>Vento ou corrente paralelos ao cais</b>: aproxime-se <b>contra eles</b>, num ângulo agudo (fechado) com o cais.</li>
+        <li><b>Pegar uma boia</b> de amarração: aproxime-se contra o vento ou a corrente que predominar, com <b>pouco seguimento</b>.</li>
         <li><b>Desatracar sem vento e sem corrente</b>: com o <b>leme contrário ao cais</b> e a máquina <b>devagar adiante</b>, largue todas as espias, <b>menos a de ré que diz para vante</b> (o spring de popa). Ela segura a popa enquanto a proa se abre.</li>
         <li><b>Desatracar com vento e corrente pela proa</b>: largue todas as espias, <b>menos a que diz para vante, na popa</b> (o spring de popa), com o <b>leme contrário ao cais</b>. A corrente empurra o barco para ré, o cabo segura a popa e a proa se abre sozinha. Depois, largue o spring e saia devagar.</li>
         <li><b>Com vento e corrente pela popa</b>, é o contrário: fica a espia <b>que diz para ré, na proa</b> (o spring de proa), com o leme <b>na direção do cais</b>. A popa se abre e você sai de ré.</li></ul>`,
@@ -101,6 +137,10 @@ export const CURSO = [
         <li><b>Garrar</b>: o barco arrasta a âncora pelo fundo.</li>
         <li><b>Suspender</b>: arrancar a âncora e sair do fundeio, com o barco sobre ela e a amarra na vertical ("a pique").</li>
         <li>O peso e o tamanho da âncora dependem do <b>deslocamento e do tamanho</b> do barco. Evite fundear em área exposta a ventos e correntes fortes.</li>
+        <li><b>Bom fundeadouro</b>: abrigado de ventos, correntes e ondas, com profundidade adequada, fundo de boa tença e <b>espaço para o barco girar</b> em volta da âncora. Evite lugares onde o giro fica limitado.</li>
+        <li><b>Como fundear</b>: aproe ao vento ou à corrente que predominar ("afilar-se"), pare o barco, dê atrás e <b>largue a âncora quando ele começar a cair a ré</b>. Barco com estrutura alta no convés aproa ao vento.</li>
+        <li>Com risco de mau tempo ou fundeio demorado, largue amarra de <b>5 vezes a profundidade</b>.</li>
+        <li><b>Boia de arinque</b>: fica presa à âncora por um cabo e marca o lugar onde ela está no fundo, o que ajuda a soltá-la se ela prender. A Danforth unha mal em <b>areia dura</b>.</li>
         <li>Tipos de âncora: <b>Danforth</b> (a mais comum no esporte e recreio), Bruce, arado, <b>garateia</b> e fateixa (várias unhas, para fundo de pedra), cogumelo (para poitas). <b>Ancorote</b> é uma âncora pequena, para fundeio rápido ou auxiliar.</li>
         <li><b>Âncora flutuante</b> (drogue): não fundeia. Fica na água para <b>reduzir a deriva</b>, como nas balsas salva-vidas.</li>
         <li><b>Amarra</b>: a corrente ou o cabo que liga a âncora ao paiol da amarra ou ao convés.</li></ul>`,
@@ -165,6 +205,8 @@ export const CURSO = [
         <p>Atenção: o <b>veleiro com motor ligado</b> conta como barco a motor. Na <b>ultrapassagem</b>, a ordem não vale: quem alcança manobra.</p>
         <p><b>Quem tem preferência</b> mantém rumo e velocidade. Pode manobrar se a outra não estiver manobrando como deveria, e <b>deve</b> manobrar se a colisão não puder mais ser evitada só pela outra.</p>
         <p><b>Canal estreito</b>: navegue perto da margem do seu boreste. Barco com menos de 20 m não deve atrapalhar quem só pode navegar dentro do canal.</p>
+        <p><b>Nos rios</b>: quem <b>desce</b> (a favor da corrente) tem preferência e pode ficar no meio do rio. Quem <b>sobe</b> (contra a corrente) vai para perto da margem do seu boreste.</p>
+        <p>Toda manobra deve ser <b>franca, positiva e feita com antecedência</b>, para a outra embarcação perceber logo. Para cruzar uma via de tráfego, faça-o <b>na perpendicular</b>. O <b>holofote</b> pode iluminar as curvas de rios estreitos à noite, sem ofuscar os outros barcos.</p>
         <p><b>Visibilidade restrita</b> (nevoeiro): <b>não há preferência</b>. Reduza a velocidade, faça os sinais sonoros e manobre cedo, sem esperar a manobra da outra.</p>`,
         lembre: "\"Só Com Paciência Você Manobra\": Sem governo › Capacidade restrita › Pesca › Vela › Motor." },
       { t: "Luzes de navegação", html: `
@@ -182,7 +224,13 @@ export const CURSO = [
         <tr><td>Sem governo</td><td>2 encarnadas</td><td>2 esferas</td></tr>
         <tr><td>Manobra restrita</td><td>encarnada, branca, encarnada</td><td>esfera, losango, esfera</td></tr>
         <tr><td>Restrita pelo calado</td><td>3 encarnadas</td><td>cilindro</td></tr>
-        <tr><td>Encalhada</td><td>2 encarnadas + luzes de fundeio</td><td>3 esferas</td></tr></table>`,
+        <tr><td>Encalhada</td><td>2 encarnadas + luzes de fundeio</td><td>3 esferas</td></tr></table>
+        <ul><li><b>3 luzes verdes em triângulo</b> (ou 3 esferas de dia): <b>caça-minas</b>. Fique a mais de 1.000 m.</li>
+        <li><b>Luz encarnada no tope</b> do mastro de um navio (de dia, a bandeira "B"): carrega <b>carga perigosa</b>. Mantenha distância.</li>
+        <li><b>Luz amarela intermitente</b>: embarcação de <b>colchão de ar</b> (aerobarco), que navega em <b>grande velocidade</b>.</li>
+        <li><b>Rebocando</b> com reboque de mais de 200 m: <b>3 luzes brancas</b> de mastro em linha vertical (de dia, um losango preto).</li>
+        <li>Barco miúdo (menos de 7 m), a remo ou a vela, fundeado fora de canais, fundeadouros e rotas, é dispensado de luzes e marcas de fundeio.</li></ul>
+        <p><b>Sinais de perigo</b> (pedido de socorro): foguetes ou granadas com <b>estrelas encarnadas</b>, <b>fumaça laranja</b>, <b>som contínuo</b> de apito ou buzina, chamas a bordo, "SOS" por luz ou som, MAYDAY no rádio e o movimento de <b>subir e baixar os braços</b> estendidos. Um balão preto <b>não</b> é sinal de perigo: indica barco fundeado.</p>`,
         lembre: "Conte as esferas: 1 fundeada, 2 sem governo, 3 encalhada. As marcas do RIPEAM são SEMPRE pretas." },
       { t: "Sinais sonoros", html: `
         <div class="widget" data-widget="apitos"></div>
@@ -239,7 +287,11 @@ export const CURSO = [
     secoes: [
       { t: "O sistema", html: `
         <p><b>Balizamento</b> é o conjunto de boias, pilares e balizas que indica um caminho, perigos ou limites. Cada sinal se reconhece pela <b>cor</b>, pela <b>forma e marca de tope</b> e, à noite, pela <b>luz</b>.</p>
-        <p>O Brasil usa o sistema <b>IALA B</b> (B de Brasil). A <b>direção convencional</b> é <b>vindo do mar para o porto</b>; nos rios, subindo o rio.</p>`,
+        <p>O Brasil usa o sistema <b>IALA B</b> (B de Brasil). A <b>direção convencional</b> é <b>vindo do mar para o porto</b>; nos rios, subindo o rio.</p>
+        <ul><li>As boias podem ser <b>cegas</b> (sem luz) ou <b>luminosas</b>. À noite, cada sinal se reconhece pela <b>cor e pelo ritmo</b> da luz.</li>
+        <li>O <b>RACON</b> é um aparelho que, quando atingido pelo radar, mostra um sinal na tela do radar e facilita a identificação do sinal.</li>
+        <li>Um <b>perigo novo</b>, ainda não registrado nas cartas, é balizado <b>em dobro</b>: com dois sinais iguais.</li>
+        <li>O balizamento é uma <b>orientação para navegar com segurança</b>: indica perigos naturais, limites dos canais, cascos afundados e perigos novos.</li></ul>`,
         lembre: "IALA B = Brasil." },
       { t: "Sinais laterais", html: `
         <div class="boias" data-widget="boias" data-tipos="be,bb,prefbe,prefbb"></div>
@@ -309,7 +361,7 @@ export const CURSO = [
     ],
   },
   {
-    id: "navegacao", tema: "navegacao", titulo: "Navegação, Meteorologia, Marés e Rádio", resumo: "Milha e nó, cartas náuticas, previsão do tempo, marés, VHF e bandeiras.",
+    id: "navegacao", tema: "navegacao", titulo: "Navegação, Meteorologia, Marés e Rádio", resumo: "Milha e nó, trabalho na carta náutica, previsão do tempo, marés, VHF e bandeiras.",
     secoes: [
       { t: "Unidades e cartas náuticas", html: `
         <ul><li><b>Milha náutica</b> = <b>1.852 m</b> (distância). <b>Nó</b> = 1 milha por hora (velocidade).</li>
@@ -318,6 +370,16 @@ export const CURSO = [
         <li><b>Navegação estimada</b>: calcular a posição a partir do rumo, da velocidade e do tempo navegado.</li>
         <li>Instrumentos: <b>agulha magnética</b> (bússola) dá o rumo; <b>GPS</b> dá a posição por satélite (os sistemas de satélites, chamados <b>GNSS</b>, são o GPS dos EUA, o GLONASS da Rússia, o Galileo europeu, que é o único civil, e o BeiDou da China); <b>ecobatímetro</b> mede a profundidade; <b>odômetro</b> mede a distância navegada; <b>tacômetro</b> mede as rotações do motor; <b>anemômetro</b> mede a velocidade do vento.</li></ul>`,
         lembre: "Milha = distância (1852 m). Nó = velocidade." },
+      { t: "Trabalhando na carta náutica", html: `
+        <ul><li><b>Paralelos</b>: as linhas horizontais (paralelas ao equador). A <b>latitude</b> se lê nas <b>escalas laterais</b>: do paralelo mais próximo, tire a distância até o ponto com o compasso e leve-a à escala lateral.</li>
+        <li><b>Meridianos</b>: as linhas verticais. A <b>longitude</b> se lê nas escalas <b>de cima e de baixo</b>, a partir do meridiano mais próximo.</li>
+        <li>A <b>distância</b> se mede com o <b>compasso de navegação</b>, sempre na escala de latitudes, em <b>milhas náuticas</b>. O <b>rumo</b> se traça com a <b>régua paralela</b>, transportada até a <b>rosa dos ventos</b>. Os rumos vão de 000° a 360°.</li>
+        <li><b>Escala</b> 1:3.000 quer dizer que a carta reduz o trecho real 3.000 vezes. Carta de <b>grande escala</b> (denominador pequeno) mostra uma área pequena com mais detalhes: é a usada em portos, rios e águas interiores.</li>
+        <li>As <b>profundidades</b> estão em metros e décimos. Coloque a carta com o <b>título de frente</b> para você.</li>
+        <li><b>Declinação magnética</b>: a diferença entre o norte verdadeiro e o magnético, escrita dentro da rosa dos ventos com o ano e o <b>aumento anual</b>. Multiplique o aumento anual pelos anos passados desde a edição da carta para corrigir a declinação.</li>
+        <li><b>Desvio</b>: o erro da própria agulha, causado por ferros e eletrônicos de bordo. Rumo da agulha + desvio + declinação = <b>rumo verdadeiro</b>.</li>
+        <li>A convenção <b>SOLAS</b> obriga os navios a ter cartas, lista de faróis e demais publicações náuticas.</li></ul>`,
+        lembre: "Latitude nos lados, longitude em cima e embaixo. Distância SEMPRE na escala de latitudes. Grande escala = grande detalhe." },
       { t: "Meteorologia", html: `
         <ul><li>Consulte a <b>previsão do tempo antes de sair</b>. Se for ruim, não saia.</li>
         <li>O <b>Sol</b> é o grande motor dos fenômenos meteorológicos. O ângulo de incidência dele define as estações.</li>
@@ -343,12 +405,17 @@ export const CURSO = [
       { t: "Marés", html: `
         <ul><li>A maré é causada principalmente pela <b>Lua</b>. Em geral há 2 <b>preamares</b> (cheias) e 2 <b>baixa-mares</b> por dia.</li>
         <li><b>Amplitude</b>: a diferença entre a preamar e a baixa-mar. É máxima na lua nova e na cheia (<b>sizígia</b>) e mínima nos quartos (<b>quadratura</b>).</li>
-        <li>As horas e as alturas estão na <b>Tábua de Marés</b>.</li></ul>`,
+        <li>As horas e as alturas estão na <b>Tábua de Marés</b> (publicada pela DHN), para cada porto e cada dia do ano.</li>
+        <li><b>Enchente</b>: a maré subindo. <b>Vazante</b>: a maré descendo. <b>Estofo</b>: o momento parado, na preamar ou na baixa-mar. Entre uma preamar e a baixa-mar seguinte passam cerca de <b>6 horas</b>.</li>
+        <li><b>Curva de maré</b>: a maré muda devagar no começo e no fim e mais depressa no meio da enchente ou da vazante (regra dos duodécimos: 1, 2, 3, 3, 2, 1 doze avos da amplitude a cada hora).</li>
+        <li>As profundidades da carta são medidas a partir do <b>nível de redução</b> (uma maré bem baixa). Profundidade real = profundidade da carta + altura da maré naquela hora.</li></ul>`,
         lembre: "Grande amplitude de maré: vigie as espias do barco atracado." },
       { t: "Comunicações (VHF)", html: `
         <ul><li><b>Canal 16 do VHF</b>: chamada e socorro, em escuta permanente.</li>
         <li><b>MAYDAY</b>: perigo e socorro (vida em risco). <b>PAN-PAN</b>: urgência. <b>SÉCURITÉ</b>: aviso de segurança.</li>
         <li>"<b>SILÊNCIO</b>" (Seelonce): usado pela estação que controla uma emergência para calar as demais.</li>
+        <li>O canal 16 serve para <b>chamar</b>: feito o contato, as duas estações passam para um <b>canal de trabalho</b> (de rotina ou de comunicação entre barcos, como o 68, o 69 ou o 72), deixando o 16 livre.</li>
+        <li>Mensagem de socorro: "MAYDAY, MAYDAY, MAYDAY", o nome do barco, a <b>posição</b>, o que está acontecendo, o número de pessoas e o auxílio necessário. "Câmbio" passa a palavra; "câmbio final" encerra.</li>
         <li>Navegando, mantenha o VHF ligado e em escuta no <b>canal 16</b> (ou no <b>canal 70</b>, se o rádio tiver <b>DSC</b>, a chamada digital). No canal 70 é <b>proibido falar</b>: ele só transmite dados DSC.</li>
         <li>Em HF, a frequência de socorro é <b>4125 kHz</b>. A chamada de socorro é atendida pelas estações costeiras (Embratel), que repassam ao <b>Salvamar Brasil</b>, responsável pela busca e salvamento.</li>
         <li>O rádio precisa ser homologado pela <b>ANATEL</b>, que também emite a <b>licença da estação</b> do barco.</li></ul>`,
@@ -421,7 +488,14 @@ export const CURSO = [
         <li>Guarde combustível em local ventilado e adequado. O botijão de gás fica em local arejado.</li>
         <li>Mantenha os extintores carregados, <b>com a revisão anual em dia</b> e perto dos pontos de risco. Barco a motor com menos de 6 m é dispensado de extintor.</li>
         <li>Num incêndio, as pessoas ficam a <b>barlavento</b> do fogo (do lado de onde vem o vento) e <b>todos vestem o colete</b>.</li>
-        <li>Na falta de extintor, improvise com baldes d'água (só para classe A).</li></ul>` },
+        <li>Na falta de extintor, improvise com baldes d'água (só para classe A).</li>
+        <li><b>Prevenção</b>: não fume em local proibido, apague bem os cigarros, guarde botijões longe do calor e mantenha a instalação elétrica em dia.</li>
+        <li>A quantidade e o tipo de extintor são definidos pela norma da DPC (NORMAM-211). Guarde-os em <b>local de fácil acesso</b>, perto dos pontos de risco.</li>
+        <li><b>Como usar o extintor</b>: retire o <b>pino de segurança</b>, segure o difusor (a mangueira), aperte o gatilho e dirija o jato para a <b>base das chamas</b>, varrendo de um lado para o outro.</li>
+        <li>No extintor de <b>CO₂</b>, o jato sai muito frio: evite o contato com a pele e os olhos e segure só pela empunhadura.</li>
+        <li><b>Sistemas fixos</b>: tubulações com difusores fixos (como o CO₂ fixo da casa de máquinas) que combatem o fogo em <b>locais de difícil acesso</b>.</li>
+        <li>O <b>halon</b> foi proibido (a partir de 2000) porque destrói a camada de ozônio.</li>
+        <li><b>Combustíveis voláteis</b>, como a gasolina, liberam gases inflamáveis na temperatura ambiente.</li></ul>` },
       { t: "Abastecimento seguro", html: `
         <ol><li><b>Desligue o motor</b> e os equipamentos elétricos. Ninguém fuma.</li>
         <li><b>Desembarque os passageiros</b> e feche portas e escotilhas para os vapores não entrarem no barco.</li>
@@ -463,7 +537,7 @@ export const CURSO = [
     ],
   },
   {
-    id: "sobrevivencia", tema: "sobrevivencia", titulo: "Sobrevivência e Salvatagem", resumo: "Coletes, boias, balsas, pirotécnicos, homem ao mar e hipotermia.",
+    id: "sobrevivencia", tema: "sobrevivencia", titulo: "Sobrevivência e Salvatagem", resumo: "Coletes, boias, balsas, pirotécnicos, homem ao mar, hipotermia e perigos nos rios.",
     secoes: [
       { t: "Coletes salva-vidas", html: `
         <table class="tab"><tr><th>Classe</th><th>Uso</th></tr>
@@ -480,6 +554,9 @@ export const CURSO = [
         <ul><li><b>Boia circular</b>: é jogada para o náufrago.</li>
         <li><b>Balsa salva-vidas</b>: fica num casulo fechado e infla sozinha. A luz dela é alimentada por bateria <b>ativada pela água</b>.</li>
         <li><b>Sinais de socorro</b>: <b>de dia</b>, o <b>fumígeno</b> (fumaça laranja). <b>De noite</b>, o <b>foguete com paraquedas</b> e o <b>facho manual</b> (luz vermelha).</li>
+        <li>A boia circular fica <b>em local de fácil retirada</b>, com um <b>cabo flutuante com alça</b> para puxar o náufrago.</li>
+        <li><b>Para embarcar na balsa</b>, distribua o peso: não suba todo mundo pelo mesmo lado, para ela não virar. O cabo que prende a balsa ao barco é cortado quando o barco estiver afundando.</li>
+        <li><b>Palamenta</b>: os acessórios de um bote ou balsa (remos, croque, bartedouro para tirar água, cabos). <b>Botes orgânicos</b> são os botes de apoio que o barco leva a bordo.</li>
         <li>No esporte e recreio, a salvatagem exigida é de <b>coletes, boias circulares, balsas e pirotécnicos</b>, conforme a área. A <b>baleeira</b> (bote salva-vidas rígido) é equipamento de <b>navio</b>, não é exigida de barco de recreio.</li></ul>`,
         lembre: "Dia = fumaça. Noite = luz." },
       { t: "Na balsa salva-vidas", html: `
@@ -505,7 +582,15 @@ export const CURSO = [
         <li><b>Hipotermia</b>: a temperatura do corpo fica abaixo de <b>35 °C</b>.</li>
         <li>Em água fria, poupe calor: fique encolhido (posição fetal) ou em grupo, abraçados, e evite nadar à toa.</li>
         <li>Em água quente, para poupar energia, flutue relaxado e mergulhe o rosto entre as respirações ("flutuação de sobrevivência").</li>
-        <li>Ao abandonar o barco, afaste-se dele o mais rápido possível. Se houver <b>óleo ou fogo na água</b>, nade <b>contra a correnteza</b> (o óleo desce com ela) e, se for o caso, <b>por baixo d'água</b>, até sair da mancha.</li></ul>` },
+        <li>Para <b>saltar na água</b> com colete: pernas esticadas e pés juntos, braços cruzados segurando o colete, olhando para a frente.</li>
+        <li>Sem colete suficiente, improvise a flutuação com <b>pneus, latões, barris ou pedaços de madeira</b>. Colete defeituoso não serve.</li>
+        <li>Abandone o barco com <b>roupa adequada</b> e o material de salvatagem, sem perder tempo com pertences.</li>
+        <li>Ao abandonar o barco, afaste-se dele o mais rápido possível. Se houver <b>óleo ou fogo na água</b>, nade <b>contra a correnteza</b> (o óleo desce com ela) e, se for o caso, <b>por baixo d'água</b>, até sair da mancha. Sem óleo ou fogo, nade <b>a favor da correnteza</b>.</li></ul>` },
+      { t: "Perigos nos rios", html: `
+        <ul><li>Para o barco: <b>toras e troncos flutuando</b>, pedras e bancos de areia. Correnteza e marolas fazem parte do rio, mas não são "perigos" no sentido das provas.</li>
+        <li>Para o náufrago: <b>piranha</b>, <b>candiru</b> (peixinho que entra pelos orifícios do corpo), <b>jacaré</b>, <b>sucuri</b> (a maior cobra, vive quase toda na água) e <b>arraia</b>, que fica na lama das beiras e tem um <b>ferrão venenoso na cauda</b>. Tubarão é perigo do mar.</li>
+        <li>Para não pisar na arraia, <b>arraste os pés</b> no fundo ao andar na beira do rio.</li></ul>`,
+        lembre: "Rio: piranha, candiru, jacaré, sucuri e arraia (ferrão na cauda). Tubarão é do mar." },
     ],
     dicas: [
       { kw: ["classe 3", "classe iii", "águas restritas", "aguas restritas"], t: "Material classe III: feito para a navegação interior (águas abrigadas)." },
@@ -558,16 +643,21 @@ export const CURSO = [
       { t: "Hemorragias", html: `
         <ul><li><b>Externa</b>: quando se vê o sangue. <b>Interna</b>: quando não se vê.</li>
         <li>Para estancar, faça <b>compressão direta no local</b> com um pano limpo e grosso, sem soltar, e eleve o membro.</li>
-        <li><b>Não dê líquidos</b> a vítimas de grandes hemorragias, principalmente se estiverem inconscientes.</li></ul>`,
+        <li><b>Não dê líquidos</b> a vítimas de grandes hemorragias, principalmente se estiverem inconscientes. Mantenha a vítima <b>agasalhada</b>, para evitar o estado de choque.</li>
+        <li><b>Torniquete</b>: só para hemorragia grande num braço ou perna, que não para com a compressão. Amarre um <b>pano largo</b> acima do ferimento, prenda um pedaço de madeira com um nó e <b>torça</b> até o sangramento parar. Não cubra o torniquete e anote a hora em que foi aplicado.</li>
+        <li class="obs">As questões antigas mandam afrouxar o torniquete de tempos em tempos. A orientação atual é <b>não afrouxar</b> até o atendimento médico.</li></ul>`,
         lembre: "SANGROU, APERTE." },
       { t: "Queimaduras", html: `
         <ul><li><b>1º grau</b>: só a superfície da pele (vermelhidão). <b>2º grau</b>: bolhas. <b>3º grau</b>: destrói tecidos profundos. É a <b>mais grave</b>.</li>
-        <li>Resfrie com água corrente. Não fure as bolhas e não passe pasta de dente nem manteiga.</li>
+        <li>No 3º grau a <b>derme é destruída</b>; a pele fica esbranquiçada ou carbonizada e pode nem doer, porque os nervos foram atingidos.</li>
+        <li>Resfrie com água corrente. Não fure as bolhas e não passe nada sobre a queimadura: nem pasta de dente, manteiga, pó de café, açúcar ou álcool. Cubra com pano limpo.</li>
         <li>Pode dar água ao queimado, <b>exceto se estiver inconsciente</b>.</li></ul>` },
       { t: "Fraturas, calor e choque elétrico", html: `
-        <ul><li><b>Fratura</b>: <b>imobilize</b> com tábua, papelão ou jornal grosso. <b>Nunca tente pôr o osso no lugar.</b></li>
+        <ul><li><b>Fratura</b>: <b>imobilize</b> com uma <b>tala</b> (tábua, papelão ou jornal grosso, presos com tiras de pano). <b>Nunca tente pôr o osso no lugar.</b></li>
+        <li>O <b>braço</b> fica <b>dobrado, junto ao corpo</b> (numa tipoia). A <b>perna</b> fica <b>esticada</b>, presa a madeiras compridas, e o pé na posição mais natural possível.</li>
+        <li>Se houver risco de incêndio ou explosão, <b>tire primeiro a vítima do local</b> e imobilize depois.</li>
         <li>Exposição ao calor (exaustão): pele fria e úmida, pulso fraco. Leve a vítima para a sombra e hidrate-a.</li>
-        <li><b>Choque elétrico</b>: desligue a energia antes de tocar na vítima. Depois, faça RCP se for preciso.</li></ul>` },
+        <li><b>Choque elétrico</b>: desligue a energia antes de tocar na vítima. Se não der, afaste-a com um material que <b>não conduz eletricidade</b> (madeira seca, borracha, porcelana), <b>nunca de metal</b>. Depois, faça RCP se for preciso.</li></ul>` },
       { t: "Convulsão, engasgo, intoxicação e picadas", html: `
         <ul><li><b>Convulsão</b>: afaste objetos em que ela possa se machucar e vire o rosto de lado para não engasgar com vômito ou saliva. <b>Nunca ponha o dedo na boca</b> nem segure os movimentos. Depois da crise, mantenha a vítima deitada até recuperar a consciência e leve-a ao médico.</li>
         <li><b>Engasgo</b> (mão no pescoço, tosse, falta de ar, chiado): se tossir, deixe tossir. Se não conseguir respirar, faça a <b>manobra de Heimlich</b>: por trás, punho fechado acima do umbigo, puxões rápidos para dentro e para cima. Em <b>bebê</b> (menos de 1 ano): de bruços no antebraço, cabeça mais baixa, <b>5 tapas nas costas</b> entre as escápulas, e depois olhe a boca.</li>
@@ -680,6 +770,9 @@ export const CURSO = [
       { t: "Infrações e penalidades", html: `
         <ul><li>As penas são <b>multa</b>, <b>suspensão</b> e <b>cancelamento</b> da habilitação e <b>demolição</b> de obras e benfeitorias. Quem define o valor e o prazo, dentro dos limites do RLESTA, é o <b>representante da Autoridade Marítima</b>.</li>
         <li>Medidas administrativas: <b>impedimento de saída</b> do barco, <b>apreensão</b>, <b>embargo</b> de construção, reparo ou alteração do barco e embargo de obras às margens. Se a irregularidade da apreensão não for resolvida em <b>90 dias</b>, o barco pode ser <b>leiloado</b> ou incorporado aos bens da União.</li>
+        <li><b>Interrupção da singradura</b> (a viagem é parada até a irregularidade ser resolvida): por exemplo, excesso de lotação, falta de equipamento obrigatório ou poluição das águas. A <b>apreensão</b> cabe, por exemplo, quando o barco de esporte e recreio é usado comercialmente.</li>
+        <li>Para garantir a segurança das pessoas, do barco e da carga, o <b>comandante</b> pode <b>ordenar o desembarque</b> de qualquer pessoa.</li>
+        <li>No <b>termo de responsabilidade</b>, o proprietário assume a responsabilidade pelas condições de operação e segurança do barco.</li>
         <li>Embarcação <b>estrangeira</b> com irregularidade que ameace pessoas, o tráfego ou o meio ambiente pode ser obrigada a <b>sair das águas jurisdicionais</b> brasileiras.</li>
         <li>A suspensão é de no <b>máximo 12 meses</b>. Depois de um cancelamento, só se pode tirar nova habilitação após <b>2 anos</b>.</li>
         <li>Suspensão de até <b>60 dias</b>: trafegar em área de banhistas, descumprir o RIPEAM, exceder a lotação.</li>

@@ -425,7 +425,7 @@ function quiz() {
     <div class="card">
       <div class="linha" style="justify-content:space-between"><span class="chip">${t.icone} ${t.nome}</span>
         <span class="linha">${q.revisar ? `<span class="chip warn" title="${esc(q.nota || "")}">⚠ revisar</span>` : ""}${Voz.suportado ? `<button class="fav" id="ouvir" aria-label="Ouvir a questão" title="Ouvir a questão">🔊</button>` : ""}<button class="fav" id="fav" aria-label="${fav ? "Remover dos favoritos" : "Favoritar"}" title="Favoritar (F)">${fav ? "⭐" : "☆"}</button></span></div>
-      <p class="q-enun">${esc(q.enunciado)}</p>
+      <p class="q-enun">${esc(q.enunciado)}</p>${q.figura ? `<img class="q-fig" src="${q.figura}" alt="Figura da questão" width="120" height="120">` : ""}
       <div class="alts" role="radiogroup" aria-label="Alternativas">${it.ordem.map((k, j) => {
         let cls = it.resp === k ? "sel" : "";
         if (confirmada) cls = k === q.correta ? "certa" : it.resp === k && !it.revelada ? "errada" : "";
@@ -544,7 +544,7 @@ function resultado() {
     const lst = r.itens.map((x, j) => [x, j]).filter(([x]) => f === "all" || !x.ok);
     $("#rev").innerHTML = lst.length ? lst.map(([x, j]) => {
       const q = QID[x.id]; if (!q) return ""; const d = dicaPara(q);
-      return `<details class="card rev-item ${x.ok ? "ok" : "no"}" ${f !== "all" ? "open" : ""}><summary>${j + 1}. ${x.ok ? "✅" : "❌"} ${esc(q.enunciado)}</summary>
+      return `<details class="card rev-item ${x.ok ? "ok" : "no"}" ${f !== "all" ? "open" : ""}><summary>${j + 1}. ${x.ok ? "✅" : "❌"} ${esc(q.enunciado)}</summary>${q.figura ? `<img class="q-fig" src="${q.figura}" alt="Figura da questão" width="96" height="96">` : ""}
         <div class="alts" style="margin-top:10px">${x.ordem.map((k, i) => `<div class="alt ${k === q.correta ? "certa" : x.resp === k ? "errada" : ""}"><span class="l">${"ABCDE"[i]}</span><span>${esc(q.alternativas[k])}</span></div>`).join("")}</div>
         ${!x.resp ? `<p class="muted">Não respondida.</p>` : ""}${d?.texto ? `<p class="dica">💡 ${esc(d.texto)}</p>` : ""}${q.nota ? `<div class="feedback" style="padding:8px"><div class="nota" style="margin:0">${q.revisar ? "⚠" : "ℹ️"} ${esc(q.nota)}</div></div>` : ""}
         <p style="margin:.4em 0 0"><a href="#/modulo/${d?.mod?.id}">📘 Rever no curso</a></p></details>`;

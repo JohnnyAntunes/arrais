@@ -360,12 +360,23 @@ REVISAR_MANUAL = {
     "sa3-010": "Desatualizada: a orientação atual é NÃO provocar vômito em caso de envenenamento ou intoxicação. Ligue para o CIATox (0800 722 6001) ou o SAMU (192) e siga a orientação deles.",
     "sa1-005": "A orientação atual para afogado que não respira é iniciar ventilação e RCP, não tentar expelir água. Se ele respira, deite-o de lado (posição lateral de segurança) e aqueça-o.",
     "sa2-005": "A apostila ENAG (com base na NORMAM) mostra outra insígnia para o Capitão-Amador: duas âncoras douradas com dois barretes dourados. Nenhuma alternativa corresponde a isso. As insígnias são de uso opcional.",
+    "anexo-010": "Questão incoerente: o perigo isolado é preto com faixas horizontais encarnadas (e 2 esferas pretas no tope). Não existe boia branca e encarnada com base preta, e as alternativas 'Perigo isolado' e 'Perigo isolado, pedra no meio do canal' dizem praticamente o mesmo.",
+    "s4-037": "Questão mal formulada: além da alternativa marcada (luz verde), a marca de tope cilíndrica e a estrutura verde também não são do sinal de boreste (são do de bombordo). E, no Brasil, o sinal de boreste recebe números ímpares, não pares.",
+    "cap3-049": "Gabarito em conflito com o RIPEAM (regra 9) e com outras questões do banco: em canal estreito, AMBAS as embarcações se mantêm na margem do seu boreste. A alternativa 'Ambas devem tomar a margem de seu boreste' é a resposta mais correta.",
+    "cap5-016": "Gabarito sem sentido: 'jogá-lo sobre o fogo' não é forma de usar extintor. O extintor de água pressurizada se usa assim: retire o pino, aponte o esguicho para a base das chamas e aperte o gatilho. Os antigos extintores de inversão eram virados de cabeça para baixo.",
+    "cap6-022": "Desatualizada: hoje NÃO se passa nada sobre a queimadura (nem mercurocromo, mertiolate, pomada, manteiga ou pasta de dente). Resfrie com água corrente e cubra com pano limpo e úmido.",
+    "cap7-027": "Regra popular sem base confiável: a coral-verdadeira, muito venenosa, tem pupila redonda e cauda fina. Na dúvida, trate toda picada de cobra como grave e procure atendimento (SAMU 192).",
+    "s1-027": "Desatualizada: pela NORMAM-211 (2026), os pirotécnicos são obrigatórios em toda embarcação na navegação costeira (2 foguetes, 2 fachos e 2 fumígenos) e oceânica (4 de cada). Na interior, só as de grande porte (24 m ou mais) levam um facho manual.",
+    "cap6-028": "Desatualizada: a questão segue a orientação antiga de afrouxar o torniquete de tempos em tempos. Hoje, depois de aplicado, o torniquete NÃO deve ser afrouxado até o atendimento médico; anote a hora da aplicação.",
+    "cap8-002": "Questão confusa, de regulamento antigo (RTM): a alternativa marcada descreve um dever do tripulante com redação truncada. Não use como referência.",
     "s1-021": "Pelo programa atual da prova (Anexo 5-A da NORMAM-211), o Arrais também estuda noções de estabilidade e o uso do GPS (GNSS). Hoje mais de uma alternativa está correta.",
 }
 # gabarito do simulado errado: letra correta e explicação
 CORRIGE_GABARITO = {
     "sa1-021": ("e", "O gabarito original do simulado marca 'manobra restrita', mas está errado. Três esferas em linha vertical indicam embarcação encalhada (RIPEAM, regra 30). A de manobra restrita mostra esfera, losango e esfera."),
     "s2-012": ("c", "O gabarito original deste simulado marca 'a que diz para ré, na popa', mas a apostila e os outros simulados (inclusive o Simulado-3) dão 'a que diz para vante, na popa': o spring de popa segura o barco contra a corrente, que empurra para ré, e a proa se abre."),
+    "anexo-018": ("a", "O gabarito antigo marca 'deve ser mantida pela popa', mas o correto é nunca perder a vítima de vista (uma pessoa só fica apontando para ela). A vítima deve ficar longe da popa, onde está o hélice."),
+    "anexo-025": ("d", "O gabarito antigo marca 'suspensão do título de inscrição', mas pelo RLESTA a velocidade superior à permitida é punida com multa e suspensão do certificado de habilitação (até 30 dias). A suspensão do TIE não existe como penalidade."),
     "sa3-038": ("d", "O gabarito original do simulado está errado. As luzes de bordo, de mastro e de alcançado são setorizadas (cada uma cobre um arco definido), e é isso que mostra para onde a embarcação está indo."),
 }
 # conferidas com a NORMAM-211/DPC de 2026 e corretas: saem da lista de revisão
@@ -380,14 +391,46 @@ CONFERIDA = {
     "cap8-025": "Conferida com a NORMAM-211 (2026): a CHA vale 10 anos e se renova sem exame. Exceção: 5 anos para quem tem 65 anos ou mais.",
     "cap8-004": "Conferida com a NORMAM-211 (2026): o registro no Tribunal Marítimo, com a PRPM, é para embarcações com mais de 100 AB. As demais só são inscritas (TIE).",
     "cap8-027": "Conferida com a NORMAM-211 (2026), item 2.10.2: naufrágio e abandono cancelam a inscrição.",
-    "cap7-001": "A portaria citada é antiga (hoje vale a NORMAM-211), mas a resposta continua correta.",
+    "cap7-001": "Hoje a NORMAM-211 exige um colete por pessoa a bordo (de acordo com a lotação), em local de fácil acesso.",
+    "s1-031": "Correta também pela diretriz atual: as compressões são feitas na metade inferior do esterno, no centro do peito, 100 a 120 por minuto.",
+    "s3-014": "Correta também pela diretriz atual: as compressões são feitas na metade inferior do esterno, no centro do peito, 100 a 120 por minuto.",
     "cap8-023": "Hoje: Veleiro a partir de 8 anos, com autorização dos pais e declaração do curso de vela feito em marina, clube, entidade náutica ou escola. A carteira é facultativa nos barcos miúdos a vela.",
     "cap8-010": "Hoje isso se faz pelo aviso de saída, entregue na marina, clube ou Capitania, ou pelo app NAVSEG da Marinha.",
 }
 
 
+# questões com figura (símbolos de carta náutica redesenhados a partir de 4-1.bmp e 4-2.bmp)
+FIGURAS = {"cap4-028": "img/carta-pedra-perigosa.svg", "cap4-029": "img/carta-boia-cega.svg"}
+
+
+def corrige_texto(qs):
+    """Aplica tools/correcoes_texto.py (erros de digitação e de redação das fontes)."""
+    import correcoes_texto as C
+    glob = [(re.compile(r"(?<![\w])" + re.escape(a) + r"(?![\w])"), b) for a, b in C.GLOBAL.items()]
+    feitas = set()
+    for q in qs:
+        def fix(t):
+            for rx, b in glob:
+                t = rx.sub(b, t)
+            for a, b in C.POR_QUESTAO.get(q["id"], []):
+                if a in t:
+                    t = t.replace(a, b); feitas.add((q["id"], a))
+            return t
+        q["enunciado"] = fix(q["enunciado"])
+        q["alternativas"] = {k: fix(v) for k, v in q["alternativas"].items()}
+        if q["id"] in FIGURAS:
+            q["figura"] = FIGURAS[q["id"]]
+    faltou = [(i, a) for i, l in C.POR_QUESTAO.items() for a, _ in l if (i, a) not in feitas]
+    for i, a in faltou:
+        RELATORIO.append(f"correção não aplicada: {i}: {a[:60]}")
+    return faltou
+
+
 def main():
     qs = de_txt() + de_pdf() + de_pdf_gabarito()
+    faltou = corrige_texto(qs)
+    if faltou:
+        print("CORREÇÕES NÃO APLICADAS:", *faltou, sep="\n  ")
     for q in qs:
         if q["id"] in CORRIGE_GABARITO:
             q["correta"] = CORRIGE_GABARITO[q["id"]][0]

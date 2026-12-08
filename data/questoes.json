@@ -19,7 +19,7 @@
   "id": "cap1-002",
   "tema": "ripeam",
   "fonte": "cap 1.txt",
-  "enunciado": "Na situação de \"roda a roda\" ou seja ____________ as embarcações deverão manobrar de seguinte forma:",
+  "enunciado": "Na situação de \"roda a roda\" as embarcações deverão manobrar da seguinte forma:",
   "alternativas": {
    "a": "Proa com proa, as duas guinam para boreste",
    "b": "Rumos cruzados, as duas guinam para boreste",
@@ -36,7 +36,7 @@
   "fonte": "cap 1.txt",
   "enunciado": "Na situação de rumos cruzados, quem tem preferência de passagem?",
   "alternativas": {
-   "a": "Nenhuma delas, as duas guinam para os bordos opstos",
+   "a": "Nenhuma delas, as duas guinam para os bordos opostos",
    "b": "A que está com maior velocidade",
    "c": "A que tem maior tonelagem, ou seja, maior porte(tamanho)",
    "d": "A que avistar a outra pelo seu bombordo, isto é, a que vê a luz verde"
@@ -71,7 +71,7 @@
   "alternativas": {
    "a": "O veleiro estava certo e portanto não teve culpa nenhuma no acidente, cabendo total responsabilidade a lancha",
    "b": "A lancha estava errada e portanto deveria ter manobrado com antecedência, porém o veleiro deve se manter longe de outras embarcações a motor, o que dificultou a análise da culpa",
-   "c": "As duas deveriam ter guinado para bordos opostos conforme manda a regra, no caso previsto, independente da preferência de passagem em função do tipo de operção ou de embarcação",
+   "c": "As duas deveriam ter guinado para bordos opostos conforme manda a regra, no caso previsto, independente da preferência de passagem em função do tipo de operação ou de embarcação",
    "d": "Apesar da lancha ter errado por não manobrar, para evitar o acidente, o veleiro não pode ser isentado de culpa pois, a embarcação que tem preferência deverá manobrar para evitar a colisão, caso a outra, obrigada a manobrar, não o faça."
   },
   "correta": "d",
@@ -88,7 +88,7 @@
   "enunciado": "Toda manobra deverá ser feita de que forma?",
   "alternativas": {
    "a": "Franca e positiva, feita com ampla antecedência, demonstrando à outra embarcação, que houve alteração de movimento",
-   "b": "Gradual e com pouca alteração de velocidade, para se evitar confisão no acompanhamento da outra embarcação",
+   "b": "Gradual e com pouca alteração de velocidade, para se evitar confusão no acompanhamento da outra embarcação",
    "c": "Brusca e com variações constantes de velocidade, para que a outra embarcação perceba a alteração do rumo",
    "d": "Lenta e com pequenos ângulos de leme, para que não haja confusão na interpretação dos movimentos pela outra embarcação"
   },
@@ -103,7 +103,7 @@
   "enunciado": "No rio onde duas lanchas de esporte e recreio navegam em rumos opostos como deverá ser a manobra e quem tem preferência?",
   "alternativas": {
    "a": "A que vem a favor da corrente deverá se posicionar no meio do rio e a outra na sua margem direita, sendo que a que vem a favor da corrente tem preferência",
-   "b": "A que vem contra a corrente deverá se posiconar no meio do rio e a outra na sua margem direita, sendo que a que vem contra a corrente tem preferência",
+   "b": "A que vem contra a corrente deverá se posicionar no meio do rio e a outra na sua margem direita, sendo que a que vem contra a corrente tem preferência",
    "c": "A que vem a favor da corrente deverá se posicionar no meio do rio e a outra na sua margem de boreste, sendo que a que vem a favor da corrente tem preferência",
    "d": "A que vem contra a corrente deverá se posicionar na margem de bombordo mais próxima, e a outra no meio do rio, não havendo preferência de manobra entre elas"
   },
@@ -118,7 +118,7 @@
   "id": "cap1-008",
   "tema": "ripeam",
   "fonte": "cap 1.txt",
-  "enunciado": "Em canais estreitor as embarcoções devem:",
+  "enunciado": "Em canais estreitos as embarcações devem:",
   "alternativas": {
    "a": "Navegar pela margem mais próxima a seu bombordo e sempre manobrar para boreste quando verificar o risco de colisão",
    "b": "Navegar pela margem mais próxima a seu boreste e sempre manobrar para boreste quando verificar o risco de colisão",
@@ -148,7 +148,7 @@
   "id": "cap1-010",
   "tema": "ripeam",
   "fonte": "cap 1.txt",
-  "enunciado": "O que vem a ser velocidade de segurança e o que devemos fazer quando cruzamos com outra embarcações atracadas ou fundeadas ou mesmo localidades às margens dos rios e canais?",
+  "enunciado": "O que vem a ser velocidade de segurança e o que devemos fazer quando cruzamos com outras embarcações atracadas ou fundeadas ou mesmo localidades às margens dos rios e canais?",
   "alternativas": {
    "a": "É a velocidade máxima permitida em uma determinada região de tráfego: devemos manter a velocidade para evitar variações da corrente de esteira da embarcação",
    "b": "É a velocidade mínima para se parar a embarcação com segurança: devemos diminuir a velocidade",
@@ -163,7 +163,7 @@
   "id": "cap1-011",
   "tema": "ripeam",
   "fonte": "cap 1.txt",
-  "enunciado": "Com relação a prefeência de manobra, uma embarcação à vela deverá manter-se fora do caminho de todas as listadas abaixo, exceto:",
+  "enunciado": "Com relação a preferência de manobra, uma embarcação à vela deverá manter-se fora do caminho de todas as listadas abaixo, exceto:",
   "alternativas": {
    "a": "Uma embarcação engajada na pesca",
    "b": "Uma embarcação a motor",
@@ -180,10 +180,10 @@
   "fonte": "cap 1.txt",
   "enunciado": "As luzes de navegação mais comuns, em embarcação de esporte e recreio são:",
   "alternativas": {
-   "a": "Uma luz branca no mastro a vante, uma luz branca no mastro de ré, mais alta que a de vante, uma luz de alcançado a ré, branca, luzes, verde a boreste e encarnada (vermelha) as bombordo",
+   "a": "Uma luz branca no mastro a vante, uma luz branca no mastro de ré, mais alta que a de vante, uma luz de alcançado a ré, branca, luzes, verde a boreste e encarnada (vermelha) a bombordo",
    "b": "Uma luz branca a vante, uma luz branca a ré, luzes verde a boreste e encarnada (vermelha) a bombordo",
    "c": "Uma luz branca a vante, uma luz de alcançado branca, luzes verde e encarnada (vermelha), combinadas",
-   "d": "Uma luz branca a vante, uma luz branca a ré, uma luz de alcançado branca, luzes verde e encarnada (vermalha), combinadas"
+   "d": "Uma luz branca a vante, uma luz branca a ré, uma luz de alcançado branca, luzes verde e encarnada (vermelha), combinadas"
   },
   "correta": "c",
   "revisar": false
@@ -197,7 +197,7 @@
   "alternativas": {
    "a": "Manobra, advertência e risco de colisão",
    "b": "Manobra, risco de colisão e em canais estreitos",
-   "c": "Manobra, advertência e em baixa vlisibilidade",
+   "c": "Manobra, advertência e em baixa visibilidade",
    "d": "Manobra, risco de colisão e em baixa visibilidade"
   },
   "correta": "c",
@@ -210,7 +210,7 @@
   "fonte": "cap 1.txt",
   "enunciado": "Um apito curto significa:",
   "alternativas": {
-   "a": "Estou dando trás",
+   "a": "Estou dando atrás",
    "b": "Estou guinando para boreste",
    "c": "Estou guinando para bombordo",
    "d": "Estou parando máquinas"
@@ -301,7 +301,7 @@
   "id": "cap1-020",
   "tema": "ripeam",
   "fonte": "cap 1.txt",
-  "enunciado": "Um apito longo de dois em dois minituos significa:",
+  "enunciado": "Um apito longo de dois em dois minutos significa:",
   "alternativas": {
    "a": "Embarcação a motor em movimento, com visibilidade restrita",
    "b": "Embarcação fundeada, em visibilidade restrita",
@@ -316,9 +316,9 @@
   "id": "cap1-021",
   "tema": "ripeam",
   "fonte": "cap 1.txt",
-  "enunciado": "Dois apitos longos de dois em dosi minutos significam:",
+  "enunciado": "Dois apitos longos de dois em dois minutos significam:",
   "alternativas": {
-   "a": "Embarcação a motor em movimewnto, com visibilidade restrita",
+   "a": "Embarcação a motor em movimento, com visibilidade restrita",
    "b": "Embarcação fundeada em visibilidade restrita",
    "c": "Embarcação parada em visibilidade restrita",
    "d": "Embarcação rebocando"
@@ -370,7 +370,7 @@
    "a": "Está fundeada",
    "b": "Está sem governo",
    "c": "Está com carga perigosa",
-   "d": "Esta navegando"
+   "d": "Está navegando"
   },
   "correta": "a",
   "revisar": false
@@ -520,10 +520,10 @@
   "fonte": "cap 1.txt",
   "enunciado": "Na ausência de apito, a embarcação poderá utilizar:",
   "alternativas": {
-   "a": "Buzina ou sino para sinalizar as suas intensões",
+   "a": "Buzina ou sino para sinalizar as suas intenções",
    "b": "Um gongo para manobrar à noite",
    "c": "Um holofote durante o tráfego em canal balizado",
-   "d": "Uma série de foguetes pirotécnicos lançados seqüêncialmente"
+   "d": "Uma série de foguetes pirotécnicos lançados sequencialmente"
   },
   "correta": "a",
   "revisar": false
@@ -656,9 +656,9 @@
   "id": "cap2-003",
   "tema": "balizamento",
   "fonte": "cap 2.txt",
-  "enunciado": "A indentificação dos sinais durante o dia é feita por:",
+  "enunciado": "A identificação dos sinais durante o dia é feita por:",
   "alternativas": {
-   "a": "Somanete forma e cor",
+   "a": "Somente forma e cor",
    "b": "Marca de tope, cor e tamanho",
    "c": "Marca de tope, forma e cor",
    "d": "Somente marca de tope e cor"
@@ -708,7 +708,7 @@
   "alternativas": {
    "a": "Para indicar que as águas mais profundas estão no quadrante designado por ele",
    "b": "Para indicar o quadrante seguro para se navegar",
-   "c": "Para chamar atemnção de um ponto notável",
+   "c": "Para chamar atenção de um ponto notável",
    "d": "Para delimitar a área em que o navegador deve se limitar a passar"
   },
   "correta": "d",
@@ -742,7 +742,7 @@
    "a": "Novo perigo já registrado na carta náutica",
    "b": "Perigo isolado não registrado na carta náutica",
    "c": "Uma pedra grande que obstrui o canal",
-   "d": "Um casco soçobrado a 10 anos"
+   "d": "Um casco soçobrado há 10 anos"
   },
   "correta": "b",
   "revisar": false
@@ -797,7 +797,7 @@
   "id": "cap2-012",
   "tema": "balizamento",
   "fonte": "cap 2.txt",
-  "enunciado": "A bóia de boreste mite luz, de cor:",
+  "enunciado": "A bóia de boreste emite luz, de cor:",
   "alternativas": {
    "a": "Encarnada",
    "b": "Verde",
@@ -860,12 +860,12 @@
   "id": "cap2-016",
   "tema": "balizamento",
   "fonte": "cap 2.txt",
-  "enunciado": "O balizamento de canal preferencialmente, tem as cores:",
+  "enunciado": "O balizamento de canal preferencial tem as cores:",
   "alternativas": {
    "a": "Preta e amarela",
    "b": "Verde e encarnada",
    "c": "Branca e preta",
-   "d": "Branca e encarda"
+   "d": "Branca e encarnada"
   },
   "correta": "b",
   "revisar": false
@@ -875,7 +875,7 @@
   "id": "cap2-017",
   "tema": "balizamento",
   "fonte": "cap 2.txt",
-  "enunciado": "Á noite, a cor das luzes de sinais cardinais, perigo isolado e águas seguras é:",
+  "enunciado": "À noite, a cor das luzes de sinais cardinais, perigo isolado e águas seguras é:",
   "alternativas": {
    "a": "Amarela",
    "b": "Verde",
@@ -905,7 +905,7 @@
   "id": "cap2-019",
   "tema": "balizamento",
   "fonte": "cap 2.txt",
-  "enunciado": "Á noite, a cor da luz emitida, pelo balizamento de canal preferencial a boreste é:",
+  "enunciado": "À noite, a cor da luz emitida pelo balizamento de canal preferencial a boreste é:",
   "alternativas": {
    "a": "Amarela",
    "b": "Verde",
@@ -920,7 +920,7 @@
   "id": "cap2-020",
   "tema": "balizamento",
   "fonte": "cap 2.txt",
-  "enunciado": "Á noite, a cor da luz emitida pelo balizamento de canal preferencial a bombordo é:",
+  "enunciado": "À noite, a cor da luz emitida pelo balizamento de canal preferencial a bombordo é:",
   "alternativas": {
    "a": "Amarela",
    "b": "Verde",
@@ -969,7 +969,7 @@
   "alternativas": {
    "a": "Águas seguras",
    "b": "Canal preferencial",
-   "c": "Limite lateral da canal",
+   "c": "Limite lateral do canal",
    "d": "Perigo isolado"
   },
   "correta": "a",
@@ -985,7 +985,7 @@
   "fonte": "cap 2.txt",
   "enunciado": "Quais os formatos das bóias laterais de canal?",
   "alternativas": {
-   "a": "Retangular e cúbuco",
+   "a": "Retangular e cúbico",
    "b": "Esférico e cúbico",
    "c": "Cilíndrico, pilar, charuto ou cônico",
    "d": "Quadrangular e esférico"
@@ -998,7 +998,7 @@
   "id": "cap2-025",
   "tema": "balizamento",
   "fonte": "cap 2.txt",
-  "enunciado": "Quando um navegante, em sua embarcação, vem se aproximando de uma bifurcação de canal e se depara com um balizamento de duas cores, e sendo que ele verificou que a maior profundicade estava no canal a seu boreste, quais seriam as duas cores vistas pelo navegante?",
+  "enunciado": "Quando um navegante, em sua embarcação, vem se aproximando de uma bifurcação de canal e se depara com um balizamento de duas cores, e sendo que ele verificou que a maior profundidade estava no canal a seu boreste, quais seriam as duas cores vistas pelo navegante?",
   "alternativas": {
    "a": "Verde com uma faixa horizontal encarnada",
    "b": "Encarnada, com uma faixa horizontal verde",
@@ -1088,7 +1088,7 @@
   "id": "cap2-031",
   "tema": "balizamento",
   "fonte": "cap 2.txt",
-  "enunciado": "NUma ponte que atravessava o rio, observou-se dois losangos amarelos um ligado ao outro pelos pontos laterais, isto significa que o:",
+  "enunciado": "Numa ponte que atravessava o rio, observou-se dois losangos amarelos um ligado ao outro pelos pontos laterais, isto significa que o:",
   "alternativas": {
    "a": "Tráfego está proibido",
    "b": "Tráfego está à direita de quem desce ou sobe o rio",
@@ -1103,7 +1103,7 @@
   "id": "cap2-032",
   "tema": "balizamento",
   "fonte": "cap 2.txt",
-  "enunciado": "NUma ponte que atravessava o rio, observou-se um losango amarelo, isto significa que o:",
+  "enunciado": "Numa ponte que atravessava o rio, observou-se um losango amarelo, isto significa que o:",
   "alternativas": {
    "a": "Tráfego está proibido",
    "b": "Tráfego é permitido com sentido único",
@@ -1167,7 +1167,7 @@
   "alternativas": {
    "a": "Um perigo isolado",
    "b": "Uma bifurcação de canal",
-   "c": "Àguas seguras",
+   "c": "Águas seguras",
    "d": "Áreas de recreação"
   },
   "correta": "d",
@@ -1180,7 +1180,7 @@
   "fonte": "cap 2.txt",
   "enunciado": "À noite, foi avistada uma luz verde piscando e, pela carta náutica, verificou-se a aproximação de entrada de um porto. Qual seria o formato provável deste sinal?",
   "alternativas": {
-   "a": "Cilíndro",
+   "a": "Cilindro",
    "b": "Cônico",
    "c": "Esférico",
    "d": "Cúbico"
@@ -1223,7 +1223,7 @@
   "id": "cap2-040",
   "tema": "balizamento",
   "fonte": "cap 2.txt",
-  "enunciado": "No balizamento de interior de porto obedecerá a regras definidas e deverá ser utilizado, pelo navegante, como:",
+  "enunciado": "O balizamento de interior de porto obedece a regras definidas e deve ser utilizado, pelo navegante, como:",
   "alternativas": {
    "a": "Orientação para uma navegação segura",
    "b": "Uma rota a ser seguida, obrigatoriamente, por qualquer embarcação",
@@ -1263,7 +1263,7 @@
   "alternativas": {
    "a": "Estrutura metálica ou de madeira, que tem por finalidade dar direção a embarcação e mantê-la no rumo determinado",
    "b": "Estrutura localizada na popa da embarcação, que serve para guiná-la com a ação dos motores",
-   "c": "Estrutura metálica ou de madeira, que possui cana do leme e serve para mpulsionar a embarcação, numa direção determinada",
+   "c": "Estrutura metálica ou de madeira, que possui cana do leme e serve para impulsionar a embarcação, numa direção determinada",
    "d": "Estrutura geralmente de ferro, que possui alhetas que direcionam a embarcação, num rumo determinado"
   },
   "correta": "a",
@@ -1277,7 +1277,7 @@
   "enunciado": "Com relação ao hélice, podemos dizer que é uma:",
   "alternativas": {
    "a": "Estrutura metálica, que possui pás e serve para movimentar a embarcação através de seu próprio giro, acoplado através de um eixo longitudinal a um motor",
-   "b": "Estrutura metálica que possui pás e serve para impulsionar a embarcação, atráves de seu eixo longitudinal",
+   "b": "Estrutura metálica que possui pás e serve para impulsionar a embarcação, através de seu eixo longitudinal",
    "c": "Estrutura metálica que possui pás laterais, que formam uma cavitação longitudinal, que impulsiona o leme para movimentar a embarcação",
    "d": "Estrutura metálica, capaz de girar no seu eixo, e movimentar a embarcação no sentido dos bordos, para atracá-la ou desatracá-la"
   },
@@ -1304,7 +1304,7 @@
   "id": "cap3-005",
   "tema": "marinharia",
   "fonte": "cap 3.txt",
-  "enunciado": "A que são amarras?",
+  "enunciado": "O que são amarras?",
   "alternativas": {
    "a": "Elos que servem para prender a âncora ao anete",
    "b": "Elos ou cabo que serve para prender a âncora ao porão da amarra",
@@ -1336,7 +1336,7 @@
   "fonte": "cap 3.txt",
   "enunciado": "Qual das condições abaixo não é necessária para caracterizar um bom fundeadouro?",
   "alternativas": {
-   "a": "Ser abrigado de ventos correntes e ondas",
+   "a": "Ser abrigado de ventos, correntes e ondas",
    "b": "Ter uma profundidade adequada ao fundeio",
    "c": "Ter um fundo de boa tença",
    "d": "Ter um espaço limitado para não se fundear fora da área permitida"
@@ -1351,12 +1351,15 @@
   "fonte": "cap 3.txt",
   "enunciado": "Para atracar deve-se, em regra geral, manobrar da seguinte forma:",
   "alternativas": {
-   "a": "Aproximar do cais, num ângulo de 90g, de modo a passar um cabo de proa, logo que possa, colocando o leme para o bordo do cais, para deslocar a popa para este",
-   "b": "Aproximar do cais, num ângulo de 45g, de modo a passar um cabo de proa logo que possa, colocando o leme para o bordo oposto ao do cais, para deslocar a popa para este",
-   "c": "Aproximar do cais, num ângulo de 90g, de modo a passar um cabo de proa, logo que possa, colocando o leme para o bordo do oposto ao do cais, para deslocar a popa para este",
+   "a": "Aproximar do cais, num ângulo de 90°, de modo a passar um cabo de proa, logo que possa, colocando o leme para o bordo do cais, para deslocar a popa para este",
+   "b": "Aproximar do cais, num ângulo de 45°, de modo a passar um cabo de proa logo que possa, colocando o leme para o bordo oposto ao do cais, para deslocar a popa para este",
+   "c": "Aproximar do cais, num ângulo de 90°, de modo a passar um cabo de proa, logo que possa, colocando o leme para o bordo oposto ao do cais, para deslocar a popa para este",
    "d": "Aproximar do cais, em qualquer ângulo, desde que, sem seguimento, guinando-se a popa para o cais e passando o cabo de ré"
   },
   "correta": "b",
+  "tambem_em": [
+   "s3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -1404,8 +1407,8 @@
   "alternativas": {
    "a": "Atracar a favor da corrente, para aproveitar seu efeito de encostar a embarcação ao cais",
    "b": "Atracar com um cabo dizendo para vante e outro dizendo para ré",
-   "c": "Atracar contra a corrente, passando-se um cabo dizendo para vente e outro dizendo para ré",
-   "d": "Esperar a corrente cessar, para evitar seu efeito, que é prejudicial a manobra de atracação ---------------- * [q.12 considerar com vento de popa] ** [q.17 sempre que houver questão envolvendo hélice (rotação de motor) a resposta deverá ser: boreste lentamente] ----------------"
+   "c": "Atracar contra a corrente, passando-se um cabo dizendo para vante e outro dizendo para ré",
+   "d": "Esperar a corrente cessar, para evitar seu efeito, que é prejudicial a manobra de atracação"
   },
   "correta": "c",
   "revisar": false
@@ -1418,8 +1421,8 @@
   "enunciado": "Para desatracar a embarcação devemos:",
   "alternativas": {
    "a": "Largar os cabos de vante e abrir a proa dando máquina adiante, para folgar os cabos de ré",
-   "b": "Largar os cabos de ré, procurando manobrar para abrir a popa e com, o motor dando trás, aproveitar o efeito do leme para afastar a popa e então largar os cabos de vante",
-   "c": "Largar os cabos de ré, procurando utilizar os cabos de vante paa abrir a popa com máquina adiante toda a força",
+   "b": "Largar os cabos de ré, procurando manobrar para abrir a popa e, com o motor dando atrás, aproveitar o efeito do leme para afastar a popa e então largar os cabos de vante",
+   "c": "Largar os cabos de ré, procurando utilizar os cabos de vante para abrir a popa com máquina adiante toda a força",
    "d": "Largar todos os cabos e dar máquina adiante toda a força, para sair rapidamente do cais"
   },
   "correta": "b",
@@ -1432,7 +1435,7 @@
   "fonte": "cap 3.txt",
   "enunciado": "Com corrente de proa minha desatracação se processa:",
   "alternativas": {
-   "a": "Folgando primeiro os cabos de vante e mantento os de ré apertados",
+   "a": "Folgando primeiro os cabos de vante e mantendo os de ré apertados",
    "b": "Folgando primeiro os cabos de ré e mantendo os de vante apertados",
    "c": "Folgando todos os cabos e largando a embarcação ao efeito da corrente",
    "d": "Espera-se o efeito da corrente cessar, para iniciar a manobra de desatracação"
@@ -1493,7 +1496,7 @@
   "id": "cap3-017",
   "tema": "marinharia",
   "fonte": "cap 3.txt",
-  "enunciado": "Embarcação com 1 helice com rotação direita com segmento ______ a proa guinará ** boreste lentamente [falha nas questões. Todas envolvem o assunto da questão 17] 29) Suspender, em manobra, é:",
+  "enunciado": "Suspender, em manobra, é:",
   "alternativas": {
    "a": "Sair com a embarcação do local de fundeio, recolhendo a âncora",
    "b": "Levantar um peso, a bordo",
@@ -1501,6 +1504,9 @@
    "d": "Desamarrar a embarcação de uma bóia"
   },
   "correta": "a",
+  "tambem_em": [
+   "S1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -1543,12 +1549,15 @@
   "fonte": "cap 3.txt",
   "enunciado": "Numa atracação, com vento ou corrente perpendicular ao cais, com aproximação a barlavento, deverei aproximar com a embarcação:",
   "alternativas": {
-   "a": "Paralela ao cais, com muito segmento",
-   "b": "Paralela ao cais com pouco segmento",
-   "c": "Com ângulo de 90g com o cais",
-   "d": "Com muito segmento e pouca inclinação ao cais"
+   "a": "Paralela ao cais, com muito seguimento",
+   "b": "Paralela ao cais com pouco seguimento",
+   "c": "Com ângulo de 90° com o cais",
+   "d": "Com muito seguimento e pouca inclinação ao cais"
   },
   "correta": "b",
+  "tambem_em": [
+   "s4.pdf"
+  ],
   "revisar": false
  },
  {
@@ -1559,9 +1568,9 @@
   "enunciado": "Numa atracação, com vento ou corrente perpendicular ao cais, com aproximação a sotavento, deverei aproximar com a embarcação:",
   "alternativas": {
    "a": "Paralela ao cais, com muito seguimento",
-   "b": "Paralela ao cais, com pouco segmento",
-   "c": "Com um ângulo aproximado de 45g com o cais",
-   "d": "Com um ângulo de 90g com o cais"
+   "b": "Paralela ao cais, com pouco seguimento",
+   "c": "Com um ângulo aproximado de 45° com o cais",
+   "d": "Com um ângulo de 90° com o cais"
   },
   "correta": "c",
   "revisar": false
@@ -1699,7 +1708,7 @@
   "enunciado": "O que vem a ser tença?",
   "alternativas": {
    "a": "Tipo de material que fica no fundo, para segurar a embarcação",
-   "b": "Tipo de fundo (quantidade)",
+   "b": "Tipo de fundo (qualidade)",
    "c": "Tipo de âncora",
    "d": "Ondulações que geram perfis diferenciados do fundo"
   },
@@ -1791,25 +1800,25 @@
    "a": "Sempre aproar ao que estiver mais forte",
    "b": "Aproar ao vento, caso a embarcação tenha uma estrutura alta no convés",
    "c": "Aproar à corrente, independente do vento",
-   "d": "Fundear, inependente do efeito do vento ou da corrente"
+   "d": "Fundear, independente do efeito do vento ou da corrente"
   },
   "correta": "b",
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "Gabarito em conflito com o RIPEAM (regra 9) e com outras questões do banco: em canal estreito, AMBAS as embarcações se mantêm na margem do seu boreste. A alternativa 'Ambas devem tomar a margem de seu boreste' é a resposta mais correta.",
   "id": "cap3-049",
   "tema": "marinharia",
   "fonte": "cap 3.txt",
   "enunciado": "Quando duas embarcações navegam num canal estreito, em rumos opostos, aproximando-se:",
   "alternativas": {
-   "a": "A embarcação que navega subindo o canal deve manobrar para boreste e a outra mante o rumo",
+   "a": "A embarcação que navega subindo o canal deve manobrar para boreste e a outra mantém o rumo",
    "b": "A embarcação que navega descendo o canal deve manobrar para boreste e a outra manter o rumo",
    "c": "Ambas devem tomar a margem de seu boreste",
    "d": "Ambas devem manter-se boreste com boreste"
   },
   "correta": "b",
-  "revisar": false
+  "revisar": true
  },
  {
   "nota": null,
@@ -1820,7 +1829,7 @@
   "alternativas": {
    "a": "Boreste - lado direito da embarcação, bombordo - lado esquerdo da embarcação, a vante - fica na frente, a ré - fica atrás",
    "b": "Boreste - lado esquerdo da embarcação, bombordo - lado direito da embarcação, a vante - fica na frente, a ré - fica atrás",
-   "c": "Trávez - ao lado da embarcação, a vante - parte da frente da embarcação, a ré - parte de trás da embarcação",
+   "c": "Través - ao lado da embarcação, a vante - parte da frente da embarcação, a ré - parte de trás da embarcação",
    "d": "Través - bordos da embarcação, boreste - lado direito da embarcação, bombordo - lado esquerdo da embarcação"
   },
   "correta": "a",
@@ -1861,7 +1870,7 @@
   "id": "cap4-003",
   "tema": "navegacao",
   "fonte": "cap 4.txt",
-  "enunciado": "O que utilizamos na carta náutica para direcioar nosso rumo?",
+  "enunciado": "O que utilizamos na carta náutica para direcionar nosso rumo?",
   "alternativas": {
    "a": "Escala",
    "b": "Pontos notáveis",
@@ -1876,10 +1885,10 @@
   "id": "cap4-004",
   "tema": "navegacao",
   "fonte": "cap 4.txt",
-  "enunciado": "O que vem a ser rumo da embarcação e qual o intrumento de navegação mais usado para traçá-lo, na carta náutica?",
+  "enunciado": "O que vem a ser rumo da embarcação e qual o instrumento de navegação mais usado para traçá-lo, na carta náutica?",
   "alternativas": {
    "a": "Direção que um navegador toma para, a partir de um ponto qualquer, chegar a outro. Régua paralela",
-   "b": "Direção que um navegador toma entre dosi pontos. Esquadro de navegação",
+   "b": "Direção que um navegador toma entre dois pontos. Esquadro de navegação",
    "c": "Distância entre dois pontos na carta náutica. Régua paralela",
    "d": "Distância entre dois pontos na carta náutica. Compasso de navegação"
   },
@@ -1906,9 +1915,9 @@
   "id": "cap4-006",
   "tema": "navegacao",
   "fonte": "cap 4.txt",
-  "enunciado": "Os rumos, nas cartas náuticas, variam de 000g à 360g e são orientados a partir de um ponto de partida, até o ponto de chegada. Qual o instrumento de navegação que é utilizado para medir as distâncas entre estes pontos?",
+  "enunciado": "Os rumos, nas cartas náuticas, variam de 000° a 360° e são orientados a partir de um ponto de partida, até o ponto de chegada. Qual o instrumento de navegação que é utilizado para medir as distâncias entre estes pontos?",
   "alternativas": {
-   "a": "Regua paralela",
+   "a": "Régua paralela",
    "b": "Esquadro de navegação",
    "c": "Sextante",
    "d": "Compasso de navegação"
@@ -1940,8 +1949,8 @@
   "alternativas": {
    "a": "Para padronizar a utilização e a interpretação das informações contidas nas cartas náuticas",
    "b": "Para facilitar somente a identificação de pedras, perigos, cascos soçobrados, bancos de areia e altos fundos",
-   "c": "Para facilitar somente a identificação de pontos notáveis, tais como: igrajas, construções, estações de rádio e morros",
-   "d": "Para auxiliar o navegador somente na identificação das informações de qualidade do fundo, setores de visibilidade de faróis, linhas isobatimétricas e esogônias"
+   "c": "Para facilitar somente a identificação de pontos notáveis, tais como: igrejas, construções, estações de rádio e morros",
+   "d": "Para auxiliar o navegador somente na identificação das informações de qualidade do fundo, setores de visibilidade de faróis, linhas isobatimétricas e isogônicas"
   },
   "correta": "a",
   "revisar": false
@@ -1971,7 +1980,7 @@
    "a": "A relação de uma milha náutica na carta, é, na realidade, 3000 vezes maior",
    "b": "A relação de um metro, na carta é 3000 vezes maior",
    "c": "A carta é reduzida 3 vezes o tamanho do trecho real",
-   "d": "A carta reduz, o trecho nela mostrado, em 3000 vezes (as questões 11 a 20 demandam um mapa específico)"
+   "d": "A carta reduz, o trecho nela mostrado, em 3000 vezes"
   },
   "correta": "d",
   "revisar": false
@@ -1986,7 +1995,7 @@
    "a": "Medidas em centímetros e décimos",
    "b": "Medidas a partir de um ponto de referência",
    "c": "Medidas em quilômetros",
-   "d": "Medidas em metros e decímos"
+   "d": "Medidas em metros e décimos"
   },
   "correta": "d",
   "revisar": false
@@ -2001,7 +2010,7 @@
    "a": "Retas paralelas, na carta náutica, às escalas das extremidades superior e inferior",
    "b": "Retas paralelas, na carta náutica, às escalas das laterais",
    "c": "Retas paralelas ao meridiano principal, na carta náutica",
-   "d": "Curvas que formam os circulos máximos, na carta náutica"
+   "d": "Curvas que formam os círculos máximos, na carta náutica"
   },
   "correta": "a",
   "revisar": false
@@ -2028,8 +2037,8 @@
   "fonte": "cap 4.txt",
   "enunciado": "Para se determinar a latitude de um ponto na carta náutica, devemos:",
   "alternativas": {
-   "a": "A partir do paralelo mais próximo, tirar a distância até o ponto e transporta-lo com o auxílio da régua paralela ou do compasso de navegação, até a escala de latitudes e ler o valor",
-   "b": "A partir do ponto determinar a distância até o paralelo mais próximo e subtraire o valor em milhas",
+   "a": "A partir do paralelo mais próximo, tirar a distância até o ponto e transportá-la com o auxílio da régua paralela ou do compasso de navegação, até a escala de latitudes e ler o valor",
+   "b": "A partir do ponto determinar a distância até o paralelo mais próximo e subtrair o valor em milhas",
    "c": "A partir do meridiano mais próximo, tirar a distância até o ponto e transportar, com o auxílio de régua paralela ou do compasso de navegação, até a escala de latitudes e ler o valor",
    "d": "A partir do ponto, verificar a declinação na rosa-dos-ventos e aplicar sua correção, para somar ou subtrair, do valor em graus, do paralelo mais próximo"
   },
@@ -2043,9 +2052,9 @@
   "fonte": "cap 4.txt",
   "enunciado": "Para determinar a longitude de um ponto na carta náutica, devemos:",
   "alternativas": {
-   "a": "A partir do paralelo mais próximo, tirar a distância até o ponto e transporta-lo com o auxílio da régua paralela ou do compasso de navegação, até a escala de latitudes e ler o valor",
-   "b": "A partir do ponto determinar a distância até o paralelo mais próximo e subtraire o valor em milhas",
-   "c": "A partir do meridiano mais próximo, tirar a distância até o ponto e transportar, com o auxílio de régua paralela ou do compasso de navegação, até a escala de latitudes e ler o valor",
+   "a": "A partir do paralelo mais próximo, tirar a distância até o ponto e transportá-la com o auxílio da régua paralela ou do compasso de navegação, até a escala de latitudes e ler o valor",
+   "b": "A partir do ponto determinar a distância até o paralelo mais próximo e subtrair o valor em milhas",
+   "c": "A partir do meridiano mais próximo, tirar a distância até o ponto e transportar, com o auxílio de régua paralela ou do compasso de navegação, até a escala de longitudes e ler o valor",
    "d": "A partir do ponto, verificar a declinação na rosa-dos-ventos e aplicar sua correção, para somar ou subtrair, do valor em graus, do paralelo mais próximo"
   },
   "correta": "c",
@@ -2071,7 +2080,7 @@
   "id": "cap4-027",
   "tema": "navegacao",
   "fonte": "cap 4.txt",
-  "enunciado": "Existe um valor que é encontrado no interior da rosa-dos- ventos e é multiplicado pelo total de anos de edição da carta náutica, até o ano atual, e este valor é somado ou subtraído da declinação magnética do local. Este valor é:",
+  "enunciado": "Existe um valor que é encontrado no interior da rosa-dos-ventos e é multiplicado pelo total de anos de edição da carta náutica, até o ano atual, e este valor é somado ou subtraído da declinação magnética do local. Este valor é:",
   "alternativas": {
    "a": "A variação da agulha",
    "b": "A variação anual",
@@ -2086,7 +2095,7 @@
   "id": "cap4-028",
   "tema": "navegacao",
   "fonte": "cap 4.txt",
-  "enunciado": "O símbolo [fig. 4-1] encontrado na carta náutica, significa:",
+  "enunciado": "O símbolo abaixo, encontrado na carta náutica, significa:",
   "alternativas": {
    "a": "Ilha",
    "b": "Casco soçobrado",
@@ -2094,6 +2103,7 @@
    "d": "Pedra submersa perigosa à navegação"
   },
   "correta": "d",
+  "figura": "img/carta-pedra-perigosa.svg",
   "revisar": false
  },
  {
@@ -2101,7 +2111,7 @@
   "id": "cap4-029",
   "tema": "navegacao",
   "fonte": "cap 4.txt",
-  "enunciado": "O símbolo [fig.4-2] encontrado na carta náutica significa:",
+  "enunciado": "O símbolo abaixo, encontrado na carta náutica, significa:",
   "alternativas": {
    "a": "Bóia cega",
    "b": "Bóia luminosa",
@@ -2109,6 +2119,7 @@
    "d": "Farol"
   },
   "correta": "a",
+  "figura": "img/carta-boia-cega.svg",
   "revisar": false
  },
  {
@@ -2116,7 +2127,7 @@
   "id": "cap4-030",
   "tema": "navegacao",
   "fonte": "cap 4.txt",
-  "enunciado": "Qual a aplicação que explica e mostra o significado de todos os símbolos e abreviaturas contidos ns cartas náuticas?",
+  "enunciado": "Qual a aplicação que explica e mostra o significado de todos os símbolos e abreviaturas contidos nas cartas náuticas?",
   "alternativas": {
    "a": "Carta Internacional de Símbolos",
    "b": "Carta de Símbolos Náuticos",
@@ -2163,7 +2174,7 @@
   "fonte": "cap 5.txt",
   "enunciado": "A combustão é:",
   "alternativas": {
-   "a": "A queima de substâncias sólidas, líquidas ou gasosas, na presença e ar amosférico (oxigênio)",
+   "a": "A queima de substâncias sólidas, líquidas ou gasosas, na presença de ar atmosférico (oxigênio)",
    "b": "A queima de substâncias combustíveis, na presença de altas temperaturas ambientes",
    "c": "A reação de combustível e oxigênio, ao se encontrarem",
    "d": "A elevação de temperatura, devido a uma reação de um elemento combustível com outro"
@@ -2178,10 +2189,10 @@
   "fonte": "cap 5.txt",
   "enunciado": "O que vem a ser combustível?",
   "alternativas": {
-   "a": "Elemeno da natureza capaz de se queimar na presença de oxigênio",
+   "a": "Elemento da natureza capaz de se queimar na presença de oxigênio",
    "b": "Elemento que reage com outros para evitar a combustão",
    "c": "Elemento que oferece risco de explodir",
-   "d": "Elementos natural que gera altas temperaturas ao entrar em contato com o ar atmosférico"
+   "d": "Elemento natural que gera altas temperaturas ao entrar em contato com o ar atmosférico"
   },
   "correta": "a",
   "revisar": false
@@ -2258,7 +2269,7 @@
   "alternativas": {
    "a": "Equipamentos e redes elétricas",
    "b": "Líquidos inflamáveis",
-   "c": "Materiais sólidos imflamáveis",
+   "c": "Materiais sólidos inflamáveis",
    "d": "Paióis de tinta"
   },
   "correta": "c",
@@ -2271,7 +2282,7 @@
   "fonte": "cap 5.txt",
   "enunciado": "O incêndio de classe A ocorre em:",
   "alternativas": {
-   "a": "Liquidos imflamáveis",
+   "a": "Líquidos inflamáveis",
    "b": "Materiais sólidos inflamáveis",
    "c": "Gases",
    "d": "Materiais elétricos"
@@ -2287,7 +2298,7 @@
   "enunciado": "Os extintores de CO2 são utilizados em:",
   "alternativas": {
    "a": "Incêndios de classe A",
-   "b": "Incêndios da líquidos inflamáveis",
+   "b": "Incêndios de líquidos inflamáveis",
    "c": "Incêndios em materiais elétricos",
    "d": "Incêndios em materiais sólidos inflamáveis"
   },
@@ -2303,8 +2314,8 @@
   "alternativas": {
    "a": "Incêndios da classe A",
    "b": "Incêndios em líquidos inflamáveis",
-   "c": "Incêndios emmateriais elétricos",
-   "d": "Incêndios emmateriais sólidos inflamáveis"
+   "c": "Incêndios em materiais elétricos",
+   "d": "Incêndios em materiais sólidos inflamáveis"
   },
   "correta": "b",
   "revisar": false
@@ -2317,8 +2328,8 @@
   "enunciado": "O incêndio da classe B é o:",
   "alternativas": {
    "a": "Que ocorre na presença de agente extintor",
-   "b": "Que ocorre em materiáis sólidos enflamáveis",
-   "c": "Que ocorre em materiasis elétricos",
+   "b": "Que ocorre em materiais sólidos inflamáveis",
+   "c": "Que ocorre em materiais elétricos",
    "d": "Que ocorre em líquidos inflamáveis"
   },
   "correta": "d",
@@ -2343,19 +2354,19 @@
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "Gabarito sem sentido: 'jogá-lo sobre o fogo' não é forma de usar extintor. O extintor de água pressurizada se usa assim: retire o pino, aponte o esguicho para a base das chamas e aperte o gatilho. Os antigos extintores de inversão eram virados de cabeça para baixo.",
   "id": "cap5-016",
   "tema": "incendio",
   "fonte": "cap 5.txt",
   "enunciado": "Para se utilizar o extintor de água, deve-se:",
   "alternativas": {
    "a": "Virar o extintor e direcioná-lo para a base da chama",
-   "b": "Apaertar o gatilho e direcioná-lo para a base da chama",
+   "b": "Apertar o gatilho e direcioná-lo para a base da chama",
    "c": "Puxar o pino de segurança e inverter sua posição",
    "d": "Jogá-lo sobre o fogo"
   },
   "correta": "d",
-  "revisar": false
+  "revisar": true
  },
  {
   "nota": null,
@@ -2377,7 +2388,7 @@
   "id": "cap5-018",
   "tema": "incendio",
   "fonte": "cap 5.txt",
-  "enunciado": "Para se utilizar o extintor de espuma, seve-se:",
+  "enunciado": "Para se utilizar o extintor de espuma, deve-se:",
   "alternativas": {
    "a": "Virar o extintor, com a tampa para baixo, e dirigir o jato sobre a base das chamas",
    "b": "Apertar o gatilho e direcionar o jato para as chamas",
@@ -2442,7 +2453,7 @@
   "fonte": "cap 5.txt",
   "enunciado": "Os extintores portáteis devem ser arrumados em:",
   "alternativas": {
-   "a": "Locais dechados e seguros",
+   "a": "Locais fechados e seguros",
    "b": "Paióis de materiais, atrás de equipamentos pesados",
    "c": "Locais de fácil acesso e de risco de incêndio",
    "d": "Locais de acesso restrito da embarcação"
@@ -2502,7 +2513,7 @@
   "fonte": "cap 5.txt",
   "enunciado": "Devo ter a bordo sempre extintores portáteis:",
   "alternativas": {
-   "a": "Em bom estado de coservação visual",
+   "a": "Em bom estado de conservação visual",
    "b": "Com as revisões anuais dentro da validade",
    "c": "Em número determinado, de acordo com a lotação da embarcação",
    "d": "Próximos ao convés principal"
@@ -2552,7 +2563,7 @@
   "id": "cap5-029",
   "tema": "incendio",
   "fonte": "cap 5.txt",
-  "enunciado": "Os incêndios, em locais de difícil acesso, são combatidos atrvés de:",
+  "enunciado": "Os incêndios, em locais de difícil acesso, são combatidos através de:",
   "alternativas": {
    "a": "Sistemas fixos de geração de gás",
    "b": "Sistemas móveis de pó especial",
@@ -2601,7 +2612,7 @@
   "alternativas": {
    "a": "Se a vítima está com pulso fraco",
    "b": "Se a vítima está com o coração batendo",
-   "c": "Se existe corpos estranhos na sua boca",
+   "c": "Se existem corpos estranhos na sua boca",
    "d": "Se a vítima está com a menina dos olhos dilatada"
   },
   "correta": "c",
@@ -2627,7 +2638,7 @@
   "id": "cap6-004",
   "tema": "socorros",
   "fonte": "cap 6.txt",
-  "enunciado": "Caso seja verificado que, após ter feito a respiração boca a boca, o coração da vítiva ainda não está batendo, o procedimento correto será:",
+  "enunciado": "Caso seja verificado que, após ter feito a respiração boca a boca, o coração da vítima ainda não está batendo, o procedimento correto será:",
   "alternativas": {
    "a": "Continuar a respiração até ela respirar sozinha",
    "b": "Fazer massagem cardíaca externa",
@@ -2657,7 +2668,7 @@
   "id": "cap6-006",
   "tema": "socorros",
   "fonte": "cap 6.txt",
-  "enunciado": "Qual é o outro sintoma que acomapanha a parada cardíaca?",
+  "enunciado": "Qual é o outro sintoma que acompanha a parada cardíaca?",
   "alternativas": {
    "a": "Palidez",
    "b": "Abaixamento rápido da temperatura do corpo",
@@ -2717,11 +2728,11 @@
   "id": "cap6-010",
   "tema": "socorros",
   "fonte": "cap 6.txt",
-  "enunciado": "Quando houver, ao mesmo tempo, paada respiratória e parada cardiaca, como se deve proceder?",
+  "enunciado": "Quando houver, ao mesmo tempo, parada respiratória e parada cardíaca, como se deve proceder?",
   "alternativas": {
-   "a": "Realizar movimentos intercalados, 8 massagens cradíacass e uma respiração boca a boca",
+   "a": "Realizar movimentos intercalados, 8 massagens cardíacas e uma respiração boca a boca",
    "b": "Realizar movimentos intercalados, 1 massagem cardíaca e 8 respirações boca a boca",
-   "c": "Só realizar massagem cardiaca, após a vítima voltar a respirar",
+   "c": "Só realizar massagem cardíaca, após a vítima voltar a respirar",
    "d": "Só realizar respiração boca a boca, após o coração da vítima voltar a bater"
   },
   "correta": "a",
@@ -2736,8 +2747,8 @@
   "alternativas": {
    "a": "Deixar a cabeça da vítima na posição lateral",
    "b": "Deixar a cabeça da vítima na posição normal",
-   "c": "Deixar a cabeça da vítima na voltada para trás",
-   "d": "Deixar a cabeça da vítima na voltada para frente"
+   "c": "Deixar a cabeça da vítima voltada para trás",
+   "d": "Deixar a cabeça da vítima voltada para frente"
   },
   "correta": "c",
   "revisar": true
@@ -2747,14 +2758,17 @@
   "id": "cap6-012",
   "tema": "socorros",
   "fonte": "cap 6.txt",
-  "enunciado": "No caso de fratura de antebraço, podemos imobiliza-lo com:",
+  "enunciado": "No caso de fratura de antebraço, podemos imobilizá-lo com:",
   "alternativas": {
-   "a": "Tábua, papelão ou jormal grosso",
+   "a": "Tábua, papelão ou jornal grosso",
    "b": "Material flexível",
    "c": "Material de borracha sintética",
    "d": "Tiras de pano amarradas no pescoço"
   },
   "correta": "a",
+  "tambem_em": [
+   "S1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -2858,7 +2872,7 @@
   "enunciado": "Qual dos materiais abaixo, eu não utilizaria, para afastar a vítima do contato com a corrente elétrica?",
   "alternativas": {
    "a": "Pedaço de madeira",
-   "b": "Paça de metal",
+   "b": "Peça de metal",
    "c": "Pedaço de pneu",
    "d": "Peça de porcelana"
   },
@@ -2873,7 +2887,7 @@
   "enunciado": "Após a retirada da vítima do contato com a corrente elétrica, caso seja necessário, o que deve ser feito?",
   "alternativas": {
    "a": "Aquecimento do seu corpo",
-   "b": "Dar água e daixá-la sem roupas, num local arejado",
+   "b": "Dar água e deixá-la sem roupas, num local arejado",
    "c": "Realizar respiração boca a boca e massagem cardíaca externa",
    "d": "Lavar a vítima com água e cobri-la com panos limpos"
   },
@@ -2896,19 +2910,19 @@
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "Desatualizada: hoje NÃO se passa nada sobre a queimadura (nem mercurocromo, mertiolate, pomada, manteiga ou pasta de dente). Resfrie com água corrente e cubra com pano limpo e úmido.",
   "id": "cap6-022",
   "tema": "socorros",
   "fonte": "cap 6.txt",
   "enunciado": "Antes de se cobrir as queimaduras, com pano limpo, devemos:",
   "alternativas": {
-   "a": "Aplicar sobre elas pó de café ou açucar",
+   "a": "Aplicar sobre elas pó de café ou açúcar",
    "b": "Colocar manteiga ou banha",
    "c": "Aplicar sobre elas álcool para desinfetar",
-   "d": "Passar mercúro cromo ou mertiolate"
+   "d": "Passar mercurocromo ou mertiolate"
   },
   "correta": "d",
-  "revisar": false
+  "revisar": true
  },
  {
   "nota": null,
@@ -2945,11 +2959,11 @@
   "id": "cap6-025",
   "tema": "socorros",
   "fonte": "cap 6.txt",
-  "enunciado": "Para estancarmos uma homorragia, devemos:",
+  "enunciado": "Para estancarmos uma hemorragia, devemos:",
   "alternativas": {
    "a": "Preparar uma tala",
-   "b": "Cobrí-la com panos limpos",
-   "c": "Abaixar a parte do corpo derida",
+   "b": "Cobri-la com panos limpos",
+   "c": "Abaixar a parte do corpo ferida",
    "d": "Pressionar o local com pano grosso"
   },
   "correta": "d",
@@ -2977,28 +2991,28 @@
   "fonte": "cap 6.txt",
   "enunciado": "Como aplicar o torniquete?",
   "alternativas": {
-   "a": "Utilzando um pano largo e um pedaço de madeira que se fixará ao pano, por meio de um nó e torcendo a madeira, a pressão interromperá a hemorragia",
+   "a": "Utilizando um pano largo e um pedaço de madeira que se fixará ao pano, por meio de um nó e torcendo a madeira, a pressão interromperá a hemorragia",
    "b": "Utilizando um pano grande sobre pressão, no local da hemorragia",
-   "c": "Utilizando uma medeira amarrada no local, por tiras de pano grosso",
-   "d": "Utilizando qualquer material isolante, para ser aplicado, juntamente com uma pomada antiinflamatória"
+   "c": "Utilizando uma madeira amarrada no local, por tiras de pano grosso",
+   "d": "Utilizando qualquer material isolante, para ser aplicado, juntamente com uma pomada anti-inflamatória"
   },
   "correta": "a",
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "Desatualizada: a questão segue a orientação antiga de afrouxar o torniquete de tempos em tempos. Hoje, depois de aplicado, o torniquete NÃO deve ser afrouxado até o atendimento médico; anote a hora da aplicação.",
   "id": "cap6-028",
   "tema": "socorros",
   "fonte": "cap 6.txt",
   "enunciado": "São cuidados importantes com o torniquete, exceto:",
   "alternativas": {
    "a": "Não cobri-lo",
-   "b": "Apertá-lo e sempre que a hemorragia não estantar",
+   "b": "Apertá-lo sempre que a hemorragia não estancar",
    "c": "Nunca desapertá-lo",
    "d": "Não retirá-lo logo que a hemorragia cesse"
   },
   "correta": "c",
-  "revisar": false
+  "revisar": true
  },
  {
   "nota": null,
@@ -3007,12 +3021,15 @@
   "fonte": "cap 6.txt",
   "enunciado": "São atitudes certas, com relação a vítima de grandes hemorragias:",
   "alternativas": {
-   "a": "Não dar líquidos enquanto estiver inconsiente e mantê-la agasalhada",
-   "b": "Nunca desapertar o torniquete, enquanto a hemorragia estiver ocrrendo",
+   "a": "Não dar líquidos enquanto estiver inconsciente e mantê-la agasalhada",
+   "b": "Nunca desapertar o torniquete, enquanto a hemorragia estiver ocorrendo",
    "c": "Verificar se ela respira e fazer massagem cardíaca externa",
    "d": "Desapertar o torniquete, depois de 30 minutos e reapertá-lo, independente de ter parado a hemorragia"
   },
   "correta": "a",
+  "tambem_em": [
+   "s2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3034,16 +3051,16 @@
   "revisar": false
  },
  {
-  "nota": "A portaria citada é antiga (hoje vale a NORMAM-211), mas a resposta continua correta.",
+  "nota": "Hoje a NORMAM-211 exige um colete por pessoa a bordo (de acordo com a lotação), em local de fácil acesso.",
   "id": "cap7-001",
   "tema": "sobrevivencia",
   "fonte": "cap 7.txt",
-  "enunciado": "Para que serve o colete salva-vidas, que deverá ser guardado a bordo, em quantidade exigida pela Portaria 0026/94, da DPC?",
+  "enunciado": "Para que serve o colete salva-vidas, que deverá ser guardado a bordo, na quantidade exigida pela norma da DPC?",
   "alternativas": {
-   "a": "Para ser vestido, no caso de ter que se abandonar a embarcação, para que o naufrágo flutue com ele",
+   "a": "Para ser vestido, no caso de ter que se abandonar a embarcação, para que o náufrago flutue com ele",
    "b": "Para ser vestido, no caso de incêndio a bordo, como roupa de proteção",
    "c": "Para ser utilizado, como material de controle de avarias, no caso de acidentes com o casco da embarcação",
-   "d": "Para ser utilizado, como meio de flutuação, quando o passageiro desejar pelar na água, para nadar um pouco"
+   "d": "Para ser utilizado, como meio de flutuação, quando o passageiro desejar pular na água, para nadar um pouco"
   },
   "correta": "a",
   "tambem_em": [
@@ -3206,11 +3223,11 @@
   "id": "cap7-012",
   "tema": "sobrevivencia",
   "fonte": "cap 7.txt",
-  "enunciado": "Devemos nadar, para nos afastar da embarcação acidentada, o mais rápido possívl. Para isso devemos:",
+  "enunciado": "Devemos nadar, para nos afastar da embarcação acidentada, o mais rápido possível. Para isso devemos:",
   "alternativas": {
    "a": "Nadar na superfície, com o rosto sempre para cima",
    "b": "Nadar de costas para as ondas ou marolar",
-   "c": "Nadar contra a correnteza e se, for o caso, por baixo d'água, até afastarmos o risco de óleo, na superfície",
+   "c": "Nadar contra a correnteza e, se for o caso, por baixo d'água, até afastarmos o risco de óleo, na superfície",
    "d": "Nadar espalhando o óleo, que esteja pegando fogo, e respirando o mais rápido que pudermos"
   },
   "correta": "c",
@@ -3221,7 +3238,7 @@
   "id": "cap7-013",
   "tema": "sobrevivencia",
   "fonte": "cap 7.txt",
-  "enunciado": "Caso não haja vazamento de óleo e riscos de incêndio, nas proximidades da embarcação, devemos nos afastar dala:",
+  "enunciado": "Caso não haja vazamento de óleo e riscos de incêndio, nas proximidades da embarcação, devemos nos afastar dela:",
   "alternativas": {
    "a": "Nadando sempre em direção a costa",
    "b": "Nadando a favor da correnteza",
@@ -3303,7 +3320,7 @@
   "id": "cap7-018",
   "tema": "sobrevivencia",
   "fonte": "cap 7.txt",
-  "enunciado": "O excesso de peso, em partes altas da embarcação ou, má distribuição de pesos, em relação às laterais dda embarcação, prejudica a:",
+  "enunciado": "O excesso de peso, em partes altas da embarcação ou, má distribuição de pesos, em relação às laterais da embarcação, prejudica a:",
   "alternativas": {
    "a": "Estabilidade da embarcação",
    "b": "Estanqueidade da embarcação",
@@ -3311,6 +3328,9 @@
    "d": "Economia de combustível"
   },
   "correta": "a",
+  "tambem_em": [
+   "S1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3366,7 +3386,7 @@
   "id": "cap7-022",
   "tema": "sobrevivencia",
   "fonte": "cap 7.txt",
-  "enunciado": "Para improvisar meterial flutuante, em caso de naufrágio, devemos utilizar, exceto:",
+  "enunciado": "Para improvisar material flutuante, em caso de naufrágio, devemos utilizar, exceto:",
   "alternativas": {
    "a": "Pneu",
    "b": "Latões ou barris",
@@ -3383,8 +3403,8 @@
   "fonte": "cap 7.txt",
   "enunciado": "No caso de afogamento, proceder do seguinte modo:",
   "alternativas": {
-   "a": "Deite o afogado de lado, para vomitar a água que bebeu, tire a roupa molhada e aqueã-o",
-   "b": "Deite o afogado de barriga para cima, para ele poder respirar melhor e, nunca lhe dê babidas quentes",
+   "a": "Deite o afogado de lado, para vomitar a água que bebeu, tire a roupa molhada e aqueça-o",
+   "b": "Deite o afogado de barriga para cima, para ele poder respirar melhor e, nunca lhe dê bebidas quentes",
    "c": "Deite o afogado de lado e faça-o vomitar, depois aqueça-o com um cobertor",
    "d": "Deite o afogado de lado e faça respiração boca a boca"
   },
@@ -3402,10 +3422,10 @@
   "fonte": "cap 7.txt",
   "enunciado": "Caso o afogado não esteja respirando, qual o procedimento correto?",
   "alternativas": {
-   "a": "Detá-lo de lado, limpar sua boca de objetos que obstruam sua respiração e realizar a respiração boca a boca",
-   "b": "Detá-lo de barriga para baixo e fazer massagem nas costas",
-   "c": "Detá-lo de lado e iniciar a massagem cardíaca externa",
-   "d": "Detá-lo de frente e iniciar a massagem cardíaca externa"
+   "a": "Deitá-lo de lado, limpar sua boca de objetos que obstruam sua respiração e realizar a respiração boca a boca",
+   "b": "Deitá-lo de barriga para baixo e fazer massagem nas costas",
+   "c": "Deitá-lo de lado e iniciar a massagem cardíaca externa",
+   "d": "Deitá-lo de frente e iniciar a massagem cardíaca externa"
   },
   "correta": "a",
   "revisar": true
@@ -3441,11 +3461,11 @@
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "Regra popular sem base confiável: a coral-verdadeira, muito venenosa, tem pupila redonda e cauda fina. Na dúvida, trate toda picada de cobra como grave e procure atendimento (SAMU 192).",
   "id": "cap7-027",
   "tema": "sobrevivencia",
   "fonte": "cap 7.txt",
-  "enunciado": "As cobras podem ser identificadas como venenoss, ou não, através de:",
+  "enunciado": "As cobras podem ser identificadas como venenosas, ou não, através de:",
   "alternativas": {
    "a": "Suas pupilas e seu rabo",
    "b": "Seu rabo e sua coloração",
@@ -3453,14 +3473,14 @@
    "d": "Seu rabo e seu comprimento"
   },
   "correta": "a",
-  "revisar": false
+  "revisar": true
  },
  {
   "nota": null,
   "id": "cap7-028",
   "tema": "sobrevivencia",
   "fonte": "cap 7.txt",
-  "enunciado": "A maior cobra que exite e, passa quase toda a vida na água, é:",
+  "enunciado": "A maior cobra que existe e, passa quase toda a vida na água, é:",
   "alternativas": {
    "a": "Jibóia",
    "b": "Coral",
@@ -3509,14 +3529,14 @@
   "alternativas": {
    "a": "Cumprir e fazer cumprir as leis em vigor e o que determina o RTM",
    "b": "Inspecionar sua embarcação, pelo menos uma vez por dia, para verificar condições anormais",
-   "c": "Cumprir as disposições previstas, nas intruções sobre os meios de salvamento a bordo",
+   "c": "Cumprir as disposições previstas, nas instruções sobre os meios de salvamento a bordo",
    "d": "Manter a derrota determinada e os portos de escala da embarcação"
   },
   "correta": "b",
   "revisar": true
  },
  {
-  "nota": null,
+  "nota": "Questão confusa, de regulamento antigo (RTM): a alternativa marcada descreve um dever do tripulante com redação truncada. Não use como referência.",
   "id": "cap8-002",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3528,7 +3548,7 @@
    "d": "Cumprir e fazer cumprir o RIPEAM"
   },
   "correta": "c",
-  "revisar": false
+  "revisar": true
  },
  {
   "nota": null,
@@ -3538,7 +3558,7 @@
   "enunciado": "Toda embarcação deve ser inscrita no(a):",
   "alternativas": {
    "a": "Diretoria de Portos e Costas (DPC)",
-   "b": "Capitania dos Portos ou orgâos subordinados",
+   "b": "Capitania dos Portos ou órgãos subordinados",
    "c": "Tribunal Marítimo",
    "d": "Prefeitura Naval"
   },
@@ -3552,10 +3572,10 @@
   "fonte": "cap 8.txt",
   "enunciado": "O registro da embarcação é feito no(a):",
   "alternativas": {
-   "a": "Tribunal Marítimo, com a expedição da Provisão de Registro de Propriedade MArítima",
-   "b": "Capitania dos Portos ou orgãos subordinados, com a emissão do Registro de Propriedade (RP)",
+   "a": "Tribunal Marítimo, com a expedição da Provisão de Registro de Propriedade Marítima",
+   "b": "Capitania dos Portos ou órgãos subordinados, com a emissão do Registro de Propriedade (RP)",
    "c": "DPC, com a emissão do Certificado de Registro de Embarcação (CRE)",
-   "d": "Orgão de inscrição onde será emitido, além do Certificado de Inscrição, o Certificado de Registro de Propriedade Marítima (CRPM)"
+   "d": "Órgão de inscrição onde será emitido, além do Certificado de Inscrição, o Certificado de Registro de Propriedade Marítima (CRPM)"
   },
   "correta": "a",
   "revisar": false
@@ -3580,7 +3600,7 @@
   "id": "cap8-007",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
-  "enunciado": "É passivel de ocorrer interrupção de singradura, nos casos abaixo, exceto quando a:",
+  "enunciado": "É passível de ocorrer interrupção de singradura, nos casos abaixo, exceto quando a:",
   "alternativas": {
    "a": "Embarcação estiver com excesso de lotação",
    "b": "Embarcação estiver em péssimo estado de conservação",
@@ -3595,7 +3615,7 @@
   "id": "cap8-008",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
-  "enunciado": "É passivel de ocorrer a apreensão da embarcação, quando:",
+  "enunciado": "É passível de ocorrer a apreensão da embarcação, quando:",
   "alternativas": {
    "a": "Estiver em péssimo estado de conservação",
    "b": "Trafegar em áreas de segurança",
@@ -3640,7 +3660,7 @@
   "id": "cap8-011",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
-  "enunciado": "Área seletivas são áreas:",
+  "enunciado": "Áreas seletivas são áreas:",
   "alternativas": {
    "a": "De limites de navegação",
    "b": "De tráfego proibido",
@@ -3691,7 +3711,7 @@
   "enunciado": "Os coletes salva-vidas classe III são exigidos nas embarcações de esporte e recreio:",
   "alternativas": {
    "a": "Apenas para as de interior de porto",
-   "b": "Apenas para as d alto-mar",
+   "b": "Apenas para as de alto-mar",
    "c": "Para as de alto-mar e navegação costeira",
    "d": "Apenas para as de navegação costeira"
   },
@@ -3708,7 +3728,7 @@
    "a": "Dotação de duas bóias circulares com fumígeno, retinida e dispositivo de iluminação automática",
    "b": "Dotação de duas bóias circulares, uma com fumígeno e a outra com dispositivo de iluminação automática",
    "c": "Dotação de duas bóias circulares comuns e uma caixa de primeiros socorros",
-   "d": "Dotação de uma bóia circulare, com retinida e uma bóia circular, com fumígeno"
+   "d": "Dotação de uma bóia circular, com retinida e uma bóia circular, com fumígeno"
   },
   "correta": "a",
   "revisar": true
@@ -3720,9 +3740,9 @@
   "fonte": "cap 8.txt",
   "enunciado": "São documentos necessários a bordo da embarcação de esporte e recreio:",
   "alternativas": {
-   "a": "RIPEAM ou seu quadro rresumo",
+   "a": "RIPEAM ou seu quadro resumo",
    "b": "Registro de Propriedade do Tribunal Marítimo",
-   "c": "Carts náuticas atualizadas da área onde normalmente trafega",
+   "c": "Cartas náuticas atualizadas da área onde normalmente trafega",
    "d": "Documento de habilitação do condutor"
   },
   "correta": "b",
@@ -3767,8 +3787,8 @@
   "alternativas": {
    "a": "De alto-mar e da navegação costeira",
    "b": "Somente de alto-mar",
-   "c": "Da nevagação interior",
-   "d": "Somente da navagação costeira e de interior"
+   "c": "Da navegação interior",
+   "d": "Somente da navegação costeira e de interior"
   },
   "correta": "a",
   "revisar": false
@@ -3826,10 +3846,10 @@
   "id": "cap8-023",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
-  "enunciado": "Qual a idade mínima e que restrição deve ser cumprida, para habilitação a Veleiro",
+  "enunciado": "Qual a idade mínima e que restrição deve ser cumprida, para habilitação a Veleiro?",
   "alternativas": {
-   "a": "10 anos e deve ser habilitado em exame na Capitania do Portos",
-   "b": "12 anos e deve ser habilitado em exame na Capitania do Portos",
+   "a": "10 anos e deve ser habilitado em exame na Capitania dos Portos",
+   "b": "12 anos e deve ser habilitado em exame na Capitania dos Portos",
    "c": "8 anos e deverá ser filiado a um clube náutico, marina organizada ou grupo de escoteiros do mar",
    "d": "16 anos e deverá ser filiado a um clube náutico, marina organizada ou grupo de escoteiros do mar"
   },
@@ -3876,10 +3896,10 @@
   "fonte": "cap 8.txt",
   "enunciado": "São duas situações, que geram o cancelamento da inscrição da embarcação:",
   "alternativas": {
-   "a": "O nome igual a de outra já inscrita e a sua apreensão",
+   "a": "O nome igual ao de outra já inscrita e a sua apreensão",
    "b": "O naufrágio e o abandono",
    "c": "Sua apreensão e a morte de seu proprietário",
-   "d": "A morte de seu proprietário e asua colisão, com morte acidental"
+   "d": "A morte de seu proprietário e a sua colisão, com morte acidental"
   },
   "correta": "b",
   "revisar": false
@@ -3904,7 +3924,7 @@
   "id": "cap8-029",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
-  "enunciado": "Quando uma embarcação classificada como D-2-j estiver navegando em águas interiores, qual a sua dotação mínima exigida, quando a savatagem e equipagem de navegação?",
+  "enunciado": "Quando uma embarcação classificada como D-2-j estiver navegando em águas interiores, qual a sua dotação mínima exigida, quanto à salvatagem e equipagem de navegação?",
   "alternativas": {
    "a": "A da navegação de interior de porto",
    "b": "A da navegação de alto-mar",
@@ -3919,7 +3939,7 @@
   "id": "cap8-030",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
-  "enunciado": "A embarcação G-2-j poder ser conduzida por:",
+  "enunciado": "A embarcação G-2-j pode ser conduzida por:",
   "alternativas": {
    "a": "Qualquer Arrais Amador",
    "b": "Um Veleiro experiente",
@@ -3934,7 +3954,7 @@
   "id": "anexo-001",
   "tema": "legislacao",
   "fonte": "anexo.txt",
-  "enunciado": "A distância proibida ao tráfego de embarcações nas proximidades das plataformas de prospecção de Petróleo é de:",
+  "enunciado": "A distância proibida ao tráfego de embarcações nas proximidades das plataformas de prospecção de petróleo é de:",
   "alternativas": {
    "a": "Duzentos metros",
    "b": "Quinhentos metros",
@@ -3953,7 +3973,7 @@
   "alternativas": {
    "a": "Mar aberto de longo curso",
    "b": "Mar aberto de cabotagem",
-   "c": "Mar abarto de apoio marítimo",
+   "c": "Mar aberto de apoio marítimo",
    "d": "Apoio portuário"
   },
   "correta": "b",
@@ -3984,7 +4004,7 @@
    "a": "Precaver acidentes a bordo",
    "b": "Evitar estado de choque",
    "c": "Evitar hipotermia",
-   "d": "Evitar emorragia"
+   "d": "Evitar hemorragia"
   },
   "correta": "b",
   "revisar": false
@@ -4013,7 +4033,7 @@
   "alternativas": {
    "a": "Pulso fraco, temperatura baixa",
    "b": "Dor de cabeça, pulso forte e rápido",
-   "c": "Temperatura elevada, rosto aogueado",
+   "c": "Temperatura elevada, rosto afogueado",
    "d": "Pele quente e seca, geralmente desacordado"
   },
   "correta": "a",
@@ -4054,7 +4074,7 @@
   "id": "anexo-009",
   "tema": "legislacao",
   "fonte": "anexo.txt",
-  "enunciado": "Conduzir a embarcação em estado de embriaguez e/ou fazer uso de substâncias entorpecente Ou tóxicas, quando não constituir crime previsto em lei, ao infrator imputar-se-á penalidade de:",
+  "enunciado": "Conduzir a embarcação em estado de embriaguez e/ou fazer uso de substâncias entorpecentes ou tóxicas, quando não constituir crime previsto em lei, ao infrator imputar-se-á penalidade de:",
   "alternativas": {
    "a": "Multa",
    "b": "Apreensão do certificado de habilitação",
@@ -4065,11 +4085,11 @@
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "Questão incoerente: o perigo isolado é preto com faixas horizontais encarnadas (e 2 esferas pretas no tope). Não existe boia branca e encarnada com base preta, e as alternativas 'Perigo isolado' e 'Perigo isolado, pedra no meio do canal' dizem praticamente o mesmo.",
   "id": "anexo-010",
   "tema": "balizamento",
   "fonte": "anexo.txt",
-  "enunciado": "Navegando, observou-se uma bóia cônica com faixas horizontais nas cores branca, encarnada, tendo Na base uma faixa preta, isto significa:",
+  "enunciado": "Navegando, observou-se uma bóia cônica com faixas horizontais nas cores branca, encarnada, tendo na base uma faixa preta, isto significa:",
   "alternativas": {
    "a": "Perigo isolado",
    "b": "Perigo isolado, pedra no meio do canal",
@@ -4077,17 +4097,17 @@
    "d": "Tráfego proibido"
   },
   "correta": "b",
-  "revisar": false
+  "revisar": true
  },
  {
   "nota": null,
   "id": "anexo-011",
   "tema": "incendio",
   "fonte": "anexo.txt",
-  "enunciado": "Temperatura e ignição é:",
+  "enunciado": "Temperatura de ignição é:",
   "alternativas": {
    "a": "A temperatura muito baixa",
-   "b": "A temperatura de 100 gC",
+   "b": "A temperatura de 100 °C",
    "c": "Uma temperatura adequada a combustão",
    "d": "Ponto de fulgor de um combustível"
   },
@@ -4114,12 +4134,12 @@
   "id": "anexo-013",
   "tema": "navegacao",
   "fonte": "anexo.txt",
-  "enunciado": "Qual a convenção Internacional que torna obrigatório a todos os navios disponham de cartas, listas de faróis e demais publicações náuticas?",
+  "enunciado": "Qual a convenção Internacional que torna obrigatório que todos os navios disponham de cartas, listas de faróis e demais publicações náuticas?",
   "alternativas": {
    "a": "Ripeam",
    "b": "Solas",
    "c": "Almanaque náutico",
-   "d": "RLesta"
+   "d": "RLESTA"
   },
   "correta": "b",
   "revisar": false
@@ -4144,7 +4164,7 @@
   "id": "anexo-015",
   "tema": "balizamento",
   "fonte": "anexo.txt",
-  "enunciado": "Os sinais laterais cardinais, de perigo isolado, de águas seguras e especiais, usados de forma considerada constituem o:",
+  "enunciado": "Os sinais laterais, cardinais, de perigo isolado, de águas seguras e especiais, usados em conjunto, constituem o:",
   "alternativas": {
    "a": "Sistema eletrônico de posição",
    "b": "Sistema de balizamento",
@@ -4161,10 +4181,10 @@
   "fonte": "anexo.txt",
   "enunciado": "As luzes determinadas pelo Ripeam:",
   "alternativas": {
-   "a": "Ajudam o navegante a ver para onde esta indo",
-   "b": "Necessitam estar plenamente ligada",
-   "c": "Podem ser exibidas do por ao nascer do sol",
-   "d": "Devem ser exibidas durante períodos de visibilidade restrita e durante todo o período do por do ao nascer do sol"
+   "a": "Ajudam o navegante a ver para onde está indo",
+   "b": "Necessitam estar plenamente ligadas",
+   "c": "Podem ser exibidas do pôr ao nascer do sol",
+   "d": "Devem ser exibidas durante períodos de visibilidade restrita e durante todo o período do pôr ao nascer do sol"
   },
   "correta": "d",
   "revisar": false
@@ -4185,7 +4205,7 @@
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "O gabarito antigo marca 'deve ser mantida pela popa', mas o correto é nunca perder a vítima de vista (uma pessoa só fica apontando para ela). A vítima deve ficar longe da popa, onde está o hélice.",
   "id": "anexo-018",
   "tema": "sobrevivencia",
   "fonte": "anexo.txt",
@@ -4196,7 +4216,7 @@
    "c": "Deve ser mantida pela popa da embarcação",
    "d": "Deve nadar a favor do vento"
   },
-  "correta": "c",
+  "correta": "a",
   "revisar": false
  },
  {
@@ -4222,7 +4242,7 @@
   "enunciado": "Qual a finalidade de RIPEAM?",
   "alternativas": {
    "a": "Regulamentar as manobras, luzes de navegação e de condições especiais, em águas de jurisdição nacional",
-   "b": "Estabelecer regras para condução de embarcações bem como, informar através de sinais sonoros, luzes e Marcas, de nossas intenções de manobras afim de evitar abalroamento",
+   "b": "Estabelecer regras para condução de embarcações bem como, informar através de sinais sonoros, luzes e marcas, de nossas intenções de manobras a fim de evitar abalroamento",
    "c": "Evitar colisão em áreas marítimas consideradas desabrigadas",
    "d": "Evitar a colisão em mar aberto, e em águas internacionais, através de regras de governo, luzes e marcas"
   },
@@ -4234,9 +4254,9 @@
   "id": "anexo-021",
   "tema": "ripeam",
   "fonte": "anexo.txt",
-  "enunciado": "O que se entende por \"VELOCIDADE DE SEGURANÇA\"",
+  "enunciado": "O que se entende por \"VELOCIDADE DE SEGURANÇA\"?",
   "alternativas": {
-   "a": "É a velocidade máxima permitida em um determinada região de tráfego",
+   "a": "É a velocidade máxima permitida em uma determinada região de tráfego",
    "b": "É a velocidade ideal de cruzeiro para condições que exijam maiores cuidados",
    "c": "É a velocidade que possibilita uma ação apropriada, possível de evitar uma colisão e de parar a embarcação a uma distância segura",
    "d": "É a velocidade mínima permitida em determinada região"
@@ -4251,7 +4271,7 @@
   "fonte": "anexo.txt",
   "enunciado": "Os incêndios da classe \"D\" devem ser combatidos fundamentalmente com:",
   "alternativas": {
-   "a": "Pó Químico",
+   "a": "Pó químico",
    "b": "CO2",
    "c": "Água",
    "d": "Espuma"
@@ -4268,7 +4288,7 @@
   "alternativas": {
    "a": "Boiar de costas",
    "b": "Boiar de bruços",
-   "c": "Mergular o rosto",
+   "c": "Mergulhar o rosto",
    "d": "Nadar batendo fortemente os pés"
   },
   "correta": "c",
@@ -4290,26 +4310,26 @@
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "O gabarito antigo marca 'suspensão do título de inscrição', mas pelo RLESTA a velocidade superior à permitida é punida com multa e suspensão do certificado de habilitação (até 30 dias). A suspensão do TIE não existe como penalidade.",
   "id": "anexo-025",
   "tema": "legislacao",
   "fonte": "anexo.txt",
   "enunciado": "Trafegar em velocidade superior a permitida constitui infração sujeita a penalidade de:",
   "alternativas": {
-   "a": "Suspensão do título de instrição da embarcação",
+   "a": "Suspensão do título de inscrição da embarcação",
    "b": "Apreensão da embarcação",
    "c": "Suspensão do piloto da embarcação",
    "d": "Multa ou suspensão do certificado de habilitação"
   },
-  "correta": "a",
-  "revisar": false
+  "correta": "d",
+  "revisar": true
  },
  {
   "nota": null,
   "id": "anexo-026",
   "tema": "balizamento",
   "fonte": "anexo.txt",
-  "enunciado": "No balizamento fluvial observou-se uma placa retangular Vermelha contendo uma faixa larga horizontal branca ao meio, significa:",
+  "enunciado": "No balizamento fluvial observou-se uma placa retangular vermelha contendo uma faixa larga horizontal branca ao meio, significa:",
   "alternativas": {
    "a": "Tráfego proibido",
    "b": "Tráfego pelo meio do canal",
@@ -4328,8 +4348,8 @@
   "alternativas": {
    "a": "De usar buzina ou outro dispositivo que a substitua",
    "b": "De exibir luzes e marcas",
-   "c": "De exibir luz intermitente amarela de navegação á noite",
-   "d": "De exibir uma luz encarnada circular á noite"
+   "c": "De exibir luz intermitente amarela de navegação à noite",
+   "d": "De exibir uma luz encarnada circular à noite"
   },
   "correta": "b",
   "revisar": false
@@ -4516,7 +4536,7 @@
   "fonte": "S1.pdf",
   "enunciado": "Havendo corrente de maré no local de atracação de uma embarcação, nós devemos aproveitar seu efeito e:",
   "alternativas": {
-   "a": "Atracar contra a corrente, passando se um cabo dizendo (na direção) para vante e outro dizendo para ré",
+   "a": "Atracar contra a corrente, passando-se um cabo dizendo (na direção) para vante e outro dizendo para ré",
    "b": "Nunca devemos atracar contra a corrente",
    "c": "Atracar com um cabo dizendo para vante e outro dizendo para ré",
    "d": "Atracar a favor da corrente, para aproveitar seu efeito de encostar a embarcação ao cais",
@@ -4556,21 +4576,6 @@
   "tambem_em": [
    "s3.pdf"
   ],
-  "revisar": false
- },
- {
-  "id": "s1-010",
-  "tema": "marinharia",
-  "fonte": "S1.pdf",
-  "enunciado": "Suspender, em manobra, é:",
-  "alternativas": {
-   "a": "Desamarrar a embarcação de uma boia",
-   "b": "Baixar um peso para o cais, o que suspende a embarcação",
-   "c": "Levantar um peso, a bordo",
-   "d": "Sair com a embarcação do cais",
-   "e": "Sair com a embarcação do local de fundeio, recolhendo a âncora"
-  },
-  "correta": "e",
   "revisar": false
  },
  {
@@ -4640,43 +4645,13 @@
   "revisar": false
  },
  {
-  "id": "s1-015",
-  "tema": "marinharia",
-  "fonte": "S1.pdf",
-  "enunciado": "O excesso de peso em partes altas da embarcação ou má distribuição de pesos em relação às laterais da embarcação, prejudica a:",
-  "alternativas": {
-   "a": "Estanqueidade da embarcação",
-   "b": "Estabilidade da embarcação",
-   "c": "Flutuabilidade direcional",
-   "d": "Velocidade máxima a ser atingida pela embarcação",
-   "e": "Economia de combustível"
-  },
-  "correta": "b",
-  "revisar": false
- },
- {
-  "id": "s1-016",
-  "tema": "socorros",
-  "fonte": "S1.pdf",
-  "enunciado": "No caso de fratura de antebraço, podemos imobilizá-lo com:",
-  "alternativas": {
-   "a": "Bandagens de algodão esterilizado",
-   "b": "Material flexível",
-   "c": "Material de borracha sintética",
-   "d": "Tiras de pano amarradas no pescoço",
-   "e": "Tábua, papelão ou jornal grosso"
-  },
-  "correta": "e",
-  "revisar": false
- },
- {
   "id": "s1-018",
   "tema": "incendio",
   "fonte": "S1.pdf",
   "enunciado": "Os locais adequados para armazenar material combustível, a bordo de embarcações, são os compartimentos:",
   "alternativas": {
    "a": "Localizados no convés principal",
-   "b": "Localizados abaixo da linha d água",
+   "b": "Localizados abaixo da linha d'água",
    "c": "Localizados ao lado dos motores",
    "d": "Localizados no convés superior",
    "e": "De fácil acesso"
@@ -4818,7 +4793,8 @@
    "e": "Para todas as embarcações de médio ou grande porte, quando navegando em qualquer área de navegação"
   },
   "correta": "e",
-  "revisar": false
+  "revisar": true,
+  "nota": "Desatualizada: pela NORMAM-211 (2026), os pirotécnicos são obrigatórios em toda embarcação na navegação costeira (2 foguetes, 2 fachos e 2 fumígenos) e oceânica (4 de cada). Na interior, só as de grande porte (24 m ou mais) levam um facho manual."
  },
  {
   "id": "s1-028",
@@ -4881,16 +4857,16 @@
    "e": "Terço inferior do osso esterno"
   },
   "correta": "e",
-  "revisar": true,
-  "nota": "Questão de material antigo (1996). Pela diretriz atual de RCP para leigos, comece pelas compressões torácicas no centro do peito, 100 a 120 por minuto (30 compressões : 2 ventilações se souber ventilar). Na prova, marque a resposta do gabarito."
+  "revisar": false,
+  "nota": "Correta também pela diretriz atual: as compressões são feitas na metade inferior do esterno, no centro do peito, 100 a 120 por minuto."
  },
  {
   "id": "s1-032",
   "tema": "ripeam",
   "fonte": "S1.pdf",
-  "enunciado": "Uma embarcação sem governo \"de dia\" e sem segmento deve exibir:",
+  "enunciado": "Uma embarcação sem governo \"de dia\" e sem seguimento deve exibir:",
   "alternativas": {
-   "a": "Uma réplica exata da bandeira \"A'' do Código Internacional de Sinais, colocada à altura mínima de 1 metro",
+   "a": "Uma réplica exata da bandeira \"A\" do Código Internacional de Sinais, colocada à altura mínima de 1 metro",
    "b": "Três esferas dispostas em linha vertical",
    "c": "Três marcas dispostas em linha vertical, onde melhor possam ser vistas, sendo a marca superior e a inferior esferas e a do meio uma marca em forma de dois cones com a base unida",
    "d": "Uma esfera onde melhor possa ser vista",
@@ -4903,7 +4879,7 @@
   "id": "s1-033",
   "tema": "ripeam",
   "fonte": "S1.pdf",
-  "enunciado": "De acordo com o Regulamento Internacional Para Evitar Abalroamentos no Mar (RIPEAM), em um canal estreito, onde só haverá ultrapassar passagem segura se ambas as embarcações concordarem com a manobra, qual é o significado de dois apitos longos seguidos de dois apitos curtos?",
+  "enunciado": "De acordo com o Regulamento Internacional Para Evitar Abalroamentos no Mar (RIPEAM), em um canal estreito, onde só haverá passagem segura se ambas as embarcações concordarem com a manobra, qual é o significado de dois apitos longos seguidos de dois apitos curtos?",
   "alternativas": {
    "a": "Intenciono guinar para bombordo",
    "b": "Embarcação fundeada em baixa visibilidade",
@@ -4991,7 +4967,7 @@
   "alternativas": {
    "a": "A menos de 300 (trezentos) metros das plataformas de petróleo",
    "b": "A menos de 200 (duzentos) metros das instalações militares",
-   "c": "Áreas próximas às usinas hidrelétricas, termoelétricas e núcleo elétricas, cujos limites serão fixados e divulgados pelas concessionárias responsáveis pelo reservatório de água, em coordenação com o CP, DL ou AG da área",
+   "c": "Áreas próximas às usinas hidrelétricas, termoelétricas e nucleoelétricas, cujos limites serão fixados e divulgados pelas concessionárias responsáveis pelo reservatório de água, em coordenação com o CP, DL ou AG da área",
    "d": "Canais de acesso aos portos",
    "e": "Fundeadouros de navios mercantes"
   },
@@ -5032,7 +5008,7 @@
   "id": "s2-002",
   "tema": "ripeam",
   "fonte": "s2.pdf",
-  "enunciado": "Uma luz branca contínua, situada no mastro da embarcação visível de quem vem de través ou de proa em um setor horizontal de 225° chama se:",
+  "enunciado": "Uma luz branca contínua, situada no mastro da embarcação visível de quem vem de través ou de proa em um setor horizontal de 225° chama-se:",
   "alternativas": {
    "a": "Luz de alcançado",
    "b": "Luz de colisão",
@@ -5068,7 +5044,7 @@
   "id": "s2-004",
   "tema": "legislacao",
   "fonte": "s2.pdf",
-  "enunciado": "A prerrogativa de estabelecer o valor da multa e o período de suspensão ao Certificado de Habilitação, respeitados os limites estipulados na RESTA é da competência:",
+  "enunciado": "A prerrogativa de estabelecer o valor da multa e o período de suspensão ao Certificado de Habilitação, respeitados os limites estipulados no RLESTA é da competência:",
   "alternativas": {
    "a": "Da prefeitura local",
    "b": "Do Governo estadual",
@@ -5098,15 +5074,18 @@
   "id": "s2-006",
   "tema": "marinharia",
   "fonte": "s2.pdf",
-  "enunciado": "Não partes de uma embarcação:",
+  "enunciado": "São partes de uma embarcação:",
   "alternativas": {
-   "a": "A vante, a ré e meia- nau",
+   "a": "A vante, a ré e meia-nau",
    "b": "Boreste bombordo e trim",
    "c": "Convés, costado, quilha",
-   "d": "Través calado e boca- livre",
+   "d": "Través calado e boca-livre",
    "e": "Convés, quilha e banda"
   },
   "correta": "c",
+  "tambem_em": [
+   "s3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5116,9 +5095,9 @@
   "enunciado": "Se um barco está derrabado ele está com:",
   "alternativas": {
    "a": "Muito peso na quilha e leve na popa",
-   "b": "Muito peso na proa e pouco peso na polpa",
-   "c": "Muito peso na proa e popa e pouco peso na meia- nau",
-   "d": "Muito peso a meia -nau e pouco peso na proa e popa",
+   "b": "Muito peso na proa e pouco peso na popa",
+   "c": "Muito peso na proa e popa e pouco peso na meia-nau",
+   "d": "Muito peso a meia-nau e pouco peso na proa e popa",
    "e": "Muito peso na popa e pouco peso na proa"
   },
   "correta": "e",
@@ -5132,9 +5111,9 @@
   "alternativas": {
    "a": "Em qualquer lado",
    "b": "Próximo à margem de seu boreste",
-   "c": "Próximo à margem direita do no",
+   "c": "Próximo à margem direita do rio",
    "d": "Próximo à margem de seu bombordo",
-   "e": "Telo centro do no"
+   "e": "Pelo centro do rio"
   },
   "correta": "b",
   "revisar": false
@@ -5161,7 +5140,7 @@
   "enunciado": "Os coletes da classe V são destinados às embarcações:",
   "alternativas": {
    "a": "Miúdas",
-   "b": "De nos e lagos",
+   "b": "De rios e lagos",
    "c": "Lazer",
    "d": "De grande porte",
    "e": "De médio porte"
@@ -5189,7 +5168,7 @@
   "id": "s2-013",
   "tema": "marinharia",
   "fonte": "s2.pdf",
-  "enunciado": "O leme de um barco, posicionado na popa, dará a direção desejada para um barco. Quando giramos o Timão para a direita um barco em movimento também tomará a direção de boreste e o Leme terá um ângulo:",
+  "enunciado": "O leme de um barco, posicionado na popa, dará a direção desejada para um barco. Quando giramos o timão para a direita um barco em movimento também tomará a direção de boreste e o leme terá um ângulo:",
   "alternativas": {
    "a": "Para bombordo",
    "b": "Para a popa",
@@ -5204,9 +5183,9 @@
   "id": "s2-014",
   "tema": "ripeam",
   "fonte": "s2.pdf",
-  "enunciado": "De acordo com o regulamento Internacional para evitar abalroamentos no mar (RIPEAM), o comandante de uma embarcação navegando num canal Estreito e que se aproxime de uma curva sem visibilidade ao ouvir um apito longo de outra embarcação vindo pela proa deverá:",
+  "enunciado": "De acordo com o regulamento Internacional para evitar abalroamentos no mar (RIPEAM), o comandante de uma embarcação navegando num canal estreito e que se aproxime de uma curva sem visibilidade ao ouvir um apito longo de outra embarcação vindo pela proa deverá:",
   "alternativas": {
-   "a": "Ter a velocidade e soar um apito curto",
+   "a": "Manter a velocidade e soar um apito curto",
    "b": "Diminuir a velocidade e soar um apito longo",
    "c": "Soar dois apitos curtos",
    "d": "Soar dois apitos longos",
@@ -5332,7 +5311,7 @@
   "fonte": "s2.pdf",
   "enunciado": "Qual a expressão usada por uma estação controladora de rede, em uma frequência de emergência, durante uma situação de Socorro?",
   "alternativas": {
-   "a": "Cambio final",
+   "a": "Câmbio final",
    "b": "Silêncio",
    "c": "Aguarde",
    "d": "Separa",
@@ -5348,7 +5327,7 @@
   "id": "s2-025",
   "tema": "ripeam",
   "fonte": "s2.pdf",
-  "enunciado": "De acordo com o regulamento Internacional para evitar abalroamentos no mar (RIPEAM), em uma situação de risco de abalroamento, a embarcação que NÂO tem a obrigação de manobrar, é chamada de embarcação:",
+  "enunciado": "De acordo com o regulamento Internacional para evitar abalroamentos no mar (RIPEAM), em uma situação de risco de abalroamento, a embarcação que NÃO tem a obrigação de manobrar, é chamada de embarcação:",
   "alternativas": {
    "a": "Obrigada a manobrar",
    "b": "Sem preferência",
@@ -5363,7 +5342,7 @@
   "id": "s2-026",
   "tema": "incendio",
   "fonte": "s2.pdf",
-  "enunciado": "O primeiro método de extinção de incêndios que consiste em reduzir a quantidade de oxigênio para menos de 16 % chama -se:",
+  "enunciado": "O primeiro método de extinção de incêndios que consiste em reduzir a quantidade de oxigênio para menos de 16 % chama-se:",
   "alternativas": {
    "a": "Abafamento",
    "b": "Arfagem",
@@ -5385,21 +5364,6 @@
    "c": "Com pouca profundidade",
    "d": "Onde o espaço de giro da embarcação seja amplo",
    "e": "Em locais protegidos de ventos"
-  },
-  "correta": "b",
-  "revisar": false
- },
- {
-  "id": "s2-029",
-  "tema": "socorros",
-  "fonte": "s2.pdf",
-  "enunciado": "São atitudes certas, com relação a vítima de grandes hemorragias:",
-  "alternativas": {
-   "a": "Desapertar o torniquete depois de 30 minutos e reapertá- lo independente de ter parado hemorragia",
-   "b": "Não dar líquidos enquanto estiver inconsciente e mantê- la agasalhada",
-   "c": "Nunca desapertar o torniquete, enquanto a hemorragia estiver ocorrendo",
-   "d": "Verificar se ela respira e fazer massagem cardíaca externa",
-   "e": "Dar líquidos enquanto estiver inconsciente e mantê -la agasalhada"
   },
   "correta": "b",
   "revisar": false
@@ -5463,11 +5427,11 @@
   "fonte": "s2.pdf",
   "enunciado": "O que são espias e para que servem?",
   "alternativas": {
-   "a": "São cabos de aço ou ferro, que servem para aprender as amarras às âncoras, em embarcações de esporte e Recreio",
+   "a": "São cabos de aço ou ferro, que servem para prender as amarras às âncoras, em embarcações de esporte e recreio",
    "b": "São cabos de amarração usados na faina (ação) de atracar uma embarcação",
-   "c": "São cabos de retinida animal vegetal ou sintética que servem para aprender a embarcação no fundo",
+   "c": "São cabos de fibra vegetal ou sintética que servem para prender a embarcação no fundo",
    "d": "São retinidas que servem para conduzir os cabos de amarração",
-   "e": "São Correntes de metal usadas para ligar o navio a âncora"
+   "e": "São correntes de metal usadas para ligar o navio a âncora"
   },
   "correta": "b",
   "tambem_em": [
@@ -5497,10 +5461,10 @@
   "fonte": "s2.pdf",
   "enunciado": "Diz-se que combustíveis voláteis são aqueles que:",
   "alternativas": {
-   "a": "São armazenados em tantos lacrados",
+   "a": "São armazenados em tanques lacrados",
    "b": "Liberam gases mesmo congelados",
    "c": "Precisam estar acima de 20° C para liberar gases",
-   "d": "Tem grande poder calorífico",
+   "d": "Têm grande poder calorífico",
    "e": "Liberam gases na temperatura ambiente"
   },
   "correta": "e",
@@ -5543,7 +5507,7 @@
   "enunciado": "De acordo com o regulamento Internacional para evitar abalroamentos no mar (RIPEAM), em uma ultrapassagem, realizada em segurança e com espaço suficiente para manobrar, a embarcação a ser ultrapassada deverá:",
   "alternativas": {
    "a": "Soar quatro apitos curtos",
-   "b": "Parar as máquinas e seguir só com o segmento",
+   "b": "Parar as máquinas e seguir só com o seguimento",
    "c": "Diminuir a velocidade para ajudar na ultrapassagem",
    "d": "Guinar um pouco para o bordo oposto ao que vai ser ultrapassada",
    "e": "Manter seu rumo e velocidade"
@@ -5555,7 +5519,7 @@
   "id": "s3-002",
   "tema": "balizamento",
   "fonte": "s3.pdf",
-  "enunciado": "Um sinal Náutico que, em uma bifurcação de canal, indica o canal preferencial, é pintado nas cores:",
+  "enunciado": "Um sinal náutico que, em uma bifurcação de canal, indica o canal preferencial, é pintado nas cores:",
   "alternativas": {
    "a": "Verde e encarnada",
    "b": "Verde e branca",
@@ -5575,8 +5539,8 @@
    "a": "Um círculo azul",
    "b": "Um quadrado vermelho",
    "c": "Um triângulo verde",
-   "d": "Uma Estrela amarela",
-   "e": "Um triangulo azul"
+   "d": "Uma estrela amarela",
+   "e": "Um triângulo azul"
   },
   "correta": "a",
   "revisar": false
@@ -5585,7 +5549,7 @@
   "id": "s3-004",
   "tema": "legislacao",
   "fonte": "s3.pdf",
-  "enunciado": "Quantas horas de treinamento em embarcações de esporte e/ ou recreio ou similares o interessado deverá comprovar para habilitação na categoria de Arrais- amador?",
+  "enunciado": "Quantas horas de treinamento em embarcações de esporte e/ ou recreio ou similares o interessado deverá comprovar para habilitação na categoria de Arrais-amador?",
   "alternativas": {
    "a": "3 horas",
    "b": "6 horas",
@@ -5618,7 +5582,7 @@
   "id": "s3-006",
   "tema": "socorros",
   "fonte": "s3.pdf",
-  "enunciado": "As medidas que adotamos em caso de um acidente a bordo para evitar o agravamento do acidentado, enquanto nosso barco busca Socorro médico definitivo são chamadas tecnicamente de:",
+  "enunciado": "As medidas que adotamos em caso de um acidente a bordo para evitar o agravamento do acidentado, enquanto nosso barco busca socorro médico definitivo são chamadas tecnicamente de:",
   "alternativas": {
    "a": "Socorro urgente",
    "b": "Primeiras providências",
@@ -5702,7 +5666,7 @@
   "fonte": "s3.pdf",
   "enunciado": "Com corrente de proa a desatracação é mais fácil:",
   "alternativas": {
-   "a": "Espera -se o efeito da corrente cessar, para iniciar manobra de desatracação",
+   "a": "Espera-se o efeito da corrente cessar, para iniciar manobra de desatracação",
    "b": "Folgando primeiro os cabos de ré e mantendo os de vante apertados",
    "c": "Folgando primeiro os cabos de vante e mantendo os de ré apertados",
    "d": "Folgando todos os cabos e largando a embarcação ao efeito da corrente",
@@ -5728,8 +5692,8 @@
    "e": "No meio das costelas"
   },
   "correta": "d",
-  "revisar": true,
-  "nota": "Questão de material antigo (1996). Pela diretriz atual de RCP para leigos, comece pelas compressões torácicas no centro do peito, 100 a 120 por minuto (30 compressões : 2 ventilações se souber ventilar). Na prova, marque a resposta do gabarito."
+  "revisar": false,
+  "nota": "Correta também pela diretriz atual: as compressões são feitas na metade inferior do esterno, no centro do peito, 100 a 120 por minuto."
  },
  {
   "id": "s3-015",
@@ -5777,21 +5741,6 @@
   "tambem_em": [
    "simulado-ARRAIS-AMADOR-1.pdf"
   ],
-  "revisar": false
- },
- {
-  "id": "s3-021",
-  "tema": "marinharia",
-  "fonte": "s3.pdf",
-  "enunciado": "Para atracar deve-se, em regra geral, manobrar da seguinte forma:",
-  "alternativas": {
-   "a": "Aproximar do cais em qualquer ângulo, desde que, sem seguimento, guinando- se a popa para o cais e passando o cabo de ré",
-   "b": "Aproximar do cais num ângulo de 45°, de modo a passar um cabo de proa logo que possa, colocando leme para o bordo oposto ao do cais, para deslocar a polpa para este",
-   "c": "Aproximar do cais, num ângulo de 90°, de modo a passar um cabo de proa logo que possa, colocando o leme para o bordo oposto ao do cais",
-   "d": "Aproximar do cais, num ângulo de 90°, de modo a passar um cabo de proa, logo que possa, colocando o leme para o bordo do cais, para deslocar a popa para este",
-   "e": "Aproximar do cais, de popa, de modo a passar um cabo, logo que possa, colocando o leme para o bordo do cais, para deslocar a proa para este"
-  },
-  "correta": "b",
   "revisar": false
  },
  {
@@ -5843,7 +5792,7 @@
   "id": "s3-026",
   "tema": "navegacao",
   "fonte": "s3.pdf",
-  "enunciado": "Em águas brasileiras, em que horário a Bandeira nacional deverá ser içada na popa das embarcações (exceto miúdas)?",
+  "enunciado": "Em águas brasileiras, em que horário a bandeira nacional deverá ser içada na popa das embarcações (exceto miúdas)?",
   "alternativas": {
    "a": "Entre o nascer e o pôr do sol",
    "b": "Entre 8:00 h e o pôr do sol",
@@ -5852,21 +5801,6 @@
    "e": "Entre as 8:00 e 18:00 h"
   },
   "correta": "b",
-  "revisar": false
- },
- {
-  "id": "s3-027",
-  "tema": "marinharia",
-  "fonte": "s3.pdf",
-  "enunciado": "São partes de uma embarcação:",
-  "alternativas": {
-   "a": "A vante, a ré e meia-nau",
-   "b": "Boreste, bombordo e trim",
-   "c": "Convés, costado, quilha",
-   "d": "Través, calado e boca-livre",
-   "e": "Convés quilha e banda"
-  },
-  "correta": "c",
   "revisar": false
  },
  {
@@ -5903,7 +5837,7 @@
   "id": "s3-034",
   "tema": "incendio",
   "fonte": "s3.pdf",
-  "enunciado": "Um incêndio em um bote inflamável, fabricado em borracha sintética é considerado um incêndio da classe___ e deve preferencialmente ser combatido com _____________:",
+  "enunciado": "Um incêndio em um bote inflável, fabricado em borracha sintética é considerado um incêndio da classe___ e deve preferencialmente ser combatido com _____________:",
   "alternativas": {
    "a": "A – água",
    "b": "C – água",
@@ -6057,7 +5991,7 @@
   "id": "s4-007",
   "tema": "marinharia",
   "fonte": "s4.pdf",
-  "enunciado": "A curva que a embarcação faz quando o Leme está para um dos bordos a um determinado grau considerado padrão e há uma determinada velocidade padrão, chama- se:",
+  "enunciado": "A curva que a embarcação faz quando o leme está para um dos bordos a um determinado grau considerado padrão e a uma determinada velocidade padrão, chama-se:",
   "alternativas": {
    "a": "Curva de Ali Larga",
    "b": "Curva de Giro Inversa",
@@ -6090,7 +6024,7 @@
   "enunciado": "É facultativo marcar (afixar ou pintar) o nome do barco no costado para apenas:",
   "alternativas": {
    "a": "As embarcações estrangeiras em águas nacionais",
-   "b": "Os barcos de fiscalização da Autoridade Marítimas",
+   "b": "Os barcos de fiscalização da Autoridade Marítima",
    "c": "Os barcos de órgãos oficiais do governo",
    "d": "As embarcações para fins comerciais",
    "e": "As embarcações miúdas"
@@ -6123,7 +6057,7 @@
    "b": "Ocorrer a presença de três elementos do triângulo do fogo o comburente, o combustível e a temperatura de ignição",
    "c": "Ocorrer a presença de três elementos do triângulo do fogo o oxigênio, o comburente e a temperatura de ignição",
    "d": "Ocorrer a presença de três elementos do triângulo do fogo o oxigênio, o combustível e o comburente",
-   "e": "Ocorrer a presença de três elementos do triângulo do fogo o ar,o combustível e o comburente"
+   "e": "Ocorrer a presença de três elementos do triângulo do fogo o ar, o combustível e o comburente"
   },
   "correta": "b",
   "revisar": false
@@ -6132,7 +6066,7 @@
   "id": "s4-015",
   "tema": "incendio",
   "fonte": "s4.pdf",
-  "enunciado": "A temperatura necessária para inflamar os gases que estejam se desprendendo de um combustível, só com a presença do comburente chama se:",
+  "enunciado": "A temperatura necessária para inflamar os gases que estejam se desprendendo de um combustível, só com a presença do comburente chama-se:",
   "alternativas": {
    "a": "Ponto de combustão",
    "b": "Ponto de ebulição",
@@ -6147,7 +6081,7 @@
   "id": "s4-016",
   "tema": "legislacao",
   "fonte": "s4.pdf",
-  "enunciado": "Segundo a RLESTA a navegação realizada em hidrovias interiores assim considerados rios, lagos, canais, lagoas, baias, angras, enseadas e áreas marítimas consideradas abrigadas, é classificada como:",
+  "enunciado": "Segundo a RLESTA a navegação realizada em hidrovias interiores assim considerados rios, lagos, canais, lagoas, baías, angras, enseadas e áreas marítimas consideradas abrigadas, é classificada como:",
   "alternativas": {
    "a": "Cabotagem",
    "b": "Costeira",
@@ -6173,21 +6107,6 @@
   "correta": "d",
   "revisar": true,
   "nota": "A diretriz atual (AHA/ILCOR) é de 100 a 120 compressões por minuto."
- },
- {
-  "id": "s4-019",
-  "tema": "marinharia",
-  "fonte": "s4.pdf",
-  "enunciado": "Numa atracação com vento ou corrente perpendicular ao cais, com aproximação a barlavento, deverei aproximar com a embarcação:",
-  "alternativas": {
-   "a": "Com ângulo de 90° com o cais",
-   "b": "Com muito seguimento e pouca inclinação ao cais",
-   "c": "Paralela ao cais, com muito seguimento",
-   "d": "Paralela ao cais, com pouco seguimento",
-   "e": "Com ângulo de 60° com o cais"
-  },
-  "correta": "d",
-  "revisar": false
  },
  {
   "id": "s4-020",
@@ -6227,7 +6146,7 @@
   "alternativas": {
    "a": "Mar de bochecha",
    "b": "Mar de popa",
-   "c": "Mar de Alheta",
+   "c": "Mar de alheta",
    "d": "Mar de proa",
    "e": "Mar de través"
   },
@@ -6286,7 +6205,7 @@
   "id": "s4-027",
   "tema": "ripeam",
   "fonte": "s4.pdf",
-  "enunciado": "(RIPEAM), na ocorrência de uma situação que ofereça risco de abalroamento, se você avaliou que seu barco não tem preferência então ele é chamado de embarcação:",
+  "enunciado": "De acordo com o RIPEAM, na ocorrência de uma situação que ofereça risco de abalroamento, se você avaliou que seu barco não tem preferência então ele é chamado de embarcação:",
   "alternativas": {
    "a": "Safa",
    "b": "Que dá passagem",
@@ -6331,7 +6250,7 @@
   "id": "s4-033",
   "tema": "balizamento",
   "fonte": "s4.pdf",
-  "enunciado": "A numeração de canais é uma só para a todo balizamento, quer se trate de boias cegas, boias de luz ou faroletes. O balizamento encarnado e o verde receberão, respectivamente, números:",
+  "enunciado": "A numeração de canais é uma só para todo o balizamento, quer se trate de boias cegas, boias de luz ou faroletes. O balizamento encarnado e o verde receberão, respectivamente, números:",
   "alternativas": {
    "a": "Ímpares e pares",
    "b": "Sequenciais iniciando do zero",
@@ -6400,7 +6319,8 @@
    "e": "Estrutura na cor verde"
   },
   "correta": "c",
-  "revisar": false
+  "revisar": true,
+  "nota": "Questão mal formulada: além da alternativa marcada (luz verde), a marca de tope cilíndrica e a estrutura verde também não são do sinal de boreste (são do de bombordo). E, no Brasil, o sinal de boreste recebe números ímpares, não pares."
  },
  {
   "id": "s4-038",
@@ -6426,7 +6346,7 @@
   "alternativas": {
    "a": "Través é o lado direito da embarcação, avante é a parte da frente da embarcação, a ré é a parte de trás da embarcação",
    "b": "Boreste é o lado direito da embarcação, bombordo é o lado esquerdo da embarcação, avante fica na frente e ré fica atrás",
-   "c": "Boreste é o lado esquerdo da embarcação,bombordo é o lado direito da embarcação, avante fica na frente e a ré fica atrás",
+   "c": "Boreste é o lado esquerdo da embarcação, bombordo é o lado direito da embarcação, avante fica na frente e a ré fica atrás",
    "d": "Alheta é um dos bordos da embarcação, boreste é o lado direito da embarcação, bombordo é o lado esquerdo da embarcação",
    "e": "Través é um dos bordos da embarcação, boreste é o lado direito da embarcação, bombordo é o lado esquerdo da embarcação"
   },
@@ -6500,7 +6420,7 @@
   "id": "sa1-010",
   "tema": "legislacao",
   "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
-  "enunciado": "Considerando as áreas seletivas para navegação, definidas pela NORMAM 03, as embarcações utilizando propulsor a remo ou a vela poderão trafegar a partir de:",
+  "enunciado": "Considerando as áreas seletivas para navegação, definidas pela NORMAM-211 (antiga NORMAM-03), as embarcações utilizando propulsor a remo ou a vela poderão trafegar a partir de:",
   "alternativas": {
    "a": "100 metros da linha base",
    "b": "50 metros da linha básica",
@@ -6563,7 +6483,7 @@
   "id": "sa1-020",
   "tema": "ripeam",
   "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
-  "enunciado": "Embarcação menor que 50 metros de comprimento exibindo uma luz branca onde melhor possa ser visto, está:",
+  "enunciado": "Embarcação menor que 50 metros de comprimento exibindo uma luz branca onde melhor possa ser vista, está:",
   "alternativas": {
    "a": "Fundeada",
    "b": "Manobra restrita",
@@ -6578,7 +6498,7 @@
   "id": "sa1-022",
   "tema": "ripeam",
   "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
-  "enunciado": "Uma embarcação, à noite, exibindo três luzes circulares verdes, formando um triangulo, além das luzes de navegação, há que se ter atenção porque será uma embarcação:",
+  "enunciado": "Uma embarcação, à noite, exibindo três luzes circulares verdes, formando um triângulo, além das luzes de navegação, há que se ter atenção porque será uma embarcação:",
   "alternativas": {
    "a": "Em operação de mergulho",
    "b": "Em operações submarinas",
@@ -6624,7 +6544,7 @@
   "id": "sa1-026",
   "tema": "ripeam",
   "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
-  "enunciado": "De acordo com o Regulamento Internacional Para Evitar o Abalroamentos no Mar (RIPEAM), em rumos cruzados, com risco de abalroamento, entre um barco a vela e um barco a motor, como devem proceder as embarcações?",
+  "enunciado": "De acordo com o Regulamento Internacional Para Evitar Abalroamentos no Mar (RIPEAM), em rumos cruzados, com risco de abalroamento, entre um barco a vela e um barco a motor, como devem proceder as embarcações?",
   "alternativas": {
    "a": "Somente o barco a vela manobra",
    "b": "Ambas desviam para bombordo",
@@ -6639,7 +6559,7 @@
   "id": "sa1-027",
   "tema": "marinharia",
   "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
-  "enunciado": "Diz-se que um barco com muito peso na proa e popa e pouco peso na meia nau está correndo risco no meio em caso de enfrentar ondas fortes e altas. Nesta situação diz-se que ele está com:",
+  "enunciado": "Diz-se que um barco com muito peso na proa e popa e pouco peso na meia-nau está correndo risco no meio em caso de enfrentar ondas fortes e altas. Nesta situação diz-se que ele está com:",
   "alternativas": {
    "a": "Alquebramento",
    "b": "Desgovernada",
@@ -6684,7 +6604,7 @@
   "id": "sa1-030",
   "tema": "legislacao",
   "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
-  "enunciado": "O valor máximo das multas previsto no Decreto 2.596/98 – RELESTA, é:",
+  "enunciado": "O valor máximo das multas previsto no Decreto 2.596/98 – RLESTA, é:",
   "alternativas": {
    "a": "5200",
    "b": "3200",
@@ -6759,10 +6679,10 @@
   "id": "sa1-037",
   "tema": "socorros",
   "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
-  "enunciado": "Antes de aplicar respiração artificial numa vitima com parada respiratória é recomendado:",
+  "enunciado": "Antes de aplicar respiração artificial numa vítima com parada respiratória é recomendado:",
   "alternativas": {
-   "a": "Verificar se a pressão arterial esta alta",
-   "b": "Limpar a boca da vitima de possíveis bactérias antes de soprar a sua boca",
+   "a": "Verificar se a pressão arterial está alta",
+   "b": "Limpar a boca da vítima de possíveis bactérias antes de soprar a sua boca",
    "c": "Verificar se os batimentos cardíacos estão muito rápidos",
    "d": "Desobstruir as vias aéreas superiores",
    "e": "Desobstruir a saída de ar pelo nariz"
@@ -6776,7 +6696,7 @@
   "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
   "enunciado": "Ao usarmos um extintor portátil devemos dirigir o jato que contém o produto químico:",
   "alternativas": {
-   "a": "Todas as partes da chamas",
+   "a": "Todas as partes das chamas",
    "b": "Meia altura das chamas",
    "c": "Parte inferior do combustível em chamas",
    "d": "A base das chamas",
@@ -6819,12 +6739,12 @@
   "id": "sa2-002",
   "tema": "marinharia",
   "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
-  "enunciado": "Um corpo total ou parcialmente mergulhado num líquido é submetido à ação de uma força de intensidade igual ao peso do volume do líquido deslocado pelo corpo, de direção vertical, do sentido de baixo para cima, esta se referindo a (ao):",
+  "enunciado": "Um corpo total ou parcialmente mergulhado num líquido é submetido à ação de uma força de intensidade igual ao peso do volume do líquido deslocado pelo corpo, de direção vertical, do sentido de baixo para cima, está se referindo a (ao):",
   "alternativas": {
    "a": "Lei de Newton",
    "b": "Peso na água doce, que é diferente na água salgada",
    "c": "Empuxo, que é igual ao deslocamento",
-   "d": "Principio de Torricelli",
+   "d": "Princípio de Torricelli",
    "e": "Pressão no casco dividida pelo volume do casco"
   },
   "correta": "c",
@@ -6849,10 +6769,10 @@
   "id": "sa2-004",
   "tema": "incendio",
   "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
-  "enunciado": "Na lancha a um incêndio a bordo e a existência de vento no momento do incêndio, é correto afirmar que:",
+  "enunciado": "Havendo um incêndio a bordo da lancha e vento no momento do incêndio, é correto afirmar que:",
   "alternativas": {
    "a": "O vento propaga o fogo",
-   "b": "O vento aumenta a possibilidade de um inicio de incêndio",
+   "b": "O vento aumenta a possibilidade de um início de incêndio",
    "c": "O vento apaga o fogo",
    "d": "O vento não influencia o fogo",
    "e": "O vento auxilia os tripulantes a extinguir o incêndio"
@@ -6901,7 +6821,7 @@
    "b": "Reduz a temperatura do ambiente",
    "c": "Retira o material aquecido da área",
    "d": "Reduz a temperatura do oxigênio",
-   "e": "Abaixa a temperatura de ignição"
+   "e": "Abaixa a temperatura do combustível para menos que a de ignição"
   },
   "correta": "e",
   "revisar": false
@@ -6925,7 +6845,7 @@
   "id": "sa2-009",
   "tema": "legislacao",
   "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
-  "enunciado": "Segundo o artigo 4º da Lei Federal 9.537/97 – LESTE – a Autoridade Marítima tem poderes para criar normas complementares para regulamentar diversos aspectos da navegação. Estas Normas da Autoridade Maritima são chamadas de:",
+  "enunciado": "Segundo o artigo 4º da Lei Federal 9.537/97 – LESTA – a Autoridade Marítima tem poderes para criar normas complementares para regulamentar diversos aspectos da navegação. Estas Normas da Autoridade Marítima são chamadas de:",
   "alternativas": {
    "a": "NORMB",
    "b": "NORTEC",
@@ -6973,7 +6893,7 @@
   "id": "sa2-012",
   "tema": "socorros",
   "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
-  "enunciado": "A primeira providencia do navegante diante de uma pessoa gravemente acidentada a bordo, devera ser:",
+  "enunciado": "A primeira providência do navegante diante de uma pessoa gravemente acidentada a bordo, deverá ser:",
   "alternativas": {
    "a": "Verificar a respiração",
    "b": "Aliviar a dor",
@@ -6992,7 +6912,7 @@
   "alternativas": {
    "a": "Que a embarcação está com manobra restrita",
    "b": "Que a embarcação está com manobra restrita devido a seu calado",
-   "c": "Que a embarcação está em perigo e necessita de auxilio",
+   "c": "Que a embarcação está em perigo e necessita de auxílio",
    "d": "Que é uma manobra com aeronaves"
   },
   "correta": "c",
@@ -7007,7 +6927,7 @@
    "a": "A borda livre e o calado permanecem inalterados",
    "b": "Somente a borda livre aumenta",
    "c": "Somente o calado aumenta",
-   "d": "A bordo livre diminui e o calado aumenta",
+   "d": "A borda livre diminui e o calado aumenta",
    "e": "A borda livre aumenta e o calado diminui"
   },
   "correta": "e",
@@ -7050,10 +6970,10 @@
   "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
   "enunciado": "Além de outros fatores, a sobrevivência do náufrago depende do período de permanência em função da temperatura da água do mar. No que diz respeito à temperatura ambiente (temperatura do ar), seus efeitos sobre o pessoal estão intimamente ligados:",
   "alternativas": {
-   "a": "As nuvens",
-   "b": "As correntes marítimas",
-   "c": "A pressão atmosférica",
-   "d": "A velocidade do vento",
+   "a": "Às nuvens",
+   "b": "Às correntes marítimas",
+   "c": "À pressão atmosférica",
+   "d": "À velocidade do vento",
    "e": "Aos sistemas frontais"
   },
   "correta": "d",
@@ -7063,7 +6983,7 @@
   "id": "sa2-024",
   "tema": "socorros",
   "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
-  "enunciado": "Para imobilizar o braço, eu devo deixa-lo:",
+  "enunciado": "Para imobilizar o braço, eu devo deixá-lo:",
   "alternativas": {
    "a": "Não há preocupação quanto a posição",
    "b": "Esticado",
@@ -7082,8 +7002,8 @@
   "alternativas": {
    "a": "Utilizando qualquer material isolante, juntamente com uma pomada anti-inflamatória",
    "b": "Utilizando uma madeira amarrada no local, por tiras de pano grosso",
-   "c": "Utilizando um pano grande sobre pressão, no local da hemorragia",
-   "d": "Utilizando um cabo de fibra sobre pressão, no local da hemorragia",
+   "c": "Utilizando um pano grande sob pressão, no local da hemorragia",
+   "d": "Utilizando um cabo de fibra sob pressão, no local da hemorragia",
    "e": "Pano, por meio de um nó e torcendo-o, a pressão do pano interromperá a hemorragia"
   },
   "correta": "e",
@@ -7129,7 +7049,7 @@
   "enunciado": "O termo \"embarcação com capacidade de manobra restrita\" designa uma embarcação que:",
   "alternativas": {
    "a": "Devido a natureza dos seus serviços, se encontra restrita em sua capacidade de manobrar",
-   "b": "Esta com limitação de velocidade",
+   "b": "Está com limitação de velocidade",
    "c": "Está com avarias na âncora",
    "d": "Está sem propulsão",
    "e": "Está com seu leme inoperante"
@@ -7171,7 +7091,7 @@
   "id": "sa2-039",
   "tema": "sobrevivencia",
   "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
-  "enunciado": "A Cobertura da balsa salva-vidas é de:",
+  "enunciado": "A cobertura da balsa salva-vidas é de:",
   "alternativas": {
    "a": "Cor alaranjada para facilitar o avistamento",
    "b": "Fibra de vidro para resistir às intempéries",
@@ -7232,7 +7152,7 @@
   "id": "sa3-005",
   "tema": "balizamento",
   "fonte": "Simulado-3.pdf",
-  "enunciado": "No balizamento fluvial e lacustre, caso uma travessia mais difícil ou um trecho do rio realmente critico à navegação exijam sinais luminosos, os sinais da margem direita exibirão:",
+  "enunciado": "No balizamento fluvial e lacustre, caso uma travessia mais difícil ou um trecho do rio realmente crítico à navegação exijam sinais luminosos, os sinais da margem direita exibirão:",
   "alternativas": {
    "a": "Luz alternada branca e encarnada",
    "b": "Luz branca",
@@ -7250,8 +7170,8 @@
   "enunciado": "Embarcações de propulsão a motor ou à vela poderão se aproximar da linha base para fundear, caso não haja nenhum dispositivo contrário estabelecido pela autoridade competente. Toda aproximação deverá ser feita:",
   "alternativas": {
    "a": "Perpendicular à linha base e com velocidade até 6 (seis) nós, preservando a segurança dos banhistas",
-   "b": "Paralela a linha base e com velocidade não superior a 3 (três) nós, preservando a segurança dos banhistas",
-   "c": "Paralela a linha base e com velocidade não superior a 5 (cinco) nós, preservando a segurança dos banhistas",
+   "b": "Paralela à linha base e com velocidade não superior a 3 (três) nós, preservando a segurança dos banhistas",
+   "c": "Paralela à linha base e com velocidade não superior a 5 (cinco) nós, preservando a segurança dos banhistas",
    "d": "Em qualquer direção em relação à linha base e com velocidade não superior a 6 (seis) nós, preservando a segurança dos banhistas",
    "e": "Perpendicular à linha base e com velocidade não superior a 3 (três) nós, preservando a segurança dos banhistas"
   },
@@ -7269,7 +7189,7 @@
   "enunciado": "O incêndio de classe C é aquele que ocorre em:",
   "alternativas": {
    "a": "Metais",
-   "b": "Madeiras e papeis",
+   "b": "Madeiras e papéis",
    "c": "Materiais elétricos desenergizados",
    "d": "Óleos e graxas",
    "e": "Materiais elétricos quando energizados"
@@ -7281,12 +7201,12 @@
   "id": "sa3-010",
   "tema": "socorros",
   "fonte": "Simulado-3.pdf",
-  "enunciado": "Há casos de envenenamento que precisamos fazer a vitima vomitar. Para isso, podemos efetuar o seguinte procedimento:",
+  "enunciado": "Há casos de envenenamento que precisamos fazer a vítima vomitar. Para isso, podemos efetuar o seguinte procedimento:",
   "alternativas": {
-   "a": "Ministrar purgantes para a vitima",
-   "b": "Ministrar analgésicos para a vitima",
+   "a": "Ministrar purgantes para a vítima",
+   "b": "Ministrar analgésicos para a vítima",
    "c": "Dar pequenos socos no estômago",
-   "d": "Ministrar laxantes para a vitima",
+   "d": "Ministrar laxantes para a vítima",
    "e": "Provocar a garganta com uma haste"
   },
   "correta": "e",
@@ -7345,10 +7265,10 @@
   "enunciado": "Uma pessoa mergulhada em água muito fria, durante um período de tempo, provavelmente será encontrada com sintomas de:",
   "alternativas": {
    "a": "Hemostasia",
-   "b": "Hipotensia",
+   "b": "Hipotensão",
    "c": "Hiperplexia",
    "d": "Hipotermia",
-   "e": "Hiperpírexia,"
+   "e": "Hiperpirexia"
   },
   "correta": "d",
   "revisar": false
@@ -7419,7 +7339,7 @@
   "fonte": "Simulado-3.pdf",
   "enunciado": "O que é amarra?",
   "alternativas": {
-   "a": "Corrente ou cabo que serve para prender a âncora ao escovem da embarcação",
+   "a": "Corrente ou cabo que serve para prender a âncora ao escovém da embarcação",
    "b": "Cabo que serve para amarrar a âncora",
    "c": "Corrente ou cabo que serve para prender a âncora ao porão da amarra",
    "d": "Corrente que serve para prender a âncora ao anete",
@@ -7507,7 +7427,7 @@
   "id": "sa3-034",
   "tema": "balizamento",
   "fonte": "Simulado-3.pdf",
-  "enunciado": "O balizamento cujo sinais indicam os lados de bombordo e boreste de uma rota a ser seguida, de acordo com uma direção estipulada chama-se:",
+  "enunciado": "O balizamento cujos sinais indicam os lados de bombordo e boreste de uma rota a ser seguida, de acordo com uma direção estipulada chama-se:",
   "alternativas": {
    "a": "Cardinal",
    "b": "Águas Seguras",

@@ -1,7 +1,7 @@
-TOTAL: 490
-por fonte: {'cap 1.txt': 40, 'cap 2.txt': 40, 'cap 3.txt': 38, 'cap 4.txt': 20, 'cap 5.txt': 29, 'cap 6.txt': 30, 'cap 7.txt': 30, 'cap 8.txt': 28, 'anexo.txt': 32, 'S1.pdf': 39, 's2.pdf': 32, 's3.pdf': 28, 's4.pdf': 30, 'simulado-ARRAIS-AMADOR-1.pdf': 24, 'simulado-ARRAIS-AMADOR-2.pdf': 26, 'Simulado-3.pdf': 24}
-por tema: {'ripeam': 72, 'balizamento': 73, 'marinharia': 77, 'navegacao': 32, 'incendio': 65, 'socorros': 54, 'sobrevivencia': 50, 'legislacao': 67}
-marcadas p/ revisar: 35
+TOTAL: 483
+por fonte: {'cap 1.txt': 40, 'cap 2.txt': 40, 'cap 3.txt': 38, 'cap 4.txt': 20, 'cap 5.txt': 29, 'cap 6.txt': 30, 'cap 7.txt': 30, 'cap 8.txt': 28, 'anexo.txt': 32, 'S1.pdf': 36, 's2.pdf': 31, 's3.pdf': 26, 's4.pdf': 29, 'simulado-ARRAIS-AMADOR-1.pdf': 24, 'simulado-ARRAIS-AMADOR-2.pdf': 26, 'Simulado-3.pdf': 24}
+por tema: {'ripeam': 72, 'balizamento': 73, 'marinharia': 72, 'navegacao': 32, 'incendio': 65, 'socorros': 52, 'sobrevivencia': 50, 'legislacao': 67}
+marcadas p/ revisar: 43
 
 cap 5.txt q8: questão vazia ou incompleta -> descartada
 cap 8.txt q5: conteúdo fora de uso (Classificação fora de uso D - Alto-mar 3 - A vela j - Esp. e) -> descartada
@@ -18,7 +18,6 @@ sa1-033: quase igual a s1-036 -> fundida
 sa2-015: quase igual a s2-030 -> fundida
 sa2-016: quase igual a cap7-001 -> fundida
 sa2-017: quase igual a cap7-021 -> fundida
-sa2-022: quase igual a cap5-018 -> fundida
 sa2-035: quase igual a cap2-012 -> fundida
 sa3-006: quase igual a cap3-030 -> fundida
 sa3-020: quase igual a sa2-010 -> fundida
@@ -27,4 +26,4 @@ sa3-022: quase igual a sa3-008 -> fundida
 sa3-032: quase igual a s1-004 -> fundida
 sa3-036: quase igual a cap2-040 -> fundida
 sa3-038: quase igual a cap1-039 -> fundida
-duplicadas removidas: 77
+duplicadas removidas: 84

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Símbolo de carta náutica: cruz dentro de um círculo tracejado">
+<rect width="120" height="120" fill="#fff"/>
+<circle cx="60" cy="60" r="40" fill="none" stroke="#000" stroke-width="3" stroke-dasharray="9 7"/>
+<path d="M60 40v40M40 60h40" stroke="#000" stroke-width="3.5"/>
+</svg>
