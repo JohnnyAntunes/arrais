@@ -4,6 +4,7 @@ Site estático para estudar para a habilitação de **Arrais-Amador** (Marinha d
 
 - **Curso**: 9 módulos com macetes, figuras interativas (luzes de navegação, boias, manobras do RIPEAM e apitos com som), mini-quiz no fim de cada módulo, flashcards e glossário.
 - **Simulado**: modos por tema, aleatório, **prova oficial** (40 questões, 2 h, aprovação com 50%), revisão inteligente (repetição espaçada), caderno de erros e favoritas.
+- **Leitura em voz alta**: no curso, o botão 🔊 lê seção por seção e segue sozinho para o próximo módulo. No simulado, o **modo automático com voz** lê a pergunta e as alternativas, espera alguns segundos (ajustáveis), revela a resposta com a explicação e passa para a próxima. Se você tocar numa alternativa durante a contagem, ela conta como sua resposta. Usa a voz do próprio navegador, sem custo.
 - **417 questões** com gabarito, extraídas do material da pasta `simu arrais`.
 - Funciona no celular e offline (PWA instalável). O progresso fica salvo no `localStorage`, sem login e sem servidor.
 

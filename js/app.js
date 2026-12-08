@@ -1,9 +1,10 @@
 import { CURSO, TEMAS, GLOSSARIO } from "./curso.js";
 import { montarWidgets } from "./widgets.js";
+import * as Voz from "./voz.js";
 
 /* ============================ estado ============================ */
 const CHAVE = "arrais.v1", CHAVE_SESSAO = "arrais.sessao";
-const S = Object.assign({ stats: {}, fav: [], estudado: {}, hist: [], tema: "", ocultarRevisar: false, embaralhar: true }, ler(CHAVE));
+const S = Object.assign({ stats: {}, fav: [], estudado: {}, hist: [], tema: "", ocultarRevisar: false, embaralhar: true, vozAuto: false, vozEspera: 6, vozVel: 1 }, ler(CHAVE));
 function ler(k) { try { return JSON.parse(localStorage.getItem(k) || "null") || {}; } catch { return {}; } }
 function salvar() { localStorage.setItem(CHAVE, JSON.stringify(S)); }
 let Q = [], QID = {}, CFG = {}, sessao = ler(CHAVE_SESSAO).itens ? ler(CHAVE_SESSAO) : null, ultimoResultado = null;
@@ -58,10 +59,121 @@ function dicaPara(q) {
   return { texto: top >= 5 ? melhor : null, mod };
 }
 
+/* ============================ leitura em voz alta ============================ */
+Voz.cfg.vel = S.vozVel || 1;
+let navLeitor = false;
+const leitor = { tipo: null, pausado: false, titulo: "", chave: null, retomar: null, proximo: null, anterior: null };
+const player = document.createElement("div"); player.id = "player"; player.hidden = true; document.body.append(player);
+function pintarPlayer() {
+  if (!leitor.tipo) { player.hidden = true; return; }
+  player.hidden = false;
+  player.innerHTML = `<span class="pl-ic ${leitor.pausado ? "" : "falando"}">🔊</span><span class="pl-tit">${esc(leitor.titulo)}</span>
+    ${leitor.anterior ? `<button data-pl="ant" aria-label="Voltar">⏮</button>` : ""}
+    <button data-pl="pp" aria-label="${leitor.pausado ? "Continuar" : "Pausar"}">${leitor.pausado ? "▶" : "⏸"}</button>
+    ${leitor.proximo ? `<button data-pl="prox" aria-label="Avançar">⏭</button>` : ""}
+    <select data-pl="vel" aria-label="Velocidade da voz">${[0.8, 1, 1.2, 1.4, 1.7].map((v) => `<option value="${v}" ${v == Voz.cfg.vel ? "selected" : ""}>${String(v).replace(".", ",")}×</option>`).join("")}</select>
+    <button data-pl="stop" aria-label="Parar leitura">⏹</button>`;
+  player.querySelector('[data-pl=pp]').onclick = () => { if (leitor.pausado) { leitor.pausado = false; pintarPlayer(); leitor.retomar?.(); } else { Voz.calar(); leitor.pausado = true; pintarPlayer(); } };
+  player.querySelector('[data-pl=stop]').onclick = () => pararLeitor(true);
+  const a = player.querySelector('[data-pl=ant]'), pr = player.querySelector('[data-pl=prox]');
+  if (a) a.onclick = () => { leitor.pausado = false; leitor.anterior(); };
+  if (pr) pr.onclick = () => { leitor.pausado = false; leitor.proximo(); };
+  player.querySelector('[data-pl=vel]').onchange = (e) => { Voz.cfg.vel = S.vozVel = +e.target.value; salvar(); if (!leitor.pausado) leitor.retomar?.(); };
+}
+function iniciarLeitor(tipo, titulo, f) { Voz.calar(); Object.assign(leitor, { tipo, titulo, pausado: false, retomar: null, proximo: null, anterior: null }, f); pintarPlayer(); }
+function pararLeitor(peloUsuario) {
+  Voz.calar(); if (!leitor.tipo) return;
+  const eraQuiz = leitor.tipo === "quiz-auto";
+  Object.assign(leitor, { tipo: null, chave: null, pausado: false }); pintarPlayer();
+  $$(".lendo").forEach((e) => e.classList.remove("lendo")); $("#contagem")?.remove();
+  if (eraQuiz && peloUsuario && sessao) { sessao.auto = false; salvarSessao(); toast("Modo automático desligado"); if (location.hash === "#/quiz") quiz(); }
+}
+const irPara = (hash) => new Promise((r) => { if (location.hash === hash) return r(); navLeitor = true; location.hash = hash; setTimeout(r, 60); });
+
+function htmlParaTexto(html) {
+  const d = document.createElement("div"); d.innerHTML = html;
+  d.querySelectorAll("svg,[data-widget],.fig,.boias").forEach((e) => e.remove());
+  d.querySelectorAll("td,th").forEach((e) => e.append(", "));
+  d.querySelectorAll("li,p,tr,h3,.kpis > div,.cl").forEach((e) => e.append(". "));
+  return d.textContent.replace(/\s+/g, " ").replace(/([,.])\s*([,.]\s*)+/g, "$1 ").trim();
+}
+async function lerModulo(id, sec = 0) {
+  const i = CURSO.findIndex((m) => m.id === id), m = CURSO[i]; if (!m) return;
+  const pos = { sec };
+  iniciarLeitor("curso", m.titulo, {
+    retomar: () => lerModulo(id, pos.sec),
+    proximo: () => (pos.sec < m.secoes.length - 1 ? lerModulo(id, pos.sec + 1) : CURSO[i + 1] && lerModulo(CURSO[i + 1].id, 0)),
+    anterior: () => (pos.sec > 0 ? lerModulo(id, pos.sec - 1) : CURSO[i - 1] && lerModulo(CURSO[i - 1].id, 0)),
+  });
+  await irPara(`#/modulo/${id}`);
+  const tk = Voz.marca();
+  if (sec === 0 && !(await Voz.falar(`Módulo: ${m.titulo}. ${m.resumo}`))) return;
+  for (let k = sec; k < m.secoes.length; k++) {
+    if (!Voz.vivo(tk)) return;
+    pos.sec = k; const s = m.secoes[k], el = $("#sec" + k);
+    $$(".secao.lendo").forEach((e) => e.classList.remove("lendo"));
+    if (el) { el.classList.add("lendo"); el.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    leitor.titulo = `${m.titulo} • ${k + 1}/${m.secoes.length} ${s.t}`; pintarPlayer();
+    if (!(await Voz.falar(`${s.t}. ${htmlParaTexto(s.html)} ${s.lembre ? "Macete: " + s.lembre : ""}`))) return;
+    if (!(await Voz.esperar(500))) return;
+  }
+  const prox = CURSO[i + 1];
+  if (prox) { if (!(await Voz.falar(`Fim do módulo. A seguir: ${prox.titulo}.`))) return; lerModulo(prox.id, 0); }
+  else { await Voz.falar("Fim do curso. Agora é praticar no simulado. Bons estudos!"); pararLeitor(); }
+}
+
+// lê só a questão atual (botão 🔊 em qualquer simulado)
+async function lerQuestao(q, it) {
+  iniciarLeitor("quiz-uma", "Lendo a questão", { retomar: () => lerQuestao(q, it) });
+  const ok = await lerEnunciado(q, it);
+  if (ok) pararLeitor();
+}
+async function lerEnunciado(q, it) {
+  if (!(await Voz.falar(`Questão ${sessao.i + 1}. ${q.enunciado}`))) return false;
+  for (let j = 0; j < it.ordem.length; j++) {
+    const b = $$(".alt")[j]; $$(".alt.lendo").forEach((e) => e.classList.remove("lendo")); b?.classList.add("lendo");
+    if (!(await Voz.falar(`${"ABCDE"[j]}: ${q.alternativas[it.ordem[j]]}.`))) return false;
+  }
+  $$(".alt.lendo").forEach((e) => e.classList.remove("lendo"));
+  return true;
+}
+// modo automático: lê, espera, revela, explica e avança
+async function cicloAuto(q, it) {
+  iniciarLeitor("quiz-auto", `Automático • questão ${sessao.i + 1}/${sessao.itens.length}`, { retomar: () => { leitor.chave = null; quiz(); }, proximo: () => avancarAuto(), chave: leitor.chave });
+  if (!(await lerEnunciado(q, it))) return;
+  const card = $(".alts"); const c = document.createElement("div"); c.id = "contagem"; card.after(c);
+  for (let s = S.vozEspera; s > 0; s--) {
+    c.innerHTML = `<div class="barra"><i style="width:${(100 * (S.vozEspera - s + 1)) / S.vozEspera}%"></i></div><span>⏳ Resposta em <b>${s}</b> s. Toque numa alternativa para responder você mesmo.</span>`;
+    if (!(await Voz.esperar(1000))) return;
+  }
+  if (!sessao || sessao.itens[sessao.i] !== it) return;
+  if (it.resp) { it.ok = it.resp === q.correta; registra(q.id, it.ok); salvar(); } else it.revelada = true;
+  salvarSessao(); quiz();
+}
+async function lerResposta(q, it) {
+  iniciarLeitor("quiz-auto", `Automático • questão ${sessao.i + 1}/${sessao.itens.length}`, { retomar: () => { leitor.chave = null; quiz(); }, proximo: () => avancarAuto(), chave: leitor.chave });
+  const letra = "ABCDE"[it.ordem.indexOf(q.correta)], d = dicaPara(q);
+  let t = it.revelada ? `Resposta: letra ${letra}. ${q.alternativas[q.correta]}.`
+    : it.ok ? `Você acertou! Letra ${letra}.` : `Você errou. A correta é a letra ${letra}: ${q.alternativas[q.correta]}.`;
+  if (d?.texto) t += ` Dica: ${d.texto}`;
+  $(".feedback")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  if (!(await Voz.falar(t))) return;
+  if (!(await Voz.esperar(1500))) return;
+  avancarAuto();
+}
+function avancarAuto() {
+  if (!sessao) return;
+  if (sessao.i < sessao.itens.length - 1) { sessao.i++; salvarSessao(); quiz(); return; }
+  Voz.falar("Fim das questões.");
+  if (sessao.itens.some((x) => x.ok !== null)) finalizar();
+  else { sessao = null; salvarSessao(); pararLeitor(); toast("Fim da leitura"); location.hash = "#/simulado"; }
+}
+
 /* ============================ roteador ============================ */
 const ROTAS = { "": inicio, curso: cursoLista, modulo: modulo, glossario: glossario, flash: flashcards, simulado: simuladoConfig, quiz: quiz, resultado: resultado, desempenho: desempenho };
 function rota() {
   pararTimer();
+  if (navLeitor) navLeitor = false; else pararLeitor();
   const [nome = "", ...args] = location.hash.replace(/^#\/?/, "").split("/");
   const fn = ROTAS[nome] || inicio;
   $$(".nav a").forEach((a) => a.classList.toggle("ativo", a.dataset.rota === ({ "": "inicio", modulo: "curso", glossario: "curso", flash: "curso", quiz: "simulado", resultado: "simulado" }[nome] ?? nome)));
@@ -117,6 +229,7 @@ function linhaTema(t) {
 /* ============================ CURSO ============================ */
 function cursoLista() {
   main.innerHTML = `<h1>📘 Curso</h1><p class="muted">Estude na ordem ou vá direto ao tema. Cada módulo termina com um mini-quiz.</p>
+    ${Voz.suportado ? `<p><button class="btn laranja" id="ouvirTudo">🔊 Ouvir o curso inteiro</button> <small class="muted">lê todos os módulos em sequência</small></p>` : ""}
     <div class="grade">${CURSO.map((m) => {
       const t = TEMAS[m.tema] || { icone: "🎓", cor: "#13315c" }, r = m.tema ? resumoTema(m.tema) : null;
       return `<a class="card mod-card" href="#/modulo/${m.id}" style="--cor:${t.cor}"><span class="ic">${t.icone}</span><h3>${esc(m.titulo)}</h3><p>${esc(m.resumo)}</p>
@@ -125,6 +238,7 @@ function cursoLista() {
     <a class="card mod-card" href="#/glossario" style="--cor:#5b6b82"><span class="ic">📖</span><h3>Glossário náutico</h3><p>Os termos de bordo, de A a Z, com busca e flashcards.</p></a>
     <a class="card mod-card" href="#/flash/todos" style="--cor:#ff7a1a"><span class="ic">🃏</span><h3>Flashcards de macetes</h3><p>Todos os macetes do curso em cartões para memorizar.</p></a>
     </div>`;
+  $("#ouvirTudo")?.addEventListener("click", () => lerModulo(CURSO[0].id, 0));
 }
 
 function modulo(id) {
@@ -134,12 +248,13 @@ function modulo(id) {
   main.innerHTML = `
     <p><a href="#/curso">← Curso</a></p>
     <h1>${t.icone} ${esc(m.titulo)}</h1><p class="muted">${esc(m.resumo)}</p>
+    ${Voz.suportado ? `<p><button class="btn laranja" data-ler="0">🔊 Ler em voz alta</button> <small class="muted">continua sozinho para o próximo módulo</small></p>` : ""}
     <div class="mod-layout">
       <aside class="toc card"><b>Neste módulo</b><ol>${m.secoes.map((s, k) => `<li><a href="#/modulo/${m.id}" data-ir="sec${k}">${esc(s.t)}</a></li>`).join("")}</ol>
         ${m.tema ? `<a class="btn laranja pequeno" style="width:100%" href="javascript:void 0" data-mini>🎯 Mini-quiz</a>` : ""}
         <a class="btn sec pequeno" style="width:100%;margin-top:8px" href="#/flash/${m.id}">🃏 Flashcards</a></aside>
       <div>
-        ${m.secoes.map((s, k) => `<section class="card secao" id="sec${k}"><h2><span class="n">${k + 1}</span>${esc(s.t)}</h2>${s.html}${s.lembre ? `<div class="lembre">${esc(s.lembre)}</div>` : ""}</section>`).join("")}
+        ${m.secoes.map((s, k) => `<section class="card secao" id="sec${k}"><h2><span class="n">${k + 1}</span>${esc(s.t)}${Voz.suportado ? `<button class="btn-ouvir" data-ler="${k}" aria-label="Ouvir a partir desta seção" title="Ouvir a partir daqui">🔊</button>` : ""}</h2>${s.html}${s.lembre ? `<div class="lembre">${esc(s.lembre)}</div>` : ""}</section>`).join("")}
         <div class="card">
           <label class="switch"><input type="checkbox" id="chkEst" ${S.estudado[m.id] ? "checked" : ""}> <b>Marcar como estudado</b></label>
           ${m.tema ? `<p>Teste agora com <b>${CFG.mini_quiz_questoes} questões</b> de ${esc(t.nome)}, com correção na hora.</p><button class="btn laranja" data-mini>🎯 Fazer mini-quiz</button>` : ""}
@@ -151,6 +266,7 @@ function modulo(id) {
       </div>
     </div>`;
   montarWidgets(main);
+  $$("[data-ler]").forEach((b) => b.addEventListener("click", () => lerModulo(m.id, +b.dataset.ler)));
   $$("[data-ir]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); $("#" + a.dataset.ir).scrollIntoView({ behavior: "smooth" }); }));
   $("#chkEst").addEventListener("change", (e) => { S.estudado[m.id] = e.target.checked; salvar(); toast(e.target.checked ? "Módulo marcado como estudado ✓" : "Marcação removida"); });
   $$("[data-mini]").forEach((b) => b.addEventListener("click", () => iniciar({ modo: "mini", temas: [m.tema], n: CFG.mini_quiz_questoes, voltar: `#/modulo/${m.id}` })));
@@ -205,7 +321,9 @@ function simuladoConfig() {
   const opc = $("#opc");
   const qtd = (max, def) => `<div class="campo"><label for="nq">Quantidade de questões: <span id="nqv">${Math.min(def, max)}</span></label><input type="range" id="nq" min="5" max="${Math.max(5, max)}" step="5" value="${Math.min(def, max)}"></div>`;
   const opcoes = `<div class="campo"><label class="switch"><input type="checkbox" id="ocR" ${S.ocultarRevisar ? "checked" : ""}> Ocultar questões de material antigo marcadas "⚠ revisar"</label></div>
-    <div class="campo"><label class="switch"><input type="checkbox" id="emb" ${S.embaralhar ? "checked" : ""}> Embaralhar a ordem das alternativas</label></div>`;
+    <div class="campo"><label class="switch"><input type="checkbox" id="emb" ${S.embaralhar ? "checked" : ""}> Embaralhar a ordem das alternativas</label></div>
+    ${Voz.suportado ? `<div class="campo voz-opc"><label class="switch"><input type="checkbox" id="vauto" ${S.vozAuto ? "checked" : ""}> <span>🔊 <b>Modo automático com voz</b>: lê a pergunta e as alternativas, espera alguns segundos e revela a resposta com a explicação, passando sozinho para a próxima</span></label>
+      <div id="vesp" ${S.vozAuto ? "" : "hidden"} style="margin-top:10px"><label for="vespR">Tempo para pensar: <b id="vespV">${S.vozEspera}</b> s</label><input type="range" id="vespR" min="2" max="20" value="${S.vozEspera}"></div></div>` : ""}`;
   if (cfgModo === "tema") {
     opc.innerHTML = `<div class="campo"><span class="rot">Temas</span><div class="chips-sel">${Object.entries(TEMAS).map(([k, t]) => `<label><input type="checkbox" name="tm" value="${k}"><span>${t.icone} ${t.nome} <small class="muted">${Q.filter((q) => q.tema === k).length}</small></span></label>`).join("")}</div>
       <p><button class="btn sec pequeno" id="todos">Marcar todos</button></p></div>${qtd(60, 10)}${opcoes}<button class="btn laranja grande" id="ir">Começar ▶</button>`;
@@ -225,13 +343,15 @@ function simuladoConfig() {
   $("#nq")?.addEventListener("input", (e) => ($("#nqv").textContent = e.target.value));
   $("#ocR")?.addEventListener("change", (e) => { S.ocultarRevisar = e.target.checked; salvar(); });
   $("#emb")?.addEventListener("change", (e) => { S.embaralhar = e.target.checked; salvar(); });
+  $("#vauto")?.addEventListener("change", (e) => { S.vozAuto = e.target.checked; salvar(); $("#vesp").hidden = !e.target.checked; });
+  $("#vespR")?.addEventListener("input", (e) => { S.vozEspera = +e.target.value; $("#vespV").textContent = e.target.value; salvar(); });
   $("#ir")?.addEventListener("click", () => {
     const n = +($("#nq")?.value || 0);
     if (cfgModo === "tema") {
       const temas = $$("[name=tm]:checked").map((c) => c.value);
       if (!temas.length) return toast("Escolha pelo menos um tema");
-      iniciar({ modo: "tema", temas, n });
-    } else iniciar({ modo: cfgModo, n });
+      iniciar({ modo: "tema", temas, n, auto: S.vozAuto });
+    } else iniciar({ modo: cfgModo, n, auto: S.vozAuto && cfgModo !== "prova" });
   });
 }
 
@@ -247,7 +367,7 @@ function selecionar(pool, n) {
   const peso = (q) => { const s = S.stats[q.id]; return Math.random() * (s ? (s.ult ? 1 : 2.2) : 2); };
   return pool.map((q) => [peso(q), q]).sort((a, b) => b[0] - a[0]).slice(0, n).map((x) => x[1]);
 }
-function iniciar({ modo, temas, n = 10, voltar }) {
+function iniciar({ modo, temas, n = 10, voltar, auto = false }) {
   let base = Q.filter((q) => !(S.ocultarRevisar && q.revisar)), qs, titulo, limite = 0;
   if (modo === "tema" || modo === "mini") {
     qs = selecionar(base.filter((q) => temas.includes(q.tema)), n);
@@ -262,7 +382,7 @@ function iniciar({ modo, temas, n = 10, voltar }) {
   else if (modo === "erros") { qs = embaralha(errosAtuais()).slice(0, n || 20); titulo = "Caderno de erros"; }
   else if (modo === "favoritas") { qs = embaralha(Q.filter((q) => S.fav.includes(q.id))).slice(0, n || 20); titulo = "Favoritas"; }
   if (!qs.length) return toast("Nenhuma questão disponível para este modo");
-  sessao = { modo, titulo, imediato: modo !== "prova", itens: qs.map(item), i: 0, inicio: Date.now(), limite, voltar: voltar || "#/simulado" };
+  sessao = { modo, titulo, imediato: modo !== "prova", auto: auto && Voz.suportado && modo !== "prova", itens: qs.map(item), i: 0, inicio: Date.now(), limite, voltar: voltar || "#/simulado" };
   salvarSessao(); location.hash = "#/quiz"; if (location.hash === "#/quiz") rota();
 }
 
@@ -277,21 +397,21 @@ function quiz() {
   if (!sessao || sessao.fim) { location.hash = "#/simulado"; return; }
   const it = sessao.itens[sessao.i], q = QID[it.id], total = sessao.itens.length, prova = !sessao.imediato;
   if (!q) { sessao = null; salvarSessao(); location.hash = "#/simulado"; return; }
-  const confirmada = sessao.imediato && it.ok !== null;
+  const confirmada = sessao.imediato && (it.ok !== null || !!it.revelada);
   const letras = "ABCDE", fav = S.fav.includes(q.id), t = TEMAS[q.tema];
   const respondidas = sessao.itens.filter((x) => x.resp).length;
   const fb = confirmada ? feedbackHTML(q, it) : "";
   main.innerHTML = `
-    <div class="q-topo"><div><b>${esc(sessao.titulo)}</b><br><small class="muted">Questão ${sessao.i + 1} de ${total}${prova ? ` • ${respondidas} respondidas` : ""}</small></div>
+    <div class="q-topo"><div><b>${esc(sessao.titulo)}</b>${sessao.auto ? ` <span class="chip warn">🔊 automático</span>` : ""}<br><small class="muted">Questão ${sessao.i + 1} de ${total}${prova ? ` • ${respondidas} respondidas` : ""}</small></div>
       ${prova ? `<span class="timer" id="tm" aria-live="off"></span>` : `<small class="muted">✓ ${sessao.itens.filter((x) => x.ok).length} • ✗ ${sessao.itens.filter((x) => x.ok === false).length}</small>`}</div>
     <div class="barra" style="margin-bottom:14px"><i style="width:${pct(prova ? respondidas : sessao.i + (confirmada ? 1 : 0), total)}%"></i></div>
     <div class="card">
       <div class="linha" style="justify-content:space-between"><span class="chip">${t.icone} ${t.nome}</span>
-        <span class="linha">${q.revisar ? `<span class="chip warn" title="${esc(q.nota || "")}">⚠ revisar</span>` : ""}<button class="fav" id="fav" aria-label="${fav ? "Remover dos favoritos" : "Favoritar"}" title="Favoritar (F)">${fav ? "⭐" : "☆"}</button></span></div>
+        <span class="linha">${q.revisar ? `<span class="chip warn" title="${esc(q.nota || "")}">⚠ revisar</span>` : ""}${Voz.suportado ? `<button class="fav" id="ouvir" aria-label="Ouvir a questão" title="Ouvir a questão">🔊</button>` : ""}<button class="fav" id="fav" aria-label="${fav ? "Remover dos favoritos" : "Favoritar"}" title="Favoritar (F)">${fav ? "⭐" : "☆"}</button></span></div>
       <p class="q-enun">${esc(q.enunciado)}</p>
       <div class="alts" role="radiogroup" aria-label="Alternativas">${it.ordem.map((k, j) => {
         let cls = it.resp === k ? "sel" : "";
-        if (confirmada) cls = k === q.correta ? "certa" : it.resp === k ? "errada" : "";
+        if (confirmada) cls = k === q.correta ? "certa" : it.resp === k && !it.revelada ? "errada" : "";
         return `<button class="alt ${cls}" role="radio" aria-checked="${it.resp === k}" data-k="${k}" ${confirmada ? "disabled" : ""}><span class="l">${letras[j]}</span><span>${esc(q.alternativas[k])}</span></button>`;
       }).join("")}</div>
       ${fb}
@@ -319,6 +439,7 @@ function quiz() {
   $("#ant")?.addEventListener("click", () => vai(sessao.i - 1));
   $("#marc")?.addEventListener("click", () => { it.marc = !it.marc; salvarSessao(); quiz(); });
   $("#fav").addEventListener("click", favorita);
+  $("#ouvir")?.addEventListener("click", () => { if (sessao.auto) { leitor.chave = null; quiz(); } else lerQuestao(q, it); });
   $("#sair")?.addEventListener("click", () => { if (sessao.itens.some((x) => x.ok !== null)) finalizar(); else { sessao = null; salvarSessao(); location.hash = "#/simulado"; } });
   $("#entregar")?.addEventListener("click", entregar);
   $("#entregar2")?.addEventListener("click", entregar);
@@ -332,6 +453,14 @@ function quiz() {
     else if (prova && k === "arrowright") vai(sessao.i + 1);
     else if (prova && k === "arrowleft") vai(sessao.i - 1);
   });
+  if (sessao.auto && !leitor.pausado && navigator.userActivation && !navigator.userActivation.hasBeenActive) {
+    // navegador só permite voz depois de um toque: começa pausado
+    iniciarLeitor("quiz-auto", "Toque ▶ para continuar a leitura", { retomar: () => { leitor.chave = null; quiz(); } });
+    leitor.pausado = true; pintarPlayer();
+  } else if (sessao.auto && !leitor.pausado) {
+    const chave = `${sessao.i}-${confirmada}`;
+    if (leitor.chave !== chave || leitor.tipo !== "quiz-auto") { leitor.chave = chave; confirmada ? lerResposta(q, it) : cicloAuto(q, it); }
+  } else if (leitor.tipo === "quiz-uma") pararLeitor();
   if (prova) {
     const tick = () => {
       const resta = sessao.limite - Math.floor((Date.now() - sessao.inicio) / 1000), el = $("#tm"); if (!el) return;
@@ -345,8 +474,8 @@ function quiz() {
 
 function feedbackHTML(q, it) {
   const d = dicaPara(q), letra = "ABCDE"[it.ordem.indexOf(q.correta)];
-  return `<div class="feedback ${it.ok ? "ok" : "no"}" role="alert">
-    <h3>${it.ok ? "✅ Acertou!" : `❌ Errou. A correta é a ${letra}.`}</h3>
+  return `<div class="feedback ${it.ok || it.revelada ? "ok" : "no"}" role="alert">
+    <h3>${it.revelada ? `🔊 Resposta: letra ${letra}` : it.ok ? "✅ Acertou!" : `❌ Errou. A correta é a ${letra}.`}</h3>
     ${it.ok ? "" : `<div><b>${letra})</b> ${esc(q.alternativas[q.correta])}</div>`}
     ${d?.texto ? `<p class="dica">💡 ${esc(d.texto)}</p>` : ""}
     ${q.nota ? `<div class="nota">⚠ ${esc(q.nota)}</div>` : ""}

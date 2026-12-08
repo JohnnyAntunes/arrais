@@ -1,6 +1,6 @@
 // Service worker: funciona offline. Troque VERSAO ao publicar mudanças.
-const VERSAO = "arrais-v1";
-const ARQUIVOS = ["./", "index.html", "css/style.css", "js/app.js", "js/curso.js", "js/widgets.js", "data/questoes.json", "config.json",
+const VERSAO = "arrais-v2";
+const ARQUIVOS = ["./", "index.html", "css/style.css", "js/app.js", "js/curso.js", "js/widgets.js", "js/voz.js", "data/questoes.json", "config.json",
   "manifest.webmanifest", "img/icone.svg", "img/icone-192.png", "img/icone-512.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(VERSAO).then((c) => c.addAll(ARQUIVOS))); self.skipWaiting(); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== VERSAO).map((k) => caches.delete(k))))); self.clients.claim(); });
