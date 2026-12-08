@@ -379,25 +379,13 @@ export const CURSO = [
     ],
   },
   {
-    id: "navegacao", tema: "navegacao", titulo: "Navegação, Meteorologia, Marés e Rádio", resumo: "Milha e nó, trabalho na carta náutica, previsão do tempo, marés, VHF e bandeiras.",
+    id: "navegacao", tema: "navegacao", titulo: "Navegação, Meteorologia, Marés e Rádio", resumo: "Milha e nó, instrumentos, previsão do tempo, marés, VHF e bandeiras.",
     secoes: [
-      { t: "Unidades e cartas náuticas", html: `
+      { t: "Unidades, instrumentos e cartas", html: `
         <ul><li><b>Milha náutica</b> = <b>1.852 m</b> (distância). <b>Nó</b> = 1 milha por hora (velocidade).</li>
-        <li>Na carta, a posição é dada por <b>latitude e longitude</b>. A distância se mede na <b>escala de latitudes</b>, nas laterais da carta.</li>
-        <li>As <b>cartas náuticas</b> orientam o navegador, mostrando profundidades, perigos e auxílios. Os símbolos estão na <b>Carta 12000 (INT 1)</b>.</li>
-        <li><b>Navegação estimada</b>: calcular a posição a partir do rumo, da velocidade e do tempo navegado.</li>
+        <li>As <b>cartas náuticas</b> mostram profundidades, perigos e auxílios à navegação. Toda embarcação, <b>exceto a miúda</b>, leva a bordo as cartas da região onde navega (em papel ou eletrônicas). A profundidade de um local de fundeio se consulta na carta.</li>
         <li>Instrumentos: <b>agulha magnética</b> (bússola) dá o rumo; <b>GPS</b> dá a posição por satélite (os sistemas de satélites, chamados <b>GNSS</b>, são o GPS dos EUA, o GLONASS da Rússia, o Galileo europeu, que é o único civil, e o BeiDou da China); <b>ecobatímetro</b> mede a profundidade; <b>odômetro</b> mede a distância navegada; <b>tacômetro</b> mede as rotações do motor; <b>anemômetro</b> mede a velocidade do vento.</li></ul>`,
         lembre: "Milha = distância (1852 m). Nó = velocidade." },
-      { t: "Trabalhando na carta náutica", html: `
-        <ul><li><b>Paralelos</b>: as linhas horizontais (paralelas ao equador). A <b>latitude</b> se lê nas <b>escalas laterais</b>: do paralelo mais próximo, tire a distância até o ponto com o compasso e leve-a à escala lateral.</li>
-        <li><b>Meridianos</b>: as linhas verticais. A <b>longitude</b> se lê nas escalas <b>de cima e de baixo</b>, a partir do meridiano mais próximo.</li>
-        <li>A <b>distância</b> se mede com o <b>compasso de navegação</b>, sempre na escala de latitudes, em <b>milhas náuticas</b>. O <b>rumo</b> se traça com a <b>régua paralela</b>, transportada até a <b>rosa dos ventos</b>. Os rumos vão de 000° a 360°.</li>
-        <li><b>Escala</b> 1:3.000 quer dizer que a carta reduz o trecho real 3.000 vezes. Carta de <b>grande escala</b> (denominador pequeno) mostra uma área pequena com mais detalhes: é a usada em portos, rios e águas interiores.</li>
-        <li>As <b>profundidades</b> estão em metros e décimos. Coloque a carta com o <b>título de frente</b> para você.</li>
-        <li><b>Declinação magnética</b>: a diferença entre o norte verdadeiro e o magnético, escrita dentro da rosa dos ventos com o ano e o <b>aumento anual</b>. Multiplique o aumento anual pelos anos passados desde a edição da carta para corrigir a declinação.</li>
-        <li><b>Desvio</b>: o erro da própria agulha, causado por ferros e eletrônicos de bordo. Rumo da agulha + desvio + declinação = <b>rumo verdadeiro</b>.</li>
-        <li>A convenção <b>SOLAS</b> obriga os navios a ter cartas, lista de faróis e demais publicações náuticas.</li></ul>`,
-        lembre: "Latitude nos lados, longitude em cima e embaixo. Distância SEMPRE na escala de latitudes. Grande escala = grande detalhe." },
       { t: "Meteorologia", html: `
         <ul><li>Consulte a <b>previsão do tempo antes de sair</b>. Se for ruim, não saia.</li>
         <li>O <b>Sol</b> é o grande motor dos fenômenos meteorológicos. O ângulo de incidência dele define as estações.</li>
@@ -461,16 +449,10 @@ export const CURSO = [
       { kw: ["vento"], t: "O vento recebe o nome da direção DE ONDE vem." },
       { kw: ["maré", "mare", "amplitude"], t: "Amplitude é a diferença entre a preamar e a baixa-mar. É máxima na sizígia (lua nova e cheia)." },
       { kw: ["vhf", "canal 16", "rádio", "radio", "mayday", "silêncio", "silencio"], t: "Canal 16 VHF: chamada e socorro. Mayday = socorro, Pan-Pan = urgência, Sécurité = segurança." },
-      { kw: ["declinação", "declinacao", "aumento anual", "magnétic", "magnetic"], t: "A declinação magnética (a diferença entre o norte verdadeiro e o magnético) vem na rosa da carta, com a variação anual." },
-      { kw: ["escala"], t: "Para ver detalhes (portos, canais, entradas), use cartas de grande escala." },
-      { kw: ["longitude", "latitude", "meridiano", "paralelo"], t: "A latitude se lê na escala lateral da carta. A longitude, na escala de cima ou de baixo, a partir do meridiano mais próximo." },
-      { kw: ["rosa"], t: "A rosa dos ventos (rosa de rumos) impressa na carta é usada para traçar e medir rumos." },
-      { kw: ["12000", "int1", "int 1", "simbolo", "símbolo"], t: "Os símbolos das cartas náuticas estão na Carta 12000 (INT 1)." },
       { kw: ["ecobat"], t: "O ecobatímetro mede a profundidade." },
       { kw: ["tacômetro", "tacometro", "rotaç"], t: "O tacômetro mede as rotações do motor (RPM)." },
       { kw: ["anemômetro", "anemometro"], t: "O anemômetro mede a velocidade do vento." },
       { kw: ["gps", "gnss", "satélite", "satelite"], t: "O GPS (GNSS) dá a posição por satélite." },
-      { kw: ["estimada"], t: "Navegação estimada: a posição é calculada pelo rumo, velocidade e tempo." },
       { kw: ["bandeira", "cerimonial"], t: "Bandeira Nacional na popa entre 8h e o pôr do sol. Grande gala: 7/set e 15/nov." },
       { kw: ["sol"], t: "O Sol é o grande motor dos fenômenos meteorológicos." },
       { kw: ["nevoeiro", "visibilidade"], t: "O nevoeiro é o principal fenômeno que reduz a visibilidade no mar." },

@@ -1,7 +1,7 @@
-TOTAL: 573
-por fonte: {'cap 1.txt': 40, 'cap 2.txt': 40, 'cap 3.txt': 38, 'cap 4.txt': 20, 'cap 5.txt': 29, 'cap 6.txt': 30, 'cap 7.txt': 30, 'cap 8.txt': 28, 'anexo.txt': 32, 'S1.pdf': 36, 's2.pdf': 31, 's3.pdf': 26, 's4.pdf': 29, 'simulado-ARRAIS-AMADOR-1.pdf': 24, 'simulado-ARRAIS-AMADOR-2.pdf': 26, 'Simulado-3.pdf': 24, 'simu 1.pdf': 19, 'simu 2.pdf': 27, 'simu 3.pdf': 18, 'simu 4.pdf': 26}
-por tema: {'ripeam': 88, 'balizamento': 82, 'marinharia': 80, 'navegacao': 36, 'incendio': 75, 'socorros': 60, 'sobrevivencia': 63, 'legislacao': 89}
-marcadas p/ revisar: 48
+TOTAL: 544
+por fonte: {'cap 1.txt': 40, 'cap 2.txt': 40, 'cap 3.txt': 38, 'cap 4.txt': 1, 'cap 5.txt': 29, 'cap 6.txt': 30, 'cap 7.txt': 30, 'cap 8.txt': 21, 'anexo.txt': 29, 'S1.pdf': 36, 's2.pdf': 31, 's3.pdf': 26, 's4.pdf': 29, 'simulado-ARRAIS-AMADOR-1.pdf': 24, 'simulado-ARRAIS-AMADOR-2.pdf': 26, 'Simulado-3.pdf': 24, 'simu 1.pdf': 19, 'simu 2.pdf': 27, 'simu 3.pdf': 18, 'simu 4.pdf': 26}
+por tema: {'ripeam': 88, 'balizamento': 82, 'marinharia': 80, 'navegacao': 14, 'incendio': 75, 'socorros': 60, 'sobrevivencia': 63, 'legislacao': 82}
+marcadas p/ revisar: 41
 
 cap 5.txt q8: questão vazia ou incompleta -> descartada
 cap 8.txt q5: conteúdo fora de uso (Classificação fora de uso D - Alto-mar 3 - A vela j - Esp. e) -> descartada
@@ -86,3 +86,4 @@ sm4-035: quase igual a s2-023 -> fundida
 sm4-036: quase igual a cap1-013 -> fundida
 sm4-038: quase igual a cap7-004 -> fundida
 duplicadas removidas: 153
+excluídas (fora do programa): 29

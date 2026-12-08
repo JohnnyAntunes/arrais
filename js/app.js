@@ -581,6 +581,9 @@ function desempenho() {
   try {
     const [q, c] = await Promise.all([fetch("data/questoes.json").then((r) => r.json()), fetch("config.json").then((r) => r.json())]);
     Q = q.filter((x) => TEMAS[x.tema]); QID = Object.fromEntries(Q.map((x) => [x.id, x])); CFG = c;
+    // questões que saíram do banco: tira do simulado em andamento e dos favoritos
+    if (sessao) { sessao.itens = sessao.itens.filter((x) => QID[x.id]); if (!sessao.itens.length) sessao = null; else sessao.i = Math.min(sessao.i || 0, sessao.itens.length - 1); salvarSessao(); }
+    if (S.fav) S.fav = S.fav.filter((id) => QID[id]);
     rota();
   } catch (e) {
     main.innerHTML = `<div class="card vazio">Não foi possível carregar as questões. ${location.protocol === "file:" ? "Abra o site por um servidor (veja o README)." : "Verifique a conexão e recarregue."}</div>`;

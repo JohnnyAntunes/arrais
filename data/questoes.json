@@ -1884,293 +1884,6 @@
  },
  {
   "nota": null,
-  "id": "cap4-002",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "As coordenadas de um ponto na carta náutica, são:",
-  "alternativas": {
-   "a": "As latitudes e longitudes deste ponto",
-   "b": "A direção e o sentido do seu movimento",
-   "c": "As marcações nas escalas laterais da carta",
-   "d": "As marcações nas escalas superior e inferior na carta"
-  },
-  "correta": "a",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-003",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "O que utilizamos na carta náutica para direcionar nosso rumo?",
-  "alternativas": {
-   "a": "Escala",
-   "b": "Pontos notáveis",
-   "c": "Rosa-dos-ventos",
-   "d": "Marcas de profundidade"
-  },
-  "correta": "c",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-004",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "O que vem a ser rumo da embarcação e qual o instrumento de navegação mais usado para traçá-lo, na carta náutica?",
-  "alternativas": {
-   "a": "Direção que um navegador toma para, a partir de um ponto qualquer, chegar a outro. Régua paralela",
-   "b": "Direção que um navegador toma entre dois pontos. Esquadro de navegação",
-   "c": "Distância entre dois pontos na carta náutica. Régua paralela",
-   "d": "Distância entre dois pontos na carta náutica. Compasso de navegação"
-  },
-  "correta": "a",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-005",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "As distâncias na carta náutica são medidas em que escala e em que unidade são expressas?",
-  "alternativas": {
-   "a": "Escala de longitude, milha náutica",
-   "b": "Escala de latitude, milha náutica",
-   "c": "Escala de longitude, metros por segundo",
-   "d": "Escala de latitude, metros por segundo"
-  },
-  "correta": "b",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-006",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "Os rumos, nas cartas náuticas, variam de 000° a 360° e são orientados a partir de um ponto de partida, até o ponto de chegada. Qual o instrumento de navegação que é utilizado para medir as distâncias entre estes pontos?",
-  "alternativas": {
-   "a": "Régua paralela",
-   "b": "Esquadro de navegação",
-   "c": "Sextante",
-   "d": "Compasso de navegação"
-  },
-  "correta": "d",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-007",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "O posicionamento de carta náutica, para se fazer as plotagens de posição, rumos e outras marcações, deve ser:",
-  "alternativas": {
-   "a": "Com o título da carta e demais informações de frente para o navegador, de forma que ele possa ler e identificar as informações, nela contidas",
-   "b": "Com as escalas de latitude voltadas para cima ou para baixo, em relação à mesa em que se vai colocar a carta",
-   "c": "Com a informação das laterais da carta voltadas para cima",
-   "d": "De qualquer forma pois, a carta deve informar ao navegador, em que situações o posicionamento da embarcação e, portanto, variará com estas diferenças"
-  },
-  "correta": "a",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-008",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "Para que servem os símbolos e abreviaturas das cartas náuticas?",
-  "alternativas": {
-   "a": "Para padronizar a utilização e a interpretação das informações contidas nas cartas náuticas",
-   "b": "Para facilitar somente a identificação de pedras, perigos, cascos soçobrados, bancos de areia e altos fundos",
-   "c": "Para facilitar somente a identificação de pontos notáveis, tais como: igrejas, construções, estações de rádio e morros",
-   "d": "Para auxiliar o navegador somente na identificação das informações de qualidade do fundo, setores de visibilidade de faróis, linhas isobatimétricas e isogônicas"
-  },
-  "correta": "a",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-009",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "O navegador deverá utilizar cartas náuticas de que escala, para obter maiores detalhes e uma navegação segura em trechos de águas interiores?",
-  "alternativas": {
-   "a": "Pequena escala",
-   "b": "Grande escala",
-   "c": "Escala com grande denominador",
-   "d": "Média escala"
-  },
-  "correta": "b",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-010",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "Quando observarmos, na carta náutica, a escala 1:3000, isto quer dizer que:",
-  "alternativas": {
-   "a": "A relação de uma milha náutica na carta, é, na realidade, 3000 vezes maior",
-   "b": "A relação de um metro, na carta é 3000 vezes maior",
-   "c": "A carta é reduzida 3 vezes o tamanho do trecho real",
-   "d": "A carta reduz, o trecho nela mostrado, em 3000 vezes"
-  },
-  "correta": "d",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-021",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "As profundidades das cartas náuticas são:",
-  "alternativas": {
-   "a": "Medidas em centímetros e décimos",
-   "b": "Medidas a partir de um ponto de referência",
-   "c": "Medidas em quilômetros",
-   "d": "Medidas em metros e décimos"
-  },
-  "correta": "d",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-022",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "Os paralelos são:",
-  "alternativas": {
-   "a": "Retas paralelas, na carta náutica, às escalas das extremidades superior e inferior",
-   "b": "Retas paralelas, na carta náutica, às escalas das laterais",
-   "c": "Retas paralelas ao meridiano principal, na carta náutica",
-   "d": "Curvas que formam os círculos máximos, na carta náutica"
-  },
-  "correta": "a",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-023",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "Os meridianos são:",
-  "alternativas": {
-   "a": "Retas paralelas, na carta náutica, às escalas laterais das extremidades superior e inferior",
-   "b": "Retas paralelas, na carta náutica, às escalas das laterais",
-   "c": "Retas paralelas ao equador, na carta náutica",
-   "d": "Curvas que formam os círculos máximos, que passam pelos pontos a leste e a oeste, na carta náutica"
-  },
-  "correta": "b",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-024",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "Para se determinar a latitude de um ponto na carta náutica, devemos:",
-  "alternativas": {
-   "a": "A partir do paralelo mais próximo, tirar a distância até o ponto e transportá-la com o auxílio da régua paralela ou do compasso de navegação, até a escala de latitudes e ler o valor",
-   "b": "A partir do ponto determinar a distância até o paralelo mais próximo e subtrair o valor em milhas",
-   "c": "A partir do meridiano mais próximo, tirar a distância até o ponto e transportar, com o auxílio de régua paralela ou do compasso de navegação, até a escala de latitudes e ler o valor",
-   "d": "A partir do ponto, verificar a declinação na rosa-dos-ventos e aplicar sua correção, para somar ou subtrair, do valor em graus, do paralelo mais próximo"
-  },
-  "correta": "a",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-025",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "Para determinar a longitude de um ponto na carta náutica, devemos:",
-  "alternativas": {
-   "a": "A partir do paralelo mais próximo, tirar a distância até o ponto e transportá-la com o auxílio da régua paralela ou do compasso de navegação, até a escala de latitudes e ler o valor",
-   "b": "A partir do ponto determinar a distância até o paralelo mais próximo e subtrair o valor em milhas",
-   "c": "A partir do meridiano mais próximo, tirar a distância até o ponto e transportar, com o auxílio de régua paralela ou do compasso de navegação, até a escala de longitudes e ler o valor",
-   "d": "A partir do ponto, verificar a declinação na rosa-dos-ventos e aplicar sua correção, para somar ou subtrair, do valor em graus, do paralelo mais próximo"
-  },
-  "correta": "c",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-026",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "A declinação magnética local é utilizada para:",
-  "alternativas": {
-   "a": "Ser aplicada ao rumo da agulha junto com seu desvio para se determinar o rumo verdadeiro, na carta náutica",
-   "b": "Ser aplicada ao norte da agulha, para se determinar o norte verdadeiro",
-   "c": "Ser aplicada ao rumo da embarcação, para se determinar o rumo no fundo",
-   "d": "Determinar a variação da agulha giroscópica"
-  },
-  "correta": "a",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-027",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "Existe um valor que é encontrado no interior da rosa-dos-ventos e é multiplicado pelo total de anos de edição da carta náutica, até o ano atual, e este valor é somado ou subtraído da declinação magnética do local. Este valor é:",
-  "alternativas": {
-   "a": "A variação da agulha",
-   "b": "A variação anual",
-   "c": "O aumento anual",
-   "d": "O desvio da agulha"
-  },
-  "correta": "c",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-028",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "O símbolo abaixo, encontrado na carta náutica, significa:",
-  "alternativas": {
-   "a": "Ilha",
-   "b": "Casco soçobrado",
-   "c": "Pedra submersa",
-   "d": "Pedra submersa perigosa à navegação"
-  },
-  "correta": "d",
-  "figura": "img/carta-pedra-perigosa.svg",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-029",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "O símbolo abaixo, encontrado na carta náutica, significa:",
-  "alternativas": {
-   "a": "Bóia cega",
-   "b": "Bóia luminosa",
-   "c": "Baliza",
-   "d": "Farol"
-  },
-  "correta": "a",
-  "figura": "img/carta-boia-cega.svg",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "cap4-030",
-  "tema": "navegacao",
-  "fonte": "cap 4.txt",
-  "enunciado": "Qual a aplicação que explica e mostra o significado de todos os símbolos e abreviaturas contidos nas cartas náuticas?",
-  "alternativas": {
-   "a": "Carta Internacional de Símbolos",
-   "b": "Carta de Símbolos Náuticos",
-   "c": "Carta 12.000, Símbolos, Abreviaturas e Termos",
-   "d": "Código Internacional de Sinais"
-  },
-  "correta": "c",
-  "revisar": false
- },
- {
-  "nota": null,
   "id": "cap5-001",
   "tema": "incendio",
   "fonte": "cap 5.txt",
@@ -3574,36 +3287,6 @@
   "revisar": false
  },
  {
-  "nota": "Questão de material antigo: a norma pode ter mudado (hoje vale a NORMAM-211/DPC). Confira antes de confiar.",
-  "id": "cap8-001",
-  "tema": "legislacao",
-  "fonte": "cap 8.txt",
-  "enunciado": "São deveres do Comandante, exceto:",
-  "alternativas": {
-   "a": "Cumprir e fazer cumprir as leis em vigor e o que determina o RTM",
-   "b": "Inspecionar sua embarcação, pelo menos uma vez por dia, para verificar condições anormais",
-   "c": "Cumprir as disposições previstas, nas instruções sobre os meios de salvamento a bordo",
-   "d": "Manter a derrota determinada e os portos de escala da embarcação"
-  },
-  "correta": "b",
-  "revisar": true
- },
- {
-  "nota": "Questão confusa, de regulamento antigo (RTM): a alternativa marcada descreve um dever do tripulante com redação truncada. Não use como referência.",
-  "id": "cap8-002",
-  "tema": "legislacao",
-  "fonte": "cap 8.txt",
-  "enunciado": "São deveres do tripulante, exceto:",
-  "alternativas": {
-   "a": "Obedecer ao Comandante e abster-se de rixas e desordens a bordo",
-   "b": "Auxiliar nas manobras de fundeio, atracação e desatracação da embarcação",
-   "c": "Não induzir tripulante a abandonar a embarcação, nem impedir que embarque, sob ameaça ou força, a não ser que não seja da mesma embarcação",
-   "d": "Cumprir e fazer cumprir o RIPEAM"
-  },
-  "correta": "c",
-  "revisar": true
- },
- {
   "nota": null,
   "id": "cap8-003",
   "tema": "legislacao",
@@ -3677,21 +3360,6 @@
   },
   "correta": "d",
   "revisar": false
- },
- {
-  "nota": "Desatualizada: os códigos de classificação (D-2-j, G-2-j) são da norma antiga. Hoje a habilitação segue a área de navegação: Arrais (interior), Mestre (costeira, até 20 milhas), Capitão (oceânica).",
-  "id": "cap8-009",
-  "tema": "legislacao",
-  "fonte": "cap 8.txt",
-  "enunciado": "Uma embarcação D-2-j, quando navegando em local de sua classe, só poderá ser conduzida por:",
-  "alternativas": {
-   "a": "Arrais Amador",
-   "b": "Mestre Amador",
-   "c": "Capitão Amador",
-   "d": "Veleiro experiente"
-  },
-  "correta": "c",
-  "revisar": true
  },
  {
   "nota": "Hoje isso se faz pelo aviso de saída, entregue na marina, clube ou Capitania, ou pelo app NAVSEG da Marinha.",
@@ -3913,21 +3581,6 @@
   "revisar": false
  },
  {
-  "nota": "Desatualizada: hoje o Motonauta faz uma prova própria, de 20 questões em 1h30 (NORMAM-212), diferente da prova de Arrais.",
-  "id": "cap8-024",
-  "tema": "legislacao",
-  "fonte": "cap 8.txt",
-  "enunciado": "Os conhecimentos mínimos, para habilitação de Motonauta são:",
-  "alternativas": {
-   "a": "Os mesmos de Veleiro",
-   "b": "Apenas a comprovação de habilidade em conduzir jet sky",
-   "c": "Os mesmos de Mestre Amador",
-   "d": "Os mesmos de Arrais Amador"
-  },
-  "correta": "d",
-  "revisar": true
- },
- {
   "nota": "Conferida com a NORMAM-211 (2026): a CHA vale 10 anos e se renova sem exame. Exceção: 5 anos para quem tem 65 anos ou mais.",
   "id": "cap8-025",
   "tema": "legislacao",
@@ -3959,51 +3612,6 @@
   },
   "correta": "b",
   "revisar": false
- },
- {
-  "nota": "Desatualizada: a NORMAM-211 atual não fixa comprimento mínimo. Embarcação miúda é a de até 6 m. Os 5 m do gabarito são da norma antiga.",
-  "id": "cap8-028",
-  "tema": "legislacao",
-  "fonte": "cap 8.txt",
-  "enunciado": "Qual o comprimento mínimo da embarcação de esporte e recreio para seu enquadramento nas normas da portaria, que trata deste assunto?",
-  "alternativas": {
-   "a": "10 metros",
-   "b": "5 metros",
-   "c": "Não tem comprimento mínimo",
-   "d": "Depende da classe de navegação"
-  },
-  "correta": "b",
-  "revisar": true
- },
- {
-  "nota": "Desatualizada: os códigos de classificação (D-2-j) não existem mais. Hoje os equipamentos seguem a classificação que consta no TIE, onde quer que o barco esteja navegando.",
-  "id": "cap8-029",
-  "tema": "legislacao",
-  "fonte": "cap 8.txt",
-  "enunciado": "Quando uma embarcação classificada como D-2-j estiver navegando em águas interiores, qual a sua dotação mínima exigida, quanto à salvatagem e equipagem de navegação?",
-  "alternativas": {
-   "a": "A da navegação de interior de porto",
-   "b": "A da navegação de alto-mar",
-   "c": "A da navegação costeira",
-   "d": "Dependerá do comprimento da embarcação"
-  },
-  "correta": "a",
-  "revisar": true
- },
- {
-  "nota": "Desatualizada: os códigos de classificação (G-2-j) são da norma antiga. Hoje, na navegação interior, conduzem Arrais, Veleiro (só barco a vela) e Motonauta (só moto aquática).",
-  "id": "cap8-030",
-  "tema": "legislacao",
-  "fonte": "cap 8.txt",
-  "enunciado": "A embarcação G-2-j pode ser conduzida por:",
-  "alternativas": {
-   "a": "Qualquer Arrais Amador",
-   "b": "Um Veleiro experiente",
-   "c": "Somente por Arrais Amador",
-   "d": "Somente por Motonauta"
-  },
-  "correta": "a",
-  "revisar": true
  },
  {
   "nota": null,
@@ -4061,21 +3669,6 @@
    "b": "Evitar estado de choque",
    "c": "Evitar hipotermia",
    "d": "Evitar hemorragia"
-  },
-  "correta": "b",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "anexo-005",
-  "tema": "navegacao",
-  "fonte": "anexo.txt",
-  "enunciado": "A publicação náutica baseada nas \"especificações de cartas\", baixada pela Organização Hidrográfica Internacional, (OHI), é conhecida como:",
-  "alternativas": {
-   "a": "Ripcam",
-   "b": "Carta 12000 (INT1)",
-   "c": "Lista de faróis",
-   "d": "Tábua de marés"
   },
   "correta": "b",
   "revisar": false
@@ -4186,21 +3779,6 @@
    "d": "Suspensão do título ou registro da embarcação"
   },
   "correta": "a",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "anexo-013",
-  "tema": "navegacao",
-  "fonte": "anexo.txt",
-  "enunciado": "Qual a convenção Internacional que torna obrigatório que todos os navios disponham de cartas, listas de faróis e demais publicações náuticas?",
-  "alternativas": {
-   "a": "Ripeam",
-   "b": "Solas",
-   "c": "Almanaque náutico",
-   "d": "RLESTA"
-  },
-  "correta": "b",
   "revisar": false
  },
  {
@@ -4471,21 +4049,6 @@
    "d": "Mar aberto de apoio marítimo"
   },
   "correta": "b",
-  "revisar": false
- },
- {
-  "nota": null,
-  "id": "anexo-032",
-  "tema": "navegacao",
-  "fonte": "anexo.txt",
-  "enunciado": "Quando navegamos durante certo tempo, em um determinado rumo, e sabemos apenas a nossa velocidade ou, na melhor das hipóteses, a distância navegada, podemos com estes dados estimar a nossa posição. É o que chamamos de:",
-  "alternativas": {
-   "a": "Navegação costeira",
-   "b": "Navegação de cabotagem",
-   "c": "Navegação estimada",
-   "d": "Navegação astronômica"
-  },
-  "correta": "c",
   "revisar": false
  },
  {

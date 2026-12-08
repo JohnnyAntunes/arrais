@@ -497,7 +497,16 @@ CONFERIDA = {
 
 
 # questões com figura (símbolos de carta náutica redesenhados a partir de 4-1.bmp e 4-2.bmp)
-FIGURAS = {"cap4-028": "img/carta-pedra-perigosa.svg", "cap4-029": "img/carta-boia-cega.svg"}
+FIGURAS = {}
+
+# fora do programa do Arrais (NORMAM-211, Anexo 5-A, item 3.1), excluídas em 08/12/2026 por decisão do Johnny.
+# Ver ../avaliacao_fora_do_programa.md
+EXCLUIR = {
+    # carta náutica e navegação: programa do Mestre-Amador
+    *[f"cap4-{i:03d}" for i in [*range(2, 11), *range(21, 31)]], "anexo-005", "anexo-013", "anexo-032",
+    # norma revogada (RTM, códigos de classificação, portaria antiga)
+    "cap8-001", "cap8-002", "cap8-009", "cap8-029", "cap8-030", "cap8-028", "cap8-024",
+}
 
 
 def corrige_texto(qs):
@@ -535,6 +544,10 @@ def main():
     antes = len(qs)
     qs = deduplica(qs)
     RELATORIO.append(f"duplicadas removidas: {antes - len(qs)}")
+    fora = [q["id"] for q in qs if q["id"] in EXCLUIR]
+    qs = [q for q in qs if q["id"] not in EXCLUIR]
+    RELATORIO.append(f"excluídas (fora do programa): {len(fora)}")
+    assert len(fora) == len(EXCLUIR), set(EXCLUIR) - set(fora)
     for q in qs:
         t = (q["enunciado"] + " " + " ".join(q["alternativas"].values())).lower()
         q["tema"] = TEMA_MANUAL.get(q["id"], q["tema"])
