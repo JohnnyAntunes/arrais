@@ -355,6 +355,7 @@ REVISAR_MANUAL = {
     "cap8-016": "Pela NORMAM-211 atual, são de porte obrigatório o TIE (ou a PRPM, só acima de 100 AB) e a carteira do condutor (CHA). Hoje a alternativa 'documento de habilitação do condutor' também está correta.",
     "cap8-015": "Pela NORMAM-211 atual, barco de médio porte com 12 m ou mais leva 2 boias, pelo menos uma com retinida, e iluminação automática (fora da navegação interior). A norma atual não fala em fumígeno na boia.",
     "s2-010": "Pela NORMAM-211 atual, o colete classe V serve para esportes, embarcações miúdas e embarcações de médio porte na navegação interior. Hoje 'Miúdas' e 'De médio porte' também estão corretas.",
+    "s4-038": "Gabarito duvidoso: na tabela de infrações das apostilas, 'deixar de inscrever ou de registrar a embarcação' fica no grupo de multa com suspensão de até 60 dias, e não de 30. A multa também se aplica, então mais de uma alternativa pode estar certa.",
     "sa1-025": "Questão ambígua: o gabarito do simulado marca 'evitar acúmulo de peso próximo à proa', mas carregar os pesos junto à quilha, perto de meia-nau, também está correto (é a regra básica de estabilidade).",
     "sa3-010": "Desatualizada: a orientação atual é NÃO provocar vômito em caso de envenenamento ou intoxicação. Ligue para o CIATox (0800 722 6001) ou o SAMU (192) e siga a orientação deles.",
     "sa1-005": "A orientação atual para afogado que não respira é iniciar ventilação e RCP, não tentar expelir água. Se ele respira, deite-o de lado (posição lateral de segurança) e aqueça-o.",
@@ -364,6 +365,7 @@ REVISAR_MANUAL = {
 # gabarito do simulado errado: letra correta e explicação
 CORRIGE_GABARITO = {
     "sa1-021": ("e", "O gabarito original do simulado marca 'manobra restrita', mas está errado. Três esferas em linha vertical indicam embarcação encalhada (RIPEAM, regra 30). A de manobra restrita mostra esfera, losango e esfera."),
+    "s2-012": ("c", "O gabarito original deste simulado marca 'a que diz para ré, na popa', mas a apostila e os outros simulados (inclusive o Simulado-3) dão 'a que diz para vante, na popa': o spring de popa segura o barco contra a corrente, que empurra para ré, e a proa se abre."),
     "sa3-038": ("d", "O gabarito original do simulado está errado. As luzes de bordo, de mastro e de alcançado são setorizadas (cada uma cobre um arco definido), e é isso que mostra para onde a embarcação está indo."),
 }
 # conferidas com a NORMAM-211/DPC de 2026 e corretas: saem da lista de revisão

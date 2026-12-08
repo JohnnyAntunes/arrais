@@ -90,8 +90,10 @@ export const CURSO = [
       { t: "Atracar e desatracar", html: `
         <ul><li>A regra geral é aproximar do cais num ângulo de uns <b>45°</b>, com pouca velocidade.</li>
         <li><b>Atracar contra a corrente</b> (ou contra o vento): ela funciona como freio e dá mais controle. Passe um cabo para vante e outro para ré.</li>
-        <li>Para desatracar com corrente de proa: largue tudo menos o cabo que trabalha, deixe a corrente abrir a proa e saia.</li></ul>`,
-        lembre: "Atraque SEMPRE contra a corrente/vento: o freio é de graça." },
+        <li><b>Desatracar sem vento e sem corrente</b>: com o <b>leme contrário ao cais</b> e a máquina <b>devagar adiante</b>, largue todas as espias, <b>menos a de ré que diz para vante</b> (o spring de popa). Ela segura a popa enquanto a proa se abre.</li>
+        <li><b>Desatracar com vento e corrente pela proa</b>: largue todas as espias, <b>menos a que diz para vante, na popa</b> (o spring de popa), com o <b>leme contrário ao cais</b>. A corrente empurra o barco para ré, o cabo segura a popa e a proa se abre sozinha. Depois, largue o spring e saia devagar.</li>
+        <li><b>Com vento e corrente pela popa</b>, é o contrário: fica a espia <b>que diz para ré, na proa</b> (o spring de proa), com o leme <b>na direção do cais</b>. A popa se abre e você sai de ré.</li></ul>`,
+        lembre: "Atraque SEMPRE contra a corrente/vento: o freio é de graça. Para sair, o último cabo a largar é o SPRING DE POPA (a espia de ré que diz para vante)." },
       { t: "Fundeio (ancorar)", html: `
         <ul><li><b>Fundear</b>: parar o barco preso ao fundo pela âncora.</li>
         <li><b>Tença</b>: o tipo e a qualidade do fundo. Os melhores são <b>areia ou lama</b>, onde a âncora unha bem.</li>
@@ -128,7 +130,9 @@ export const CURSO = [
       { kw: ["suspend"], t: "Suspender é arrancar a âncora e sair do fundeio, com a amarra na vertical." },
       { kw: ["amarra ", "profundidade", "filame"], t: "No fundeio normal, o filame é de no mínimo 3 vezes a profundidade." },
       { kw: ["dois hélices", "dois helices"], t: "Com dois hélices, um adiante e outro atrás, o barco gira quase no lugar, para o lado do hélice que dá atrás." },
-      { kw: ["largar", "desatrac", "corrente de proa", "corrente pela proa", "corrente pela popa"], t: "Para desatracar: largue os cabos, abra a popa (ou a proa) com o leme e a máquina e saia devagar, sem bater no cais." },
+      { kw: ["largar", "desatrac", "corrente de proa"], t: "Para desatracar: largue os cabos, abra a popa (ou a proa) com o leme e a máquina e saia devagar, sem bater no cais." },
+      { kw: ["corrente pela proa", "sem vento e sem corrente", "leme contrário ao cais"], t: "Para largar do cais (sem corrente ou com corrente pela proa): fica só a espia de ré que diz para vante (spring de popa), com o leme contrário ao cais. Ela segura a popa e a proa se abre." },
+      { kw: ["corrente pela popa", "leme na direção do cais"], t: "Com vento e corrente pela popa: fica só a espia de proa que diz para ré (spring de proa), com o leme na direção do cais. Ela segura a proa e a popa se abre." },
       { kw: ["pegar uma boia", "pegar uma bóia"], t: "Para pegar uma boia de amarração: aproxime-se contra o vento ou a corrente, com pouco seguimento." },
       { kw: ["passo para a direita", "hélice", "helice", "rotação", "rotacao", "sentido horário", "passo"], t: "Hélice de passo direito dando atrás: a popa vai para BB e a proa cai para boreste, lentamente." },
       { kw: ["temperatura"], t: "O que altera a manobra: o leme, o hélice, o calado, o vento, a corrente e a profundidade. A temperatura da água não." },
@@ -291,7 +295,8 @@ export const CURSO = [
       { kw: ["águas seguras", "aguas seguras", "navegável em torno", "verticais"], t: "Águas seguras: faixas verticais encarnadas e brancas, 1 esfera encarnada e luz branca." },
       { kw: ["especial", "x amarelo", "amarel"], t: "Sinal especial: tudo amarelo, tope em X amarelo e luz amarela." },
       { kw: ["numera", "ímpar", "impar"], t: "Encarnado (boreste): números ímpares. Verde (bombordo): pares. A numeração cresce a partir da entrada do canal." },
-      { kw: ["preferencial", "canal preferencial", "bifurca"], t: "Canal preferencial: a cor predominante (de cima) indica o lado do canal principal." },
+      { kw: ["preferencial", "canal preferencial", "bifurca"], t: "Canal preferencial: a boia tem as cores das laterais, verde e encarnada. A cor predominante (de cima) indica o lado do canal principal." },
+      { kw: ["vertedor", "hidroel", "hidrel"], t: "Perto dos vertedores das hidrelétricas, cordões de boias amarelas marcam a área a evitar." },
       { kw: ["boreste", "encarnad", "lateral de boreste"], t: "Entrando no porto (IALA B), a encarnada fica a boreste: 'vermelho à direita, voltando para casa'." },
       { kw: ["bombordo", "verde"], t: "A lateral de bombordo é verde, cilíndrica e tem luz verde." },
       { kw: ["durante o dia", "identifica"], t: "De dia, o sinal se identifica pela cor, pela forma e pela marca de tope. À noite, pela luz." },
@@ -468,12 +473,14 @@ export const CURSO = [
         <tr><td>IV</td><td>Trabalho junto à borda</td></tr>
         <tr><td>V</td><td>Esporte: moto aquática, esqui, banana-boat, embarcações miúdas</td></tr></table>
         <ul><li>Deve haver <b>um colete por pessoa</b> a bordo (de acordo com a lotação), homologado pela Marinha, em local visível e de fácil acesso.</li>
-        <li>Vista o colete com a <b>parte flutuante para a frente</b>, <b>por cima da roupa</b>.</li></ul>`,
+        <li>Vista o colete com a <b>parte flutuante para a frente</b>, <b>por cima da roupa</b>.</li>
+        <li>O colete <b>não é almofada, encosto, travesseiro nem brinquedo</b>: isso o estraga. Fora da água, só se mexe nele para vesti-lo ou para a <b>demonstração</b> de uso aos passageiros.</li></ul>`,
         lembre: "Quanto mais abrigada a água, MAIOR o número da classe. A classe V é a do esporte." },
       { t: "Boias, balsas e pirotécnicos", html: `
         <ul><li><b>Boia circular</b>: é jogada para o náufrago.</li>
         <li><b>Balsa salva-vidas</b>: fica num casulo fechado e infla sozinha. A luz dela é alimentada por bateria <b>ativada pela água</b>.</li>
-        <li><b>Sinais de socorro</b>: <b>de dia</b>, o <b>fumígeno</b> (fumaça laranja). <b>De noite</b>, o <b>foguete com paraquedas</b> e o <b>facho manual</b> (luz vermelha).</li></ul>`,
+        <li><b>Sinais de socorro</b>: <b>de dia</b>, o <b>fumígeno</b> (fumaça laranja). <b>De noite</b>, o <b>foguete com paraquedas</b> e o <b>facho manual</b> (luz vermelha).</li>
+        <li>No esporte e recreio, a salvatagem exigida é de <b>coletes, boias circulares, balsas e pirotécnicos</b>, conforme a área. A <b>baleeira</b> (bote salva-vidas rígido) é equipamento de <b>navio</b>, não é exigida de barco de recreio.</li></ul>`,
         lembre: "Dia = fumaça. Noite = luz." },
       { t: "Na balsa salva-vidas", html: `
         <ul><li>A cobertura da balsa é <b>laranja</b>, para ser vista de longe. A balsa não tem propulsão e não é à prova de fogo.</li>
@@ -497,7 +504,8 @@ export const CURSO = [
         <ul><li>O tempo de sobrevivência depende principalmente da <b>temperatura da água</b>.</li>
         <li><b>Hipotermia</b>: a temperatura do corpo fica abaixo de <b>35 °C</b>.</li>
         <li>Em água fria, poupe calor: fique encolhido (posição fetal) ou em grupo, abraçados, e evite nadar à toa.</li>
-        <li>Em água quente, para poupar energia, flutue relaxado e mergulhe o rosto entre as respirações ("flutuação de sobrevivência").</li></ul>` },
+        <li>Em água quente, para poupar energia, flutue relaxado e mergulhe o rosto entre as respirações ("flutuação de sobrevivência").</li>
+        <li>Ao abandonar o barco, afaste-se dele o mais rápido possível. Se houver <b>óleo ou fogo na água</b>, nade <b>contra a correnteza</b> (o óleo desce com ela) e, se for o caso, <b>por baixo d'água</b>, até sair da mancha.</li></ul>` },
     ],
     dicas: [
       { kw: ["classe 3", "classe iii", "águas restritas", "aguas restritas"], t: "Material classe III: feito para a navegação interior (águas abrigadas)." },
@@ -519,6 +527,7 @@ export const CURSO = [
       { kw: ["saltar", "pular", "salto"], t: "Para saltar com colete: pernas juntas e esticadas, braços cruzados segurando o colete, olhando para a frente." },
       { kw: ["marola", "perigos à embarcação", "perigos a embarcacao"], t: "Em águas interiores, os perigos são pedras, troncos, bancos de areia e redes. Correnteza e marolas são condições normais de navegação." },
       { kw: ["baleeira", "salvatagem"], t: "A salvatagem de barcos de recreio inclui coletes, boias, balsas e pirotécnicos. Baleeira é equipamento de navio." },
+      { kw: ["demonstra", "demostra", "travesseiro", "brinquedo"], t: "O colete não é encosto, travesseiro nem brinquedo. Fora da água, ele só serve para a demonstração de uso." },
       { kw: ["correnteza"], t: "Com fogo ou óleo na água, nade contra a correnteza (eles descem com ela). Sem esse risco, nade a favor." },
       { kw: ["lotação", "limite", "pessoas a bordo", "flutuação"], t: "Nunca exceda a lotação nem afunde a marca do limite de flutuação." },
       { kw: ["estabilidade", "peso"], t: "Peso alto ou mal distribuído compromete a estabilidade do barco." },
@@ -540,7 +549,8 @@ export const CURSO = [
         <p><b>Ordem de avaliação (XABCDE)</b>: <b>X</b>, grande hemorragia (estanque primeiro); <b>A</b>, vias aéreas livres e <b>proteção da coluna cervical</b>; <b>B</b>, respiração; <b>C</b>, circulação; <b>D</b>, estado neurológico (está consciente?); <b>E</b>, exposição (procure outras lesões e evite o frio).</p>
         <p>Se a vítima caiu ou bateu forte, suspeite de lesão na coluna: <b>não a movimente</b> sem necessidade.</p>` },
       { t: "Parada cardiorrespiratória (RCP)", html: `
-        <ul><li>A vítima não responde e não respira normalmente? Comece a <b>massagem cardíaca externa</b>.</li>
+        <ul><li><b>Sinais da parada</b>: a vítima está inconsciente, sem respiração e sem pulso, com a <b>pupila ("menina dos olhos") dilatada</b> e a pele pálida ou arroxeada.</li>
+        <li>A vítima não responde e não respira normalmente? Comece a <b>massagem cardíaca externa</b>.</li>
         <li>Mãos no <b>centro do peito</b> (metade inferior do esterno), braços esticados, <b>100 a 120 compressões por minuto</b>.</li>
         <li>Se souber ventilar, faça 30 compressões e 2 ventilações. Antes de ventilar, verifique se há <b>corpos estranhos na boca</b> e incline a cabeça para trás.</li></ul>
         <p class="obs">Muitas questões antigas (de 1996) trazem a sequência "respiração boca a boca primeiro", o "murro no peito" e outros números. A diretriz atual é a descrita acima. Na prova, siga o gabarito da questão, e no mundo real, a diretriz atual.</p>`,
@@ -578,6 +588,7 @@ export const CURSO = [
       { kw: ["interma", "aquecidos", "insola"], t: "Intermação: muito tempo no calor. Sombra, refresco e hidratação." },
       { kw: ["vias aéreas", "vias aereas", "desobstru"], t: "Antes de ventilar, desobstrua as vias aéreas: olhe a boca e incline a cabeça para trás." },
       { kw: ["acidentada", "gravemente"], t: "Vítima grave: estanque grandes hemorragias e verifique as vias aéreas e a respiração (XABCDE)." },
+      { kw: ["menina dos olhos", "pupila", "dilatad"], t: "Sinais da parada cardíaca: sem respiração, sem pulso e com a pupila (menina dos olhos) dilatada." },
       { kw: ["massagem", "coração", "coracao", "cardía", "cardia", "esterno"], t: "Coração parado: massagem cardíaca externa no centro do peito, 100 a 120 por minuto." },
       { kw: ["boca a boca", "respira"], t: "Antes de ventilar, verifique se há corpos estranhos na boca e incline a cabeça para trás." },
       { kw: ["hemorragia", "sangue", "estancar"], t: "Hemorragia: compressão direta no local com um pano limpo. Externa é quando se vê o sangue." },
@@ -608,7 +619,7 @@ export const CURSO = [
         <tr><td><b>Arrais-Amador</b></td><td><b>Navegação interior</b>: rios, lagos, represas, baías e áreas abrigadas (exceto moto aquática)</td></tr>
         <tr><td><b>Mestre-Amador</b></td><td><b>Navegação costeira</b>: à vista da costa, até <b>20 milhas náuticas</b></td></tr>
         <tr><td><b>Capitão-Amador</b></td><td><b>Oceânica</b>: sem limite de afastamento da costa</td></tr></table>
-        <ul><li>A idade mínima é de <b>18 anos</b>. O Veleiro pode começar aos <b>8 anos</b>, com autorização dos pais, que respondem pelo menor.</li>
+        <ul><li>A idade mínima é de <b>18 anos</b>. O Veleiro pode começar aos <b>8 anos</b>, com autorização dos pais, que respondem pelo menor, e deve ser <b>filiado a um clube náutico, marina organizada, escola de vela ou grupo de escoteiros do mar</b>, onde faz o curso de vela.</li>
         <li>Para fazer a prova de <b>Mestre</b> é preciso ser <b>Arrais</b>; para a de <b>Capitão</b>, ser <b>Mestre</b> (com a carteira válida).</li>
         <li>A carteira (<b>CHA</b>) pode ser <b>física ou digital</b> (no app gov.br) e é de porte obrigatório. Vale <b>10 anos</b>, ou <b>5 anos</b> para quem tem <b>65 anos ou mais</b>.</li>
         <li>A renovação não tem prova e pode ser feita até <b>5 anos depois do vencimento</b>. Passado esse prazo, é preciso refazer todo o processo, com prova. O protocolo de renovação permite conduzir por <b>30 dias</b>.</li>
@@ -730,7 +741,7 @@ export const CURSO = [
       { kw: ["aluguel", "alugar", "charter"], t: "O aluguel de barco de esporte e recreio só é permitido para recreação de quem aluga, que precisa de habilitação compatível. Sublocar ou usar comercialmente é proibido." },
       { kw: ["homolog"], t: "Os equipamentos de salvatagem precisam ser homologados pela DPC." },
       { kw: ["termo de responsabilidade"], t: "No termo de responsabilidade, o proprietário assume que cumpre as normas de segurança." },
-      { kw: ["veleiro", "8 anos"], t: "Veleiro: a partir de 8 anos, com autorização dos pais e um curso de vela numa marina, clube ou escola. A carteira é facultativa nos barcos miúdos a vela." },
+      { kw: ["veleiro", "8 anos"], t: "Veleiro: a partir de 8 anos, com autorização dos pais, filiado a um clube náutico, marina, escola de vela ou grupo de escoteiros do mar. A carteira é facultativa nos barcos miúdos a vela." },
       { kw: ["cabotagem", "longo curso", "mar aberto"], t: "Mar aberto: cabotagem é entre portos brasileiros, longo curso é entre portos de países diferentes." },
       { kw: ["recurso", "recorrer"], t: "Quem discorda de uma decisão pode recorrer à DPC, protocolando o recurso na Capitania." },
       { kw: ["plano de navega", "aviso de saída", "aviso de saida", "navseg"], t: "Antes de sair, entregue o aviso de saída (na marina, clube ou Capitania) ou registre o plano no app NAVSEG da Marinha." },

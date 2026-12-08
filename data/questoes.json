@@ -1610,6 +1610,7 @@
   },
   "correta": "a",
   "tambem_em": [
+   "s2.pdf",
    "s3.pdf",
    "Simulado-3.pdf"
   ],
@@ -5185,21 +5186,6 @@
   "revisar": false
  },
  {
-  "id": "s2-012",
-  "tema": "marinharia",
-  "fonte": "s2.pdf",
-  "enunciado": "Para se largar de um cais, com vento e corrente pela proa, deverei:",
-  "alternativas": {
-   "a": "Largar todas as espias e manter o leme a meio",
-   "b": "Largar todas as espias, exceto a que diz para ré, na popa, mantendo o leme contrário ao cais",
-   "c": "Largar todas as espias, exceto a que diz para vante, na popa, mantendo o leme contrário ao cais",
-   "d": "Largar todas as espias, exceto a que diz para vante, na proa, com o leme a meio",
-   "e": "Largar somente as espias da popa e folgar as da proa, mantendo o leme para o mesmo bordo do cais"
-  },
-  "correta": "b",
-  "revisar": false
- },
- {
   "id": "s2-013",
   "tema": "marinharia",
   "fonte": "s2.pdf",
@@ -6429,7 +6415,8 @@
    "e": "Suspensão da carteira de habilitação por até 30 dias"
   },
   "correta": "e",
-  "revisar": false
+  "revisar": true,
+  "nota": "Gabarito duvidoso: na tabela de infrações das apostilas, 'deixar de inscrever ou de registrar a embarcação' fica no grupo de multa com suspensão de até 60 dias, e não de 30. A multa também se aplica, então mais de uma alternativa pode estar certa."
  },
  {
   "id": "s4-039",
