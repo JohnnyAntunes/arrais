@@ -350,7 +350,7 @@ function simuladoConfig() {
   } else if (cfgModo === "prova") {
     opc.innerHTML = `<h2>🏁 Simulado no formato da prova</h2><div class="kpis"><div><b>${p.questoes}</b><span>questões</span></div><div><b>${p.minutos / 60}h</b><span>de tempo</span></div><div><b>${p.aprovacao_percentual}%</b><span>para aprovar</span></div></div>
       <p>As questões são distribuídas entre os temas como na prova: ${Object.entries(p.distribuicao).map(([k, v]) => `${TEMAS[k].nome} (${v})`).join(", ")}. Você pode navegar entre elas e marcar para revisar. O resultado sai no final.</p>
-      <p class="muted" style="font-size:.88rem">O formato (40 questões, 2h, 50%) vem da NORMAM e foi confirmado no material de estudo. A distribuição por tema é uma aproximação.</p>
+      <p class="muted" style="font-size:.88rem">O formato (40 questões, 2 h, nota mínima 5,0) segue o Anexo 5-A da NORMAM-211/DPC (2026). A distribuição por tema é uma aproximação. As questões desatualizadas pela norma atual ficam fora da prova.</p>
       <button class="btn laranja grande" id="ir">Iniciar prova ▶</button>`;
   } else {
     const n = { revisao: pendentesRevisao, erros: errosAtuais, favoritas: () => Q.filter((q) => S.fav.includes(q.id)) }[cfgModo]().length;
@@ -495,7 +495,7 @@ function feedbackHTML(q, it) {
     <h3>${it.revelada ? `🔊 Resposta: letra ${letra}` : it.ok ? "✅ Acertou!" : `❌ Errou. A correta é a ${letra}.`}</h3>
     ${it.ok ? "" : `<div><b>${letra})</b> ${esc(q.alternativas[q.correta])}</div>`}
     ${d?.texto ? `<p class="dica">💡 ${esc(d.texto)}</p>` : ""}
-    ${q.nota ? `<div class="nota">⚠ ${esc(q.nota)}</div>` : ""}
+    ${q.nota ? `<div class="nota">${q.revisar ? "⚠" : "ℹ️"} ${esc(q.nota)}</div>` : ""}
     ${d?.mod ? `<p style="margin:.6em 0 0"><a href="#/modulo/${d.mod.id}" target="_blank" rel="noopener">📘 Rever "${esc(d.mod.titulo)}" no curso ↗</a></p>` : ""}
   </div>`;
 }
@@ -546,7 +546,7 @@ function resultado() {
       const q = QID[x.id]; if (!q) return ""; const d = dicaPara(q);
       return `<details class="card rev-item ${x.ok ? "ok" : "no"}" ${f !== "all" ? "open" : ""}><summary>${j + 1}. ${x.ok ? "✅" : "❌"} ${esc(q.enunciado)}</summary>
         <div class="alts" style="margin-top:10px">${x.ordem.map((k, i) => `<div class="alt ${k === q.correta ? "certa" : x.resp === k ? "errada" : ""}"><span class="l">${"ABCDE"[i]}</span><span>${esc(q.alternativas[k])}</span></div>`).join("")}</div>
-        ${!x.resp ? `<p class="muted">Não respondida.</p>` : ""}${d?.texto ? `<p class="dica">💡 ${esc(d.texto)}</p>` : ""}${q.nota ? `<div class="feedback" style="padding:8px"><div class="nota" style="margin:0">⚠ ${esc(q.nota)}</div></div>` : ""}
+        ${!x.resp ? `<p class="muted">Não respondida.</p>` : ""}${d?.texto ? `<p class="dica">💡 ${esc(d.texto)}</p>` : ""}${q.nota ? `<div class="feedback" style="padding:8px"><div class="nota" style="margin:0">${q.revisar ? "⚠" : "ℹ️"} ${esc(q.nota)}</div></div>` : ""}
         <p style="margin:.4em 0 0"><a href="#/modulo/${d?.mod?.id}">📘 Rever no curso</a></p></details>`;
     }).join("") : `<p class="vazio">Nenhuma questão errada. Parabéns! 🎉</p>`;
   };

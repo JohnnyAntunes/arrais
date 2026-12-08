@@ -2987,7 +2987,7 @@
   "revisar": false
  },
  {
-  "nota": "Questão de material antigo: a norma pode ter mudado (hoje vale a NORMAM-211/DPC). Confira antes de confiar.",
+  "nota": "A portaria citada é antiga (hoje vale a NORMAM-211), mas a resposta continua correta.",
   "id": "cap7-001",
   "tema": "sobrevivencia",
   "fonte": "cap 7.txt",
@@ -2999,7 +2999,7 @@
    "d": "Para ser utilizado, como meio de flutuação, quando o passageiro desejar pelar na água, para nadar um pouco"
   },
   "correta": "a",
-  "revisar": true
+  "revisar": false
  },
  {
   "nota": null,
@@ -3488,7 +3488,7 @@
   "revisar": false
  },
  {
-  "nota": "Questão de material antigo: a norma pode ter mudado (hoje vale a NORMAM-211/DPC). Confira antes de confiar.",
+  "nota": "Conferida com a NORMAM-211 (2026): o registro no Tribunal Marítimo, com a PRPM, é para embarcações com mais de 100 AB. As demais só são inscritas (TIE).",
   "id": "cap8-004",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3500,7 +3500,7 @@
    "d": "Orgão de inscrição onde será emitido, além do Certificado de Inscrição, o Certificado de Registro de Propriedade Marítima (CRPM)"
   },
   "correta": "a",
-  "revisar": true
+  "revisar": false
  },
  {
   "nota": null,
@@ -3548,7 +3548,7 @@
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "Desatualizada: os códigos de classificação (D-2-j, G-2-j) são da norma antiga. Hoje a habilitação segue a área de navegação: Arrais (interior), Mestre (costeira, até 20 milhas), Capitão (oceânica).",
   "id": "cap8-009",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3560,10 +3560,10 @@
    "d": "Veleiro experiente"
   },
   "correta": "c",
-  "revisar": false
+  "revisar": true
  },
  {
-  "nota": null,
+  "nota": "Hoje isso se faz pelo aviso de saída, entregue na marina, clube ou Capitania, ou pelo app NAVSEG da Marinha.",
   "id": "cap8-010",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3641,7 +3641,7 @@
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "Pela NORMAM-211 atual, barco de médio porte com 12 m ou mais leva 2 boias, pelo menos uma com retinida, e iluminação automática (fora da navegação interior). A norma atual não fala em fumígeno na boia.",
   "id": "cap8-015",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3653,10 +3653,10 @@
    "d": "Dotação de uma bóia circulare, com retinida e uma bóia circular, com fumígeno"
   },
   "correta": "a",
-  "revisar": false
+  "revisar": true
  },
  {
-  "nota": null,
+  "nota": "Pela NORMAM-211 atual, são de porte obrigatório o TIE (ou a PRPM, só acima de 100 AB) e a carteira do condutor (CHA). Hoje a alternativa 'documento de habilitação do condutor' também está correta.",
   "id": "cap8-016",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3668,10 +3668,10 @@
    "d": "Documento de habilitação do condutor"
   },
   "correta": "b",
-  "revisar": false
+  "revisar": true
  },
  {
-  "nota": null,
+  "nota": "Desatualizada: pela NORMAM-211 atual, na navegação interior só as embarcações miúdas são dispensadas de agulha e bomba de esgoto. As de médio porte precisam das duas.",
   "id": "cap8-017",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3683,10 +3683,10 @@
    "d": "Da navegação de interior de porto"
   },
   "correta": "d",
-  "revisar": false
+  "revisar": true
  },
  {
-  "nota": null,
+  "nota": "Desatualizada: hoje o aluguel (charter) de barco de esporte e recreio é permitido para recreação de quem aluga, desde que tenha habilitação compatível. Proibido é sublocar ou usar o barco comercialmente.",
   "id": "cap8-018",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3698,7 +3698,7 @@
    "d": "O seu empréstimo a pessoa habilitada responsável"
   },
   "correta": "a",
-  "revisar": false
+  "revisar": true
  },
  {
   "nota": null,
@@ -3761,7 +3761,7 @@
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "Hoje: Veleiro a partir de 8 anos, com autorização dos pais e declaração do curso de vela feito em marina, clube, entidade náutica ou escola. A carteira é facultativa nos barcos miúdos a vela.",
   "id": "cap8-023",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3776,7 +3776,7 @@
   "revisar": false
  },
  {
-  "nota": null,
+  "nota": "Desatualizada: hoje o Motonauta faz uma prova própria, de 20 questões em 1h30 (NORMAM-212), diferente da prova de Arrais.",
   "id": "cap8-024",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3788,10 +3788,10 @@
    "d": "Os mesmos de Arrais Amador"
   },
   "correta": "d",
-  "revisar": false
+  "revisar": true
  },
  {
-  "nota": "Questão de material antigo: a norma pode ter mudado (hoje vale a NORMAM-211/DPC). Confira antes de confiar.",
+  "nota": "Conferida com a NORMAM-211 (2026): a CHA vale 10 anos e se renova sem exame. Exceção: 5 anos para quem tem 65 anos ou mais.",
   "id": "cap8-025",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3803,10 +3803,10 @@
    "d": "5 anos, renovável sem obrigatoriedade de exames"
   },
   "correta": "c",
-  "revisar": true
+  "revisar": false
  },
  {
-  "nota": "Questão de material antigo: a norma pode ter mudado (hoje vale a NORMAM-211/DPC). Confira antes de confiar.",
+  "nota": "Conferida com a NORMAM-211 (2026), item 2.10.2: naufrágio e abandono cancelam a inscrição.",
   "id": "cap8-027",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3818,10 +3818,10 @@
    "d": "A morte de seu proprietário e asua colisão, com morte acidental"
   },
   "correta": "b",
-  "revisar": true
+  "revisar": false
  },
  {
-  "nota": "Questão de material antigo: a norma pode ter mudado (hoje vale a NORMAM-211/DPC). Confira antes de confiar.",
+  "nota": "Desatualizada: a NORMAM-211 atual não fixa comprimento mínimo. Embarcação miúda é a de até 6 m. Os 5 m do gabarito são da norma antiga.",
   "id": "cap8-028",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3836,7 +3836,7 @@
   "revisar": true
  },
  {
-  "nota": null,
+  "nota": "Desatualizada: os códigos de classificação (D-2-j) não existem mais. Hoje os equipamentos seguem a classificação que consta no TIE, onde quer que o barco esteja navegando.",
   "id": "cap8-029",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3848,10 +3848,10 @@
    "d": "Dependerá do comprimento da embarcação"
   },
   "correta": "a",
-  "revisar": false
+  "revisar": true
  },
  {
-  "nota": null,
+  "nota": "Desatualizada: os códigos de classificação (G-2-j) são da norma antiga. Hoje, na navegação interior, conduzem Arrais, Veleiro (só barco a vela) e Motonauta (só moto aquática).",
   "id": "cap8-030",
   "tema": "legislacao",
   "fonte": "cap 8.txt",
@@ -3863,7 +3863,7 @@
    "d": "Somente por Motonauta"
   },
   "correta": "a",
-  "revisar": false
+  "revisar": true
  },
  {
   "nota": null,
@@ -4659,7 +4659,8 @@
    "e": "Noções de estabilidade de embarcações"
   },
   "correta": "a",
-  "revisar": false
+  "revisar": true,
+  "nota": "Pelo programa atual da prova (Anexo 5-A da NORMAM-211), o Arrais também estuda noções de estabilidade e o uso do GPS (GNSS). Hoje mais de uma alternativa está correta."
  },
  {
   "id": "s1-022",
@@ -5089,7 +5090,8 @@
    "e": "De médio porte"
   },
   "correta": "c",
-  "revisar": false
+  "revisar": true,
+  "nota": "Pela NORMAM-211 atual, o colete classe V serve para esportes, embarcações miúdas e embarcações de médio porte na navegação interior. Hoje 'Miúdas' e 'De médio porte' também estão corretas."
  },
  {
   "id": "s2-011",

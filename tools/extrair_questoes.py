@@ -279,6 +279,27 @@ TEMA_MANUAL = {
 REVISAR_MANUAL = {
     "s4-018": "A diretriz atual (AHA/ILCOR) é de 100 a 120 compressões por minuto.",
     "s3-037": "A orientação atual para afogado que não respira é iniciar ventilação e RCP, não tentar expelir água.",
+    # conferidas com a NORMAM-211/DPC (Portaria 197, de 23/01/2026) e a NORMAM-212/DPC: desatualizadas
+    "cap8-028": "Desatualizada: a NORMAM-211 atual não fixa comprimento mínimo. Embarcação miúda é a de até 6 m. Os 5 m do gabarito são da norma antiga.",
+    "cap8-009": "Desatualizada: os códigos de classificação (D-2-j, G-2-j) são da norma antiga. Hoje a habilitação segue a área de navegação: Arrais (interior), Mestre (costeira, até 20 milhas), Capitão (oceânica).",
+    "cap8-029": "Desatualizada: os códigos de classificação (D-2-j) não existem mais. Hoje os equipamentos seguem a classificação que consta no TIE, onde quer que o barco esteja navegando.",
+    "cap8-030": "Desatualizada: os códigos de classificação (G-2-j) são da norma antiga. Hoje, na navegação interior, conduzem Arrais, Veleiro (só barco a vela) e Motonauta (só moto aquática).",
+    "cap8-024": "Desatualizada: hoje o Motonauta faz uma prova própria, de 20 questões em 1h30 (NORMAM-212), diferente da prova de Arrais.",
+    "cap8-017": "Desatualizada: pela NORMAM-211 atual, na navegação interior só as embarcações miúdas são dispensadas de agulha e bomba de esgoto. As de médio porte precisam das duas.",
+    "cap8-018": "Desatualizada: hoje o aluguel (charter) de barco de esporte e recreio é permitido para recreação de quem aluga, desde que tenha habilitação compatível. Proibido é sublocar ou usar o barco comercialmente.",
+    "cap8-016": "Pela NORMAM-211 atual, são de porte obrigatório o TIE (ou a PRPM, só acima de 100 AB) e a carteira do condutor (CHA). Hoje a alternativa 'documento de habilitação do condutor' também está correta.",
+    "cap8-015": "Pela NORMAM-211 atual, barco de médio porte com 12 m ou mais leva 2 boias, pelo menos uma com retinida, e iluminação automática (fora da navegação interior). A norma atual não fala em fumígeno na boia.",
+    "s2-010": "Pela NORMAM-211 atual, o colete classe V serve para esportes, embarcações miúdas e embarcações de médio porte na navegação interior. Hoje 'Miúdas' e 'De médio porte' também estão corretas.",
+    "s1-021": "Pelo programa atual da prova (Anexo 5-A da NORMAM-211), o Arrais também estuda noções de estabilidade e o uso do GPS (GNSS). Hoje mais de uma alternativa está correta.",
+}
+# conferidas com a NORMAM-211/DPC de 2026 e corretas: saem da lista de revisão
+CONFERIDA = {
+    "cap8-025": "Conferida com a NORMAM-211 (2026): a CHA vale 10 anos e se renova sem exame. Exceção: 5 anos para quem tem 65 anos ou mais.",
+    "cap8-004": "Conferida com a NORMAM-211 (2026): o registro no Tribunal Marítimo, com a PRPM, é para embarcações com mais de 100 AB. As demais só são inscritas (TIE).",
+    "cap8-027": "Conferida com a NORMAM-211 (2026), item 2.10.2: naufrágio e abandono cancelam a inscrição.",
+    "cap7-001": "A portaria citada é antiga (hoje vale a NORMAM-211), mas a resposta continua correta.",
+    "cap8-023": "Hoje: Veleiro a partir de 8 anos, com autorização dos pais e declaração do curso de vela feito em marina, clube, entidade náutica ou escola. A carteira é facultativa nos barcos miúdos a vela.",
+    "cap8-010": "Hoje isso se faz pelo aviso de saída, entregue na marina, clube ou Capitania, ou pelo app NAVSEG da Marinha.",
 }
 
 
@@ -299,6 +320,8 @@ def main():
                 q["nota"] = "Questão de material antigo: a norma pode ter mudado (hoje vale a NORMAM-211/DPC). Confira antes de confiar."
         if q["id"] in REVISAR_MANUAL:
             q["revisar"] = True; q["nota"] = REVISAR_MANUAL[q["id"]]
+        if q["id"] in CONFERIDA:
+            q["revisar"] = False; q["nota"] = CONFERIDA[q["id"]]
         assert q["correta"] in q["alternativas"]
     out = SITE / "data" / "questoes.json"
     out.parent.mkdir(exist_ok=True)

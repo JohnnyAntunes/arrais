@@ -20,18 +20,20 @@ export const CURSO = [
       { t: "O exame de Arrais-Amador", html: `
         <p>A prova é de <b>múltipla escolha</b>, feita na Capitania, Delegacia ou Agência da Marinha (em papel ou no computador).</p>
         <div class="kpis"><div><b>40</b><span>questões</span></div><div><b>50%</b><span>para aprovar (20 acertos)</span></div><div><b>2 h</b><span>de duração</span></div></div>
-        <p>O Motonauta faz uma prova menor, de 20 questões e 1h30. Os temas cobrados são estes:</p>
-        <ul><li><b>Legislação</b>: o maior bloco (categorias, áreas, infrações e documentos)</li>
+        <p>A nota mínima é 5,0 de 10. O Motonauta faz uma prova menor, de 20 questões e 1h30. Pelo programa oficial (Anexo 5-A da NORMAM-211), os temas cobrados são estes:</p>
+        <ul><li><b>Legislação</b>: RLESTA e NORMAM-211 (categorias, áreas, equipamentos, infrações e documentos)</li>
         <li><b>RIPEAM</b>: quem manobra, luzes, marcas e sinais sonoros</li>
         <li><b>Balizamento</b>: as boias e o sistema IALA B</li>
         <li><b>Marinharia e manobra</b>: partes do barco, atracação e fundeio</li>
-        <li><b>Segurança</b>: incêndio, salvatagem e primeiros socorros</li>
-        <li><b>Navegação</b>: unidades, meteorologia, marés e rádio</li></ul>` },
+        <li><b>Segurança</b>: incêndio, pontos de fulgor dos combustíveis, abastecimento, salvatagem e primeiros socorros</li>
+        <li><b>Navegação</b>: instrumentos (agulha, GPS, ecobatímetro), meteorologia, tábua de marés e rádio VHF</li>
+        <li><b>Estabilidade</b>: distribuição de peso, mau tempo, balanço e caturro</li></ul>` },
       { t: "Documentos para se inscrever", html: `
         <ul><li>Documento oficial com foto e CPF</li><li>Comprovante de residência</li>
         <li>Atestado médico, dispensado para quem apresenta a CNH válida</li><li>Taxa (GRU) paga</li>
-        <li>Atestado de treinamento prático: mínimo de <b>6 horas</b> para Arrais-Amador</li></ul>
-        <p>O agendamento é feito no sistema da DPC com a conta gov.br. Confirme sempre as regras com a sua Capitania.</p>` },
+        <li>Atestado de treinamento náutico para Arrais-Amador: <b>6 horas</b> numa escola credenciada pela Capitania (<b>2 h de teoria</b> a bordo e <b>4 h de prática</b> conduzindo)</li>
+        <li>Quem quer também o <b>Motonauta</b> leva o atestado de treinamento de motonauta e faz só a prova de Arrais</li></ul>
+        <p>Idade mínima de 18 anos, saber ler e escrever. Aprovado, você recebe a <b>CHA digital</b> no app gov.br. Confirme sempre as regras com a sua Capitania.</p>` },
       { t: "Estratégia no dia", html: `
         <ol><li><b>Leia a prova inteira antes</b>: às vezes uma questão entrega a resposta de outra.</li>
         <li><b>Elimine</b> as absurdas. Quase sempre sobram duas.</li>
@@ -66,7 +68,8 @@ export const CURSO = [
         lembre: "Leme = Madre, Cana e Porta. Haste, cepo e anete são partes da ÂNCORA: é a pegadinha." },
       { t: "Estabilidade", html: `
         <p>O peso deve ficar <b>baixo, preso e bem distribuído</b>. Peso alto ou solto deixa o barco instável.</p>
-        <ul><li><b>Abicado</b>: muito peso na proa (o "bico" afunda).</li><li><b>Derrabado</b>: muito peso na popa (o "rabo" afunda).</li>
+        <ul><li><b>Balanço</b>: o barco oscila de um bordo para o outro. <b>Caturro</b> (ou arfagem): a proa e a popa sobem e descem.</li>
+        <li><b>Abicado</b>: muito peso na proa (o "bico" afunda).</li><li><b>Derrabado</b>: muito peso na popa (o "rabo" afunda).</li>
         <li>No mau tempo, a pior condição é o <b>mar de través</b>. Para vencer a onda, <b>acelere na subida e alivie antes da descida</b>. Para enfrentar ondas de proa ("capear"), recebê-las a uns 45° da proa.</li></ul>`,
         lembre: "Abicado = bico (proa) pesado. Derrabado = rabo (popa) pesado." },
       { t: "Cabos de amarração (espias)", html: `
@@ -262,7 +265,8 @@ export const CURSO = [
         <ul><li><b>Milha náutica</b> = <b>1.852 m</b> (distância). <b>Nó</b> = 1 milha por hora (velocidade).</li>
         <li>Na carta, a posição é dada por <b>latitude e longitude</b>. A distância se mede na <b>escala de latitudes</b>, nas laterais da carta.</li>
         <li>As <b>cartas náuticas</b> orientam o navegador, mostrando profundidades, perigos e auxílios. Os símbolos estão na <b>Carta 12000 (INT 1)</b>.</li>
-        <li><b>Navegação estimada</b>: calcular a posição a partir do rumo, da velocidade e do tempo navegado.</li></ul>`,
+        <li><b>Navegação estimada</b>: calcular a posição a partir do rumo, da velocidade e do tempo navegado.</li>
+        <li>Instrumentos: <b>agulha magnética</b> (bússola) dá o rumo; <b>GPS</b> (GNSS) dá a posição por satélite; <b>ecobatímetro</b> mede a profundidade; <b>odômetro</b> mede a distância navegada; <b>tacômetro</b> mede as rotações do motor; <b>anemômetro</b> mede a velocidade do vento.</li></ul>`,
         lembre: "Milha = distância (1852 m). Nó = velocidade." },
       { t: "Meteorologia", html: `
         <ul><li>Consulte a <b>previsão do tempo antes de sair</b>. Se for ruim, não saia.</li>
@@ -301,6 +305,10 @@ export const CURSO = [
       { kw: ["longitude", "latitude", "meridiano", "paralelo"], t: "A latitude se lê na escala lateral da carta. A longitude, na escala de cima ou de baixo, a partir do meridiano mais próximo." },
       { kw: ["rosa"], t: "A rosa dos ventos (rosa de rumos) impressa na carta é usada para traçar e medir rumos." },
       { kw: ["12000", "int1", "int 1", "simbolo", "símbolo"], t: "Os símbolos das cartas náuticas estão na Carta 12000 (INT 1)." },
+      { kw: ["ecobat"], t: "O ecobatímetro mede a profundidade." },
+      { kw: ["tacômetro", "tacometro", "rotaç"], t: "O tacômetro mede as rotações do motor (RPM)." },
+      { kw: ["anemômetro", "anemometro"], t: "O anemômetro mede a velocidade do vento." },
+      { kw: ["gps", "gnss", "satélite", "satelite"], t: "O GPS (GNSS) dá a posição por satélite." },
       { kw: ["estimada"], t: "Navegação estimada: a posição é calculada pelo rumo, velocidade e tempo." },
       { kw: ["bandeira", "cerimonial"], t: "Bandeira Nacional na popa entre 8h e o pôr do sol. Grande gala: 7/set e 15/nov." },
       { kw: ["sol"], t: "O Sol é o grande motor dos fenômenos meteorológicos." },
@@ -315,7 +323,9 @@ export const CURSO = [
         <p>O fogo precisa de 3 elementos ao mesmo tempo:</p>
         <ul><li><b>Combustível</b>: o que queima.</li><li><b>Comburente</b>: o <b>oxigênio</b>.</li><li><b>Calor</b>: a temperatura de ignição.</li></ul>
         <p>Com a reação em cadeia, fala-se em <b>tetraedro do fogo</b>.</p>
-        <p><b>Ponto de ignição</b> é a temperatura em que os gases desprendidos pelo combustível pegam fogo em contato com o ar, mesmo sem chama. Os combustíveis <b>voláteis</b> liberam gases já na temperatura ambiente.</p>`,
+        <p><b>Ponto de fulgor</b>: a menor temperatura em que o combustível solta vapores que pegam fogo com uma chama ou faísca, mas a chama não se mantém. <b>Ponto de ignição</b>: a temperatura em que os gases desprendidos pegam fogo em contato com o ar, mesmo sem chama.</p>
+        <ul><li><b>Gasolina</b> (fulgor perto de −40 °C) e <b>etanol</b> (perto de 13 °C) soltam vapores inflamáveis já na temperatura ambiente: são os mais perigosos.</li>
+        <li><b>Diesel</b> (fulgor acima de 38 °C) só solta vapores inflamáveis quando aquecido.</li></ul>`,
         lembre: "Tire UM lado do triângulo e o fogo apaga." },
       { t: "Métodos de extinção", html: `
         <ul><li><b>Resfriamento</b>: tira o calor. É o método mais antigo e usa <b>água</b>.</li>
@@ -331,16 +341,25 @@ export const CURSO = [
           <div class="cl c"><b>C</b><span>Equipamento elétrico energizado</span><i>● círculo azul</i><em>CO₂, pó (nunca água)</em></div>
           <div class="cl d"><b>D</b><span>Metais combustíveis (zinco, magnésio)</span><i>★ estrela amarela</i><em>Pó químico especial ("pó seco")</em></div>
         </div>
-        <p>O extintor de <b>água</b> serve <b>somente para a classe A</b>. Em líquidos, a água espalha o fogo. Em eletricidade, conduz corrente. O <b>pó químico</b> deixa resíduo, por isso prefira <b>CO₂</b> em equipamentos eletrônicos.</p>`,
+        <p>Desligada a energia, o incêndio classe C passa a ser classe A. O extintor de <b>água</b> serve <b>somente para a classe A</b>. Em líquidos, a água espalha o fogo. Em eletricidade, conduz corrente. O <b>pó químico</b> deixa resíduo, por isso prefira <b>CO₂</b> em equipamentos eletrônicos.</p>`,
         lembre: "A = Árvore (madeira), triângulo. B = Barril (líquido), quadrado. C = Corrente (elétrico), círculo. D = metais, estrela." },
       { t: "Prevenção e conduta a bordo", html: `
         <ul><li>Faça manutenção da instalação elétrica e de combustível. Cuidado com benjamins, fios aquecidos e disjuntores que soltam centelhas.</li>
         <li>Guarde combustível em local ventilado e adequado. O botijão de gás fica em local arejado.</li>
-        <li>Mantenha os extintores carregados, <b>com a revisão anual em dia</b> e perto dos pontos de risco.</li>
+        <li>Mantenha os extintores carregados, <b>com a revisão anual em dia</b> e perto dos pontos de risco. Barco a motor com menos de 6 m é dispensado de extintor.</li>
         <li>Num incêndio, as pessoas ficam a <b>barlavento</b> do fogo (do lado de onde vem o vento) e <b>todos vestem o colete</b>.</li>
         <li>Na falta de extintor, improvise com baldes d'água (só para classe A).</li></ul>` },
+      { t: "Abastecimento seguro", html: `
+        <ol><li><b>Desligue o motor</b> e os equipamentos elétricos. Ninguém fuma.</li>
+        <li><b>Desembarque os passageiros</b> e feche portas e escotilhas para os vapores não entrarem no barco.</li>
+        <li>Mantenha o bico encostado no bocal do tanque (evita faísca) e <b>não encha até a boca</b>: o combustível dilata.</li>
+        <li>Limpe qualquer derramamento e não jogue combustível na água.</li>
+        <li>Antes da partida, <b>ventile o compartimento do motor</b> (abra e ligue o exaustor por alguns minutos) e sinta se há cheiro de combustível. Os vapores de gasolina são mais pesados que o ar e se acumulam no porão.</li></ol>`,
+        lembre: "Motor desligado, gente fora, bico encostado, não encher até a boca, ventilar antes de ligar." },
     ],
     dicas: [
+      { kw: ["fulgor"], t: "Ponto de fulgor: a menor temperatura em que o combustível solta vapores que pegam fogo com chama, sem manter a queima. Gasolina e etanol já fazem isso na temperatura ambiente." },
+      { kw: ["abastec"], t: "Para abastecer: motor desligado, passageiros fora, sem fumar, não encher até a boca e ventilar o compartimento do motor antes da partida." },
       { kw: ["combustão é", "combustao e", "queima"], t: "Combustão é a queima: uma reação química entre combustível e comburente que libera calor e luz." },
       { kw: ["comburente", "oxigênio", "oxigenio"], t: "O comburente é o oxigênio do ar." },
       { kw: ["resfriamento", "mais antigo"], t: "Resfriamento: tira o calor. É o método mais antigo e usa água." },
@@ -476,20 +495,30 @@ export const CURSO = [
         lembre: "O R de RLESTA é de Regulamento: a lei é a LESTA, e quem a regulamenta é o RLESTA." },
       { t: "Categorias de amador", html: `
         <table class="tab"><tr><th>Categoria</th><th>Onde pode navegar</th></tr>
-        <tr><td><b>Veleiro</b></td><td>Só vela, navegação interior (a partir de 8 anos)</td></tr>
-        <tr><td><b>Motonauta</b></td><td>Moto aquática, navegação interior</td></tr>
-        <tr><td><b>Arrais-Amador</b></td><td><b>Navegação interior</b>: rios, lagos, represas, baías e áreas abrigadas</td></tr>
-        <tr><td><b>Mestre-Amador</b></td><td>Até a <b>navegação costeira</b> (cerca de 20 milhas da costa)</td></tr>
-        <tr><td><b>Capitão-Amador</b></td><td><b>Oceânica</b>, sem limite</td></tr></table>
-        <p>A idade mínima é de <b>18 anos</b> (Veleiro a partir de 8). A carteira (CHA) vale <b>10 anos</b> e se renova sem prova. <b>Amador</b> é quem tem habilitação para conduzir embarcações de esporte e recreio sem fins comerciais.</p>
-        <p>Para pilotar <b>moto aquática</b> é preciso a habilitação de Motonauta, mesmo sendo Capitão.</p>`,
-        lembre: "Quanto mais longe da costa, maior a patente: Arrais (interior) › Mestre (costeira) › Capitão (oceano)." },
+        <tr><td><b>Veleiro</b></td><td>Barcos miúdos <b>só a vela</b>, navegação interior. A partir de <b>8 anos</b>; a carteira é <b>facultativa</b></td></tr>
+        <tr><td><b>Motonauta</b></td><td><b>Moto aquática</b>, navegação interior (regras na NORMAM-212)</td></tr>
+        <tr><td><b>Arrais-Amador</b></td><td><b>Navegação interior</b>: rios, lagos, represas, baías e áreas abrigadas (exceto moto aquática)</td></tr>
+        <tr><td><b>Mestre-Amador</b></td><td><b>Navegação costeira</b>: à vista da costa, até <b>20 milhas náuticas</b></td></tr>
+        <tr><td><b>Capitão-Amador</b></td><td><b>Oceânica</b>: sem limite de afastamento da costa</td></tr></table>
+        <ul><li>A idade mínima é de <b>18 anos</b>. O Veleiro pode começar aos <b>8 anos</b>, com autorização dos pais, que respondem pelo menor.</li>
+        <li>Para fazer a prova de <b>Mestre</b> é preciso ser <b>Arrais</b>; para a de <b>Capitão</b>, ser <b>Mestre</b> (com a carteira válida).</li>
+        <li>A carteira (<b>CHA</b>) pode ser <b>física ou digital</b> (no app gov.br) e é de porte obrigatório. Vale <b>10 anos</b>, ou <b>5 anos</b> para quem tem <b>65 anos ou mais</b>.</li>
+        <li>A renovação não tem prova e pode ser feita até <b>5 anos depois do vencimento</b>. Passado esse prazo, é preciso refazer todo o processo, com prova. O protocolo de renovação permite conduzir por <b>30 dias</b>.</li>
+        <li>A habilitação tem de ser <b>compatível com a área onde você está navegando</b>.</li>
+        <li>Não precisa de carteira quem conduz <b>dispositivos flutuantes</b> (ex.: banana-boat) ou <b>embarcações miúdas sem motor</b> (caiaque, prancha, bote a remo).</li></ul>
+        <p><b>Moto aquática</b>: Arrais, Mestre e Capitão habilitados desde <b>2 de julho de 2012</b> precisam também da categoria <b>Motonauta</b>. Quem faz a prova de Arrais pode agregar o Motonauta <b>sem outra prova</b>, apresentando o atestado de treinamento de motonauta.</p>
+        <p><b>Amador</b> é quem tem habilitação para conduzir embarcações de esporte e recreio sem fins comerciais. O <b>Marinheiro Profissional de Esporte e Recreio</b> (Lei 15.283/2025) é um amador habilitado contratado só para conduzir o barco de alguém, sem atividade comercial.</p>`,
+        lembre: "Quanto mais longe da costa, maior a patente: Arrais (interior) › Mestre (costeira, 20 milhas) › Capitão (oceano). CHA: 10 anos (5 anos a partir dos 65)." },
       { t: "Definições que caem", html: `
         <ul><li><b>Lotação</b>: a quantidade máxima de pessoas autorizadas a embarcar, <b>incluindo a tripulação</b>.</li>
         <li><b>Tripulação de segurança</b>: o mínimo de tripulantes para operar o barco com segurança.</li>
         <li><b>Comandante</b>: o responsável pela operação e manutenção da embarcação e pela segurança de todos.</li>
-        <li><b>Embarcação miúda</b>: as pequenas, como a moto aquática e os botes. Para elas é <b>facultativo</b> pintar o nome no costado.</li>
-        <li><b>Navegação interior</b>: em hidrovias interiores (rios, lagos, canais e baías abrigadas). <b>Mar aberto</b>: águas marítimas desabrigadas, de cabotagem (entre portos brasileiros) ou de longo curso.</li></ul>` },
+        <li>Tamanhos: <b>embarcação miúda</b> tem até <b>6 m</b> de comprimento. A de <b>médio porte</b> tem menos de 24 m (e não é miúda). A de <b>grande porte</b> (iate) tem <b>24 m ou mais</b>.</li>
+        <li>Na miúda é obrigatório pintar o <b>número de inscrição</b> nos dois bordos. O <b>nome</b> no costado é <b>facultativo</b>.</li>
+        <li><b>Navegação interior</b>: em águas abrigadas ou parcialmente abrigadas (rios, lagos, lagoas, baías, angras, canais). Divide-se em <b>Área 1</b> (abrigada) e <b>Área 2</b> (onde ondas e vento fortes podem aparecer). Os limites de cada área estão nas normas da Capitania local (NPCP/NPCF).</li>
+        <li><b>Navegação costeira</b>: à vista da costa, até <b>20 milhas náuticas</b>. <b>Oceânica</b>: além das 20 milhas, sem restrição.</li>
+        <li>Na LESTA, <b>mar aberto</b> é a navegação em águas marítimas desabrigadas: <b>cabotagem</b> (entre portos brasileiros) ou <b>longo curso</b> (entre portos brasileiros e estrangeiros).</li></ul>`,
+        lembre: "Miúda: até 6 m. Iate: 24 m ou mais. Costeira: até 20 milhas." },
       { t: "Áreas seletivas e de segurança", html: `
         <p>Perto das praias, a distância se conta da <b>linha de base</b> (a arrebentação):</p>
         <ul><li>Barco <b>a remo ou a vela</b>: a partir de <b>100 m</b>.</li>
@@ -501,38 +530,67 @@ export const CURSO = [
         <li>Em canais de acesso a portos, fundeadouros de navios e áreas próximas a usinas.</li></ul>`,
         lembre: "Praia: sem motor, 100 m; com motor, o dobro (200 m). Plataforma de petróleo: 500 m." },
       { t: "Inscrição e documentos", html: `
-        <ul><li>A embarcação é <b>inscrita</b> na Capitania, Delegacia ou Agência, que emite o <b>TIE</b> (Título de Inscrição). Se for grande (24 m ou mais, ou mais de 100 AB), também é <b>registrada no Tribunal Marítimo</b>.</li>
-        <li>As embarcações miúdas sem motor e os rebocáveis tipo banana-boat de até 10 m são dispensados da inscrição.</li>
-        <li>A inscrição é <b>cancelada</b>, entre outros casos, por <b>naufrágio</b> ou <b>abandono</b>.</li>
-        <li>Seguro obrigatório <b>DPEM</b> (Lei 8.374/91): é dever de todos os proprietários de embarcações sujeitas à inscrição. A cobrança chegou a ser suspensa, então confira a situação atual.</li></ul>
-        <p class="obs">Prazos e documentos mudam com as revisões da NORMAM. Confira sempre a versão vigente no site da DPC.</p>` },
+        <ul><li>A embarcação é <b>inscrita</b> na Capitania, Delegacia ou Agência, que emite o <b>TIE</b> (Título de Inscrição de Embarcação), hoje <b>digital</b> (no gov.br, com a mesma validade do papel).</li>
+        <li>Se a arqueação bruta passar de <b>100 AB</b>, a embarcação também é <b>registrada no Tribunal Marítimo</b>, que emite a <b>PRPM</b> (Provisão de Registro da Propriedade Marítima).</li>
+        <li><b>Documentos de porte obrigatório</b>: o TIE (ou a PRPM) e a carteira do condutor (CHA), física ou digital.</li>
+        <li><b>Dispensados da inscrição</b>:
+          <ul><li>rebocáveis sem propulsão tipo banana-boat de até 10 m;</li>
+          <li>barcos a remo de até 12 m, canoas havaianas e skiffs;</li>
+          <li>miúdas sem motor;</li>
+          <li>miúdas a remo ou a vela com motor de até 5 HP.</li></ul></li>
+        <li>A inscrição é <b>cancelada</b> quando o barco <b>naufraga</b>, é <b>abandonado</b>, vira sucata, fica com o paradeiro ignorado por mais de 2 anos ou é vendido para quem não pode ser proprietário. O dono deve pedir o cancelamento em até <b>15 dias</b>.</li>
+        <li>Seguro obrigatório <b>DPEM</b> (Lei 8.374/91): obrigatório para todos os proprietários de embarcações sujeitas à inscrição. A Capitania exige o comprovante de pagamento para fazer os serviços da embarcação.</li></ul>
+        <p class="obs">Conferido com a NORMAM-211/DPC de 2026 (Portaria nº 197, de 23/01/2026). As normas mudam: confira sempre a versão vigente no site da DPC.</p>`,
+        lembre: "TIE = inscrição (Capitania). PRPM = registro (Tribunal Marítimo), só acima de 100 AB." },
+      { t: "Equipamentos obrigatórios", html: `
+        <p>Os equipamentos obrigatórios seguem a <b>classificação que consta no TIE</b>, e não o lugar onde o barco está no momento. A dotação abaixo é a mínima para a <b>navegação interior</b>:</p>
+        <table class="tab"><tr><th>Item</th><th>Miúda (até 6 m)</th><th>Médio porte</th></tr>
+        <tr><td>Coletes salva-vidas</td><td>Classe III ou V, um por pessoa</td><td>Classe III ou V, um por pessoa</td></tr>
+        <tr><td>Boia circular ou ferradura</td><td>Dispensada</td><td>1 (menos de 12 m) ou 2 (12 m ou mais)</td></tr>
+        <tr><td>Extintor de incêndio</td><td>Dispensado (motor, menos de 6 m)</td><td>De 6 a 12 m: 2 perto do motor e 1 no comando</td></tr>
+        <tr><td>Agulha (bússola), âncora com 20 m de cabo, apito, bandeira, bomba de esgoto, lanterna</td><td>Dispensados</td><td>Obrigatórios</td></tr>
+        <tr><td>Luzes de navegação</td><td>Obrigatórias para navegar à noite</td><td>Obrigatórias</td></tr>
+        <tr><td>Rádio VHF</td><td>-</td><td>Recomendado (obrigatório na costeira e na oceânica)</td></tr></table>
+        <ul><li>Os coletes precisam ser <b>homologados</b> pela Marinha, com tamanhos pequenos para as crianças, e ficar em local de fácil acesso e bem indicado.</li>
+        <li>Pelo menos uma boia tem <b>retinida flutuante</b>. A boia não fica presa ao barco.</li>
+        <li><b>Balsa salva-vidas</b>: obrigatória só na <b>navegação oceânica</b>, para 100% das pessoas. Na costeira é dispensada, mas recomenda-se um bote inflável. Na interior, é dispensada.</li>
+        <li>Só barcos com as <b>luzes do RIPEAM</b> navegam à noite.</li>
+        <li><b>Aviso de saída</b>: entregue na marina ou clube, na Capitania ou pelo <b>app NAVSEG</b>, da Marinha. Assim o barco é encontrado mais rápido em caso de busca e salvamento.</li>
+        <li><b>Aluguel (charter)</b>: é permitido só para recreação ou esporte de quem aluga. Sem tripulação, quem aluga precisa ter habilitação compatível com a área. É proibido sublocar ou usar o barco comercialmente.</li></ul>`,
+        lembre: "Equipamento = classificação do TIE. Carteira = área onde você está navegando. Miúda: só colete (III ou V)." },
       { t: "Infrações e penalidades", html: `
         <ul><li>As penas são <b>multa</b>, <b>suspensão</b> e <b>cancelamento</b> da habilitação. Quem define o valor e o prazo, dentro dos limites do RLESTA, é o <b>representante da Autoridade Marítima</b>.</li>
         <li>A suspensão é de no <b>máximo 12 meses</b>. Depois de um cancelamento, só se pode tirar nova habilitação após <b>2 anos</b>.</li>
         <li>Suspensão de até <b>60 dias</b>: trafegar em área de banhistas, descumprir o RIPEAM, exceder a lotação.</li>
-        <li><b>Embriaguez</b>: suspensão de até <b>120 dias</b>. Se repetir, a habilitação é <b>cancelada</b>.</li>
-        <li>A <b>reincidência</b> é agravante. O prazo de defesa é de <b>15 dias</b> após o auto de infração.</li></ul>`,
-        lembre: "Números: 60 (as comuns), 120 (embriaguez), 12 meses (teto). Prazos: 15 dias (defesa), 10 anos (CHA), 2 anos (após cancelamento)." },
+        <li><b>Embriaguez</b>: suspensão de até <b>120 dias</b>. Se repetir, a habilitação é <b>cancelada</b>. Conta como embriaguez a partir de <b>0,25 mg de álcool por litro de ar</b> no etilômetro (ou 0,05% no sangue).</li>
+        <li><b>Recusar o etilômetro</b>: multa ou suspensão de até <b>30 dias</b>, e o condutor fica impedido de conduzir. Sem outro condutor habilitado, o barco pode ser apreendido.</li>
+        <li>A <b>reincidência</b> é agravante. O prazo de defesa é de <b>15 dias úteis</b> depois do auto de infração. O recurso contra a decisão tem prazo de <b>5 dias úteis</b>.</li></ul>`,
+        lembre: "Números: 60 (as comuns), 120 (embriaguez), 30 (recusar o etilômetro), 12 meses (teto). Prazos: 15 dias úteis (defesa), 5 dias úteis (recurso), 2 anos (após cancelamento)." },
       { t: "Moto aquática", html: `
-        <ul><li>Exige a habilitação de <b>Motonauta</b> e a moto inscrita na Capitania.</li>
-        <li>Todos usam colete (classe V recomendada), e o condutor usa a <b>chave de segurança</b> (corta-motor) presa ao corpo.</li>
-        <li><b>Proibido</b>: usar à noite, levar passageiro à frente do condutor e trafegar a menos de 200 m de praias com banhistas.</li></ul>` },
+        <p>As regras estão na <b>NORMAM-212/DPC</b>:</p>
+        <ul><li>Exige a habilitação de <b>Motonauta</b> (prova de 20 questões em 1h30, com nota mínima 5) e a moto inscrita na Capitania.</li>
+        <li>Condutor e passageiros usam <b>colete classe III ou V</b>. O condutor usa a <b>chave de segurança</b> (corta-motor) presa ao punho ou ao colete.</li>
+        <li>Só pode navegar <b>entre o nascer e o pôr do sol</b>, a partir de <b>200 m</b> da linha de base. Para entrar ou sair da praia, vá na perpendicular, abaixo de <b>3 nós</b>.</li>
+        <li><b>Proibido</b> levar passageiro à frente do condutor e exceder a lotação do TIE. Criança com <b>menos de 7 anos</b> não pode ir na garupa. De <b>7 a 11 anos</b>, só com autorização dos pais.</li></ul>`,
+        lembre: "Moto aquática: só de dia, a 200 m da praia, colete III ou V e chave de segurança presa ao corpo." },
     ],
     dicas: [
       { kw: ["lesta", "9.537", "regulament"], t: "LESTA = Lei 9.537/97. RLESTA = Decreto 2.596/98, que a regulamenta (R de Regulamento)." },
       { kw: ["arrais"], t: "Arrais-Amador: navegação interior." },
-      { kw: ["mestre"], t: "Mestre-Amador: até a navegação costeira." },
-      { kw: ["capitão", "capitao", "oceânic", "oceanic", "longo curso"], t: "Capitão-Amador: navegação oceânica, sem limite." },
+      { kw: ["mestre"], t: "Mestre-Amador: navegação costeira, até 20 milhas da costa. Para fazer a prova, é preciso já ser Arrais." },
+      { kw: ["capitão", "capitao", "oceânic", "oceanic", "longo curso"], t: "Capitão-Amador: navegação oceânica, sem limite de afastamento da costa. Para fazer a prova, é preciso já ser Mestre." },
       { kw: ["lotação", "lotacao", "excesso"], t: "Lotação: o máximo de pessoas, incluindo a tripulação. Excesso de lotação: suspensão de até 60 dias." },
       { kw: ["embriaguez", "entorpecente"], t: "Embriaguez: suspensão de até 120 dias. Na reincidência, cancelamento da habilitação." },
       { kw: ["12 meses", "superior a"], t: "A suspensão não passa de 12 meses." },
       { kw: ["banhista", "praia", "100 m", "200 m", "linha base", "linha de base"], t: "A partir da linha de base: remo ou vela, 100 m. Motor, 200 m." },
       { kw: ["plataforma"], t: "Plataformas de petróleo: proibido a menos de 500 m. Instalações militares: 200 m." },
       { kw: ["ripeam"], t: "Descumprir o RIPEAM: suspensão de até 60 dias." },
-      { kw: ["validade", "renov"], t: "A CHA de amador vale 10 anos e é renovada sem exame." },
-      { kw: ["defesa", "auto de infração"], t: "O prazo para a defesa é de 15 dias depois do auto de infração." },
-      { kw: ["treinamento", "horas"], t: "Arrais-Amador: no mínimo 6 horas de treinamento prático." },
-      { kw: ["miúda", "miuda"], t: "Embarcação miúda (ex.: moto aquática): é facultativo marcar o nome no costado." },
+      { kw: ["validade", "renov"], t: "A CHA vale 10 anos (5 anos para quem tem 65 ou mais) e é renovada sem exame, até 5 anos depois do vencimento." },
+      { kw: ["65 anos", "idoso"], t: "Para quem tem 65 anos ou mais, a CHA vale 5 anos." },
+      { kw: ["defesa", "auto de infração"], t: "O prazo para a defesa é de 15 dias úteis depois do auto de infração. Recurso: 5 dias úteis." },
+      { kw: ["etilômetro", "etilometro", "alcoolemia", "bafômetro"], t: "Embriaguez: a partir de 0,25 mg de álcool por litro de ar. Recusar o etilômetro: multa ou suspensão de até 30 dias." },
+      { kw: ["treinamento", "horas"], t: "Arrais-Amador: 6 horas de treinamento numa escola credenciada (2 h de teoria a bordo e 4 h de prática)." },
+      { kw: ["miúda", "miuda"], t: "Embarcação miúda: até 6 m. Precisa do número de inscrição nos dois bordos; o nome no costado é facultativo." },
       { kw: ["inscri", "tie"], t: "A inscrição é na Capitania, Delegacia ou Agência (TIE). Cancelamento: naufrágio ou abandono." },
       { kw: ["dpem", "seguro", "8 374", "seguro obrigat"], t: "DPEM: seguro obrigatório dos proprietários de embarcações sujeitas à inscrição." },
       { kw: ["comandante"], t: "O comandante responde pela operação, manutenção e segurança da embarcação." },
@@ -540,20 +598,22 @@ export const CURSO = [
       { kw: ["reincid", "agravante"], t: "A reincidência é circunstância agravante." },
       { kw: ["inscrev"], t: "Toda embarcação sujeita a inscrição deve ser inscrita. Deixar de inscrever é infração." },
       { kw: ["tripulante"], t: "O tripulante cumpre as ordens do comandante e zela pela segurança de bordo." },
-      { kw: ["registro", "tribunal"], t: "O registro de propriedade é feito no Tribunal Marítimo, para barcos de 24 m ou mais (ou com mais de 100 AB)." },
+      { kw: ["registro", "tribunal"], t: "O registro no Tribunal Marítimo (PRPM) é obrigatório para embarcações com mais de 100 AB. As demais só são inscritas (TIE)." },
       { kw: ["singradura", "apreens", "comercial"], t: "A viagem pode ser interrompida e o barco apreendido por falta de habilitação, excesso de lotação, uso comercial indevido, área proibida ou embriaguez." },
       { kw: ["seletiva"], t: "Áreas seletivas impõem limites à navegação (ex.: faixa de praia). Áreas de segurança proíbem tráfego e fundeio." },
       { kw: ["área de segurança", "áreas de segurança", "areas de seguranca"], t: "Áreas de segurança: tráfego e fundeio proibidos (instalações militares, plataformas, canais de acesso...)." },
-      { kw: ["balsa", "boias circulares", "dotação", "dotacao", "vhf"], t: "O material de segurança obrigatório depende da área de navegação e do tamanho do barco. Confira a tabela da NORMAM-211." },
-      { kw: ["documento"], t: "Documentos a bordo: TIE (ou PRPM, se registrada), habilitação do condutor e termo de responsabilidade." },
-      { kw: ["aluguel"], t: "Barco de esporte e recreio não pode ser alugado ou usado comercialmente sem a classificação adequada." },
+      { kw: ["balsa", "boias circulares", "dotação", "dotacao", "vhf"], t: "O material obrigatório depende do tamanho do barco e da classificação que consta no TIE. Balsa: só na oceânica. VHF: obrigatório na costeira e na oceânica." },
+      { kw: ["documento"], t: "Documentos de porte obrigatório: o TIE (ou a PRPM, se registrada) e a carteira do condutor (CHA), física ou digital." },
+      { kw: ["aluguel", "alugar", "charter"], t: "O aluguel de barco de esporte e recreio só é permitido para recreação de quem aluga, que precisa de habilitação compatível. Sublocar ou usar comercialmente é proibido." },
       { kw: ["homolog"], t: "Os equipamentos de salvatagem precisam ser homologados pela DPC." },
       { kw: ["termo de responsabilidade"], t: "No termo de responsabilidade, o proprietário assume que cumpre as normas de segurança." },
-      { kw: ["veleiro", "8 anos"], t: "Veleiro: a partir de 8 anos, para conduzir barcos a vela." },
+      { kw: ["veleiro", "8 anos"], t: "Veleiro: a partir de 8 anos, com autorização dos pais e um curso de vela numa marina, clube ou escola. A carteira é facultativa nos barcos miúdos a vela." },
       { kw: ["cabotagem", "longo curso", "mar aberto"], t: "Mar aberto: cabotagem é entre portos brasileiros, longo curso é entre portos de países diferentes." },
       { kw: ["recurso", "recorrer"], t: "Quem discorda de uma decisão pode recorrer à DPC, protocolando o recurso na Capitania." },
-      { kw: ["plano de navega"], t: "Antes de sair barra afora, apresente o plano de navegação." },
-      { kw: ["interior"], t: "Navegação interior: em hidrovias interiores (rios, lagos, baías abrigadas)." },
+      { kw: ["plano de navega", "aviso de saída", "aviso de saida", "navseg"], t: "Antes de sair, entregue o aviso de saída (na marina, clube ou Capitania) ou registre o plano no app NAVSEG da Marinha." },
+      { kw: ["interior"], t: "Navegação interior: em águas abrigadas (rios, lagos, baías), dividida em Área 1 e Área 2. É a área do Arrais, do Motonauta e do Veleiro." },
+      { kw: ["motonauta", "moto aquática", "moto aquatica", "jet"], t: "Moto aquática: exige Motonauta, só de dia, a 200 m da praia, com colete III ou V e chave de segurança presa ao corpo." },
+      { kw: ["marinheiro profissional", "mper"], t: "Marinheiro Profissional de Esporte e Recreio (Lei 15.283/2025): amador habilitado contratado só para conduzir o barco de alguém, sem atividade comercial." },
       { kw: ["amador", "esporte e recreio"], t: "Amador: habilitado a conduzir embarcações de esporte e recreio, sem fins comerciais." },
     ],
   },

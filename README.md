@@ -9,6 +9,8 @@ Site estático para estudar para a habilitação de **Arrais-Amador** (Marinha d
 - Funciona no celular e offline (PWA instalável). O progresso fica salvo no `localStorage`, sem login e sem servidor.
 
 > Material de estudo **não oficial**. Confira sempre a NORMAM-211/DPC vigente.
+>
+> Conteúdo de legislação conferido com a **NORMAM-211/DPC** (Portaria DPC/DGN/MB nº 197, de 23/01/2026, e Rev. 1 de 27/02/2026) e a **NORMAM-212/DPC** (Portaria nº 198, de 23/01/2026). As questões antigas que contrariam a norma atual estão marcadas com `revisar` (ficam fora da prova) e têm uma nota explicando o que mudou.
 
 ## Rodar localmente
 
