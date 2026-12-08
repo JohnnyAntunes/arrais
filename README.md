@@ -30,9 +30,10 @@ Depois abra http://localhost:8765. Abrir o `index.html` direto pelo Explorer nã
    git push -u origin main
    ```
    Também dá para arrastar os arquivos na página do repositório, em *Add file › Upload files*.
-4. No repositório, vá em **Settings › Pages** e, em *Source*, escolha **GitHub Actions**.
-5. O workflow `.github/workflows/pages.yml` publica o site a cada push. Em 1 ou 2 minutos ele fica no ar em
-   `https://SEU-USUARIO.github.io/arrais/`.
+4. No repositório, vá em **Settings › Pages**. Em *Source*, escolha **Deploy from a branch**, depois o ramo **main** e a pasta **/ (root)**.
+5. Em 1 ou 2 minutos o site fica no ar em `https://SEU-USUARIO.github.io/arrais/`. Cada novo push publica de novo automaticamente.
+
+**Publicado em:** https://johnnyantunes.github.io/arrais/
 
 Alternativas gratuitas: Cloudflare Pages ou Netlify. Basta arrastar a pasta `site/` no painel deles (não há build).
 
