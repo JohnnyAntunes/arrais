@@ -70,8 +70,16 @@ export const CURSO = [
         <p>O peso deve ficar <b>baixo, preso e bem distribuído</b>. Peso alto ou solto deixa o barco instável.</p>
         <ul><li><b>Balanço</b>: o barco oscila de um bordo para o outro. <b>Caturro</b> (ou arfagem): a proa e a popa sobem e descem.</li>
         <li><b>Abicado</b>: muito peso na proa (o "bico" afunda).</li><li><b>Derrabado</b>: muito peso na popa (o "rabo" afunda).</li>
-        <li>No mau tempo, a pior condição é o <b>mar de través</b>. Para vencer a onda, <b>acelere na subida e alivie antes da descida</b>. Para enfrentar ondas de proa ("capear"), recebê-las a uns 45° da proa.</li></ul>`,
-        lembre: "Abicado = bico (proa) pesado. Derrabado = rabo (popa) pesado." },
+        <li>No mau tempo, a pior condição é o <b>mar de través</b>. Para vencer a onda, <b>acelere na subida e alivie antes da descida</b>. Para enfrentar ondas de proa ("capear"), recebê-las a uns 45° da proa.</li>
+        <li><b>Banda</b>: o barco inclinado para um bordo. <b>Adriçado</b>: sem inclinação lateral. Divida os pesos entre os bordos.</li>
+        <li><b>Alquebramento</b>: muito peso na proa e na popa e pouco no meio; o casco "quebra" no meio sobre a onda. O contrário (peso concentrado a meia-nau) é o <b>contra-alquebramento</b>.</li></ul>
+        <p><b>Por que o barco flutua e se endireita:</b></p>
+        <ul><li><b>Empuxo</b> (princípio de Arquimedes): a água empurra o casco para cima com força igual ao peso da água deslocada. Por isso o empuxo é igual ao <b>deslocamento</b>.</li>
+        <li><b>Centro de gravidade (G)</b>: onde se concentra o peso. <b>Centro de carena (C)</b>: onde atua o empuxo.</li>
+        <li>Quando o barco aderna, G e C se afastam e formam o <b>braço de endireitamento</b>, que o traz de volta. Com <b>peso alto</b>, esse braço vira braço de <b>emborcamento</b>.</li>
+        <li><b>Efeito de superfície livre</b>: tanque pela metade, o líquido corre para o bordo que abaixou e aumenta a inclinação. Mantenha os tanques cheios ou vazios.</li>
+        <li>Ao <b>tirar peso</b> de bordo, o calado diminui e a borda livre aumenta.</li></ul>`,
+        lembre: "Abicado = bico (proa) pesado. Derrabado = rabo (popa) pesado. Peso alto ou tanque pela metade = barco que vira." },
       { t: "Cabos de amarração (espias)", html: `
         <div class="fig">${svgEspias()}</div>
         <ul><li><b>Lançantes</b>: saem das pontas e vão para longe. O de proa vai para vante, o de popa para ré.</li>
@@ -90,10 +98,24 @@ export const CURSO = [
         <li><b>Filame</b>: o comprimento de amarra largado. No fundeio normal, é de <b>no mínimo 3 vezes a profundidade</b>. Com mau tempo, largue mais.</li>
         <li><b>Garrar</b>: o barco arrasta a âncora pelo fundo.</li>
         <li><b>Suspender</b>: arrancar a âncora e sair do fundeio, com o barco sobre ela e a amarra na vertical ("a pique").</li>
-        <li>O peso e o tamanho da âncora dependem do <b>deslocamento e do tamanho</b> do barco. Evite fundear em área exposta a ventos e correntes fortes.</li></ul>`,
+        <li>O peso e o tamanho da âncora dependem do <b>deslocamento e do tamanho</b> do barco. Evite fundear em área exposta a ventos e correntes fortes.</li>
+        <li>Tipos de âncora: <b>Danforth</b> (a mais comum no esporte e recreio), Bruce, arado, <b>garateia</b> e fateixa (várias unhas, para fundo de pedra), cogumelo (para poitas). <b>Ancorote</b> é uma âncora pequena, para fundeio rápido ou auxiliar.</li>
+        <li><b>Âncora flutuante</b> (drogue): não fundeia. Fica na água para <b>reduzir a deriva</b>, como nas balsas salva-vidas.</li>
+        <li><b>Amarra</b>: a corrente ou o cabo que liga a âncora ao paiol da amarra ou ao convés.</li></ul>`,
         lembre: "Tença com T = Terreno. Filame com F = Fio (amarra), no mínimo 3× a profundidade." },
     ],
     dicas: [
+      { kw: ["amplitude de maré", "amplitude de mare", "tensão das espias"], t: "Onde a maré sobe e desce muito, vá folgando e tesando as espias conforme a maré." },
+      { kw: ["alheta", "bochecha", "partes curvas do costado"], t: "Bochechas: curvas do costado perto da proa. Alhetas: perto da popa." },
+      { kw: ["o que é amarra", "paiol da amarra"], t: "Amarra: a corrente ou o cabo que liga a âncora ao paiol da amarra ou ao convés." },
+      { kw: ["anti-horário", "anti horario", "anti-horario"], t: "Pelo gabarito da prova: hélice girando no sentido horário, andando para vante, leva o barco para boreste; no anti-horário, para bombordo. Sempre lentamente." },
+      { kw: ["alquebr"], t: "Alquebramento: peso nas extremidades (proa e popa) e pouco no meio. Contra-alquebramento: peso concentrado a meia-nau." },
+      { kw: ["empuxo", "arquimedes", "mergulhado num líquido"], t: "Empuxo: a água empurra o casco para cima com força igual ao peso da água deslocada (= deslocamento)." },
+      { kw: ["superfície livre", "meia carga", "tanques"], t: "Tanque pela metade aumenta a inclinação (efeito de superfície livre). Tanques cheios ou vazios." },
+      { kw: ["retirando peso", "retirar peso"], t: "Tirou peso: o calado diminui e a borda livre aumenta." },
+      { kw: ["âncora flutuante", "ancora flutuante", "deriva"], t: "Âncora flutuante não fundeia: fica na água para reduzir a deriva." },
+      { kw: ["volta do fiel", "cotes"], t: "Volta do fiel: dois cotes, um contra o outro. Prende o cabo num mastro, malagueta ou cunho." },
+      { kw: ["dois hélices", "dois helices"], t: "Barco de dois hélices atraca com a proa num ângulo pequeno (10° a 20°) com o cais e velocidade reduzida." },
       { kw: ["descend", "a favor da corrente", "descendo"], t: "Em rio, a embarcação que desce (a favor da corrente) tem preferência, porque manobra com mais dificuldade." },
       { kw: ["boreste", "bombordo", "lado direito", "lado esquerdo"], t: "Olhe da popa para a proa: boreste é a direita (verde) e bombordo a esquerda (encarnado)." },
       { kw: ["borda livre", "calado", "pontal"], t: "Pontal = calado + borda livre. Mais peso a bordo: o calado aumenta e a borda livre diminui." },
@@ -164,11 +186,18 @@ export const CURSO = [
         <ul><li><b>1 curto</b>: estou guinando para boreste. <b>2 curtos</b>: para bombordo. <b>3 curtos</b>: máquinas dando atrás.</li>
         <li><b>5 ou mais curtos</b>: <b>dúvida</b>, não entendi sua manobra.</li>
         <li>Na <b>visibilidade restrita</b>: <b>1 longo</b> a cada 2 minutos se estiver em movimento, <b>2 longos</b> se estiver parado (sem seguimento).</li>
-        <li>Num canal, para ultrapassar: <b>2 longos + 1 curto</b> pede para passar por boreste, <b>2 longos + 2 curtos</b> por bombordo.</li></ul>`,
+        <li>Num canal, para ultrapassar: <b>2 longos + 1 curto</b> pede para passar por boreste, <b>2 longos + 2 curtos</b> por bombordo.</li>
+        <li>Chegando a uma <b>curva de rio</b> ou canal sem visão do outro lado: <b>1 longo</b>. Quem estiver oculto responde com 1 longo.</li>
+        <li>Os apitos podem ser reforçados com <b>lampejos de luz</b> (regra 34): <b>1 lampejo</b> = guinando para boreste, <b>2</b> = para bombordo, <b>3</b> = máquinas atrás. Sem apito, pode-se usar buzina ou sino.</li></ul>`,
         lembre: "1 = direita, 2 = esquerda, 3 = para trás, 5 = dúvida. Na neblina: 1 longo andando, 2 longos parado." },
     ],
     dicas: [
-      { kw: ["roda a roda", "rumos opostos", "opostos"], t: "Roda a roda: as duas guinam para boreste e passam bombordo com bombordo." },
+      { kw: ["natureza dos seus serviços", "natureza dos seus servicos", "natureza do seu serviço"], t: "Manobra restrita: pela natureza do serviço (dragagem, mergulho, cabo submarino), o barco não pode sair do caminho. Sem governo é por avaria." },
+      { kw: ["barco a vela e um barco a motor", "somente o barco a motor", "a vela"], t: "Barco a motor manobra para o barco a vela (exceto quando o veleiro está alcançando)." },
+      { kw: ["lampejo"], t: "Lampejos repetem os apitos: 1 = guinando para boreste, 2 = para bombordo, 3 = máquinas atrás." },
+      { kw: ["luz encarnada", "pirotécnico", "pirotecnico"], t: "Foguete ou luz encarnada forte vinda de um barco: pedido de socorro." },
+      { kw: ["remoção de minas", "remocao de minas", "três luzes circulares verdes"], t: "Três luzes verdes em triângulo: barco removendo minas. Fique a mais de 1.000 m." },
+      { kw: ["roda a roda", "rumos opostos", "opostos", "ambos desviam"], t: "Roda a roda: as duas guinam para boreste e passam bombordo com bombordo." },
       { kw: ["rumos cruzados", "cruzad"], t: "Rumos cruzados: manobra quem vê a outra pelo seu boreste (vê a luz encarnada dela)." },
       { kw: ["alcan", "ultrapass"], t: "Quem alcança manobra. Alcançar é vir de mais de 22,5° para ré do través da outra." },
       { kw: ["marcação constante", "risco de abalroamento"], t: "Há risco quando a marcação é constante e a distância diminui." },
@@ -230,15 +259,31 @@ export const CURSO = [
         <li><b>Especial</b>: <b>tudo amarelo</b>, tope em <b>X amarelo</b> e luz amarela. Marca áreas descritas na carta, como cabos, exercícios e recreação.</li></ul>`,
         lembre: "Faixa HORIZONTAL = perigo. Faixa VERTICAL = água segura. Tudo AMARELO = especial. Luz branca: cardinal, perigo isolado e águas seguras." },
       { t: "Balizamento fluvial e hidrovias", html: `
-        <p>Nos rios, a sinalização usa <b>placas</b> nas margens:</p>
-        <ul><li>Uma placa com um "<b>Y</b>" indica uma <b>bifurcação</b> do canal.</li>
-        <li>Placa retangular vermelha com faixa: <b>tráfego proibido</b>.</li>
+        <p>Nos rios, a <b>direção convencional</b> do balizamento é <b>subindo o rio</b> (de jusante para montante). As margens têm nome <b>para quem desce</b> o rio: a <b>margem direita</b> fica à direita de quem desce, e a <b>esquerda</b> à esquerda. Quem <b>sobe</b> o rio vê a margem esquerda pelo seu boreste.</p>
+        <p>Onde não dá para usar boias, a sinalização usa <b>placas</b> nas margens, com símbolos retrorrefletivos:</p>
+        <ul><li><b>□</b> (quadrado): <b>navegar junto a esta margem</b>.</li>
+        <li><b>X</b>: <b>mudar de margem</b> (atravessar para a outra).</li>
+        <li><b>H</b>: <b>navegar no meio</b> do rio ou canal.</li>
+        <li><b>+</b> branco em dois círculos pretos, um sobre o outro: <b>perigo isolado</b>.</li>
+        <li><b>Y</b> amarelo em painel preto: <b>bifurcação</b> do canal. O braço mais largo indica o canal principal.</li>
+        <li>Painéis <b>brancos</b> com símbolo verde ou encarnado valem de dia e de noite e mostram em que margem estão. Painéis <b>laranja</b> só valem de dia.</li>
+        <li>Outras placas: alinhamento (em pares), reduzir velocidade, fundeio proibido, altura máxima de passagem e quilometragem.</li>
+        <li><b>Pontes</b>: placa retangular encarnada com faixa branca = <b>tráfego proibido</b> naquele vão. Quadrado amarelo = tráfego nos dois sentidos. Dois quadrados amarelos = sentido único.</li>
         <li>Placa branca com faixas vermelhas: <b>perigo à frente</b>, reduza.</li>
         <li>Perto dos vertedouros das hidrelétricas, há cordões de boias <b>amarelas</b> limitando a área de segurança.</li></ul>` },
     ],
     dicas: [
-      { kw: ["cardinal norte"], t: "Cardinal Norte: dois cones com vértices para cima (os cones apontam para o preto, que fica em cima)." },
-      { kw: ["cardinal sul"], t: "Cardinal Sul: dois cones com vértices para baixo." },
+      { kw: ["sinais especiais", "sinal especial", "peculiaridade"], t: "Sinais especiais (amarelos, com X amarelo no tope) marcam áreas ou peculiaridades indicadas nos documentos náuticos, como áreas de exercício, cabos submarinos ou raias." },
+      { kw: ["sinais luminosos", "margem direita exibir"], t: "No rio, os sinais luminosos da margem direita mostram luz verde, e os da margem esquerda, encarnada." },
+      { kw: ["mudar de margem", "trocar de margem", "sinal \"x\"", "\"x\""], t: "No rio, placa com X = mudar de margem. Quadrado = seguir junto à margem. H = meio do canal. Y = bifurcação." },
+      { kw: ["margem direita", "margem esquerda"], t: "As margens têm nome para quem DESCE o rio. A direção convencional do balizamento é subindo o rio." },
+      { kw: ["subindo o rio", "descendo o rio"], t: "Subindo o rio, as marcas encarnadas ficam por boreste, como ao entrar num porto (sistema B)." },
+      { kw: ["quatro quadrantes", "4 quadrantes", "quadrante"], t: "Sinais cardinais indicam o lado (N, S, L, O) por onde passar em segurança." },
+      { kw: ["bombordo e boreste de uma rota", "lados de bombordo"], t: "Sinais laterais marcam os lados de bombordo e boreste do canal." },
+      { kw: ["cegas", "luminosas"], t: "Quanto à luz, as boias são cegas (sem luz) ou luminosas." },
+      { kw: ["região \"b\"", "região b", "regiao b"], t: "O Brasil fica na Região B do sistema IALA: entrando no porto, encarnado por boreste." },
+      { kw: ["cardinal norte", "sinal cardinal norte"], t: "Cardinal Norte: dois cones com vértices para cima (os cones apontam para o preto, que fica em cima)." },
+      { kw: ["cardinal sul", "sinal cardinal sul"], t: "Cardinal Sul: dois cones com vértices para baixo (apontam para o preto, que fica embaixo)." },
       { kw: ["cardinal leste"], t: "Cardinal Leste: dois cones base com base." },
       { kw: ["cardinal oeste"], t: "Cardinal Oeste: dois cones ponta com ponta (cintura no meio)." },
       { kw: ["cardina", "quadrante", "dois cones", "amarela e preta", "preto e amarelo"], t: "Os cardinais são pretos e amarelos, com 2 cones pretos e luz branca. O nome indica o lado por onde passar." },
@@ -266,7 +311,7 @@ export const CURSO = [
         <li>Na carta, a posição é dada por <b>latitude e longitude</b>. A distância se mede na <b>escala de latitudes</b>, nas laterais da carta.</li>
         <li>As <b>cartas náuticas</b> orientam o navegador, mostrando profundidades, perigos e auxílios. Os símbolos estão na <b>Carta 12000 (INT 1)</b>.</li>
         <li><b>Navegação estimada</b>: calcular a posição a partir do rumo, da velocidade e do tempo navegado.</li>
-        <li>Instrumentos: <b>agulha magnética</b> (bússola) dá o rumo; <b>GPS</b> (GNSS) dá a posição por satélite; <b>ecobatímetro</b> mede a profundidade; <b>odômetro</b> mede a distância navegada; <b>tacômetro</b> mede as rotações do motor; <b>anemômetro</b> mede a velocidade do vento.</li></ul>`,
+        <li>Instrumentos: <b>agulha magnética</b> (bússola) dá o rumo; <b>GPS</b> dá a posição por satélite (os sistemas de satélites, chamados <b>GNSS</b>, são o GPS dos EUA, o GLONASS da Rússia, o Galileo europeu, que é o único civil, e o BeiDou da China); <b>ecobatímetro</b> mede a profundidade; <b>odômetro</b> mede a distância navegada; <b>tacômetro</b> mede as rotações do motor; <b>anemômetro</b> mede a velocidade do vento.</li></ul>`,
         lembre: "Milha = distância (1852 m). Nó = velocidade." },
       { t: "Meteorologia", html: `
         <ul><li>Consulte a <b>previsão do tempo antes de sair</b>. Se for ruim, não saia.</li>
@@ -275,8 +320,21 @@ export const CURSO = [
         <li><b>Frente fria</b> chegando: o tempo vai piorar.</li>
         <li><b>Brisa marítima</b> (do mar para a terra) sopra de <b>dia</b>. <b>Terral</b> (da terra para o mar) sopra de <b>noite</b>.</li>
         <li>O vento recebe o nome <b>de onde vem</b>: "vento nordeste" vem do nordeste.</li>
-        <li>O <b>nevoeiro</b> é o fenômeno que mais reduz a visibilidade ao nível do mar.</li></ul>`,
+        <li>O <b>nevoeiro</b> é o fenômeno que mais reduz a visibilidade ao nível do mar.</li>
+        <li>Pressão normal ao nível do mar: <b>1013 hPa</b>. Acima disso é alta pressão (tempo bom); abaixo, baixa pressão. O vento sopra da <b>alta para a baixa</b> pressão.</li>
+        <li><b>Frente fria</b>: o ar frio substitui o quente. Traz queda de temperatura, mudança no vento e rajadas. <b>Frente quente</b>: o ar quente substitui o frio; anda devagar e traz melhora.</li></ul>`,
         lembre: "Barômetro caindo = tempo fechando. Brisa marítima = dia. Terral = noite." },
+      { t: "Vento, nuvens e previsão", html: `
+        <ul><li>A força do vento se mede em <b>nós</b> pela <b>escala Beaufort</b> (0 = calmaria a 12 = furacão). Com <b>força 4</b> (11 a 16 nós) o barco pequeno já corre risco. Com <b>força 6</b> ou mais (22 nós ou mais), <b>não saia</b>.</li>
+        <li><b>Rajada</b>: o vento passa mais de 10 nós acima da média por até 20 segundos.</li>
+        <li><b>Anemômetro</b> mede o vento. <b>Barômetro</b> (o aneroide é o mais usado a bordo) mede a pressão. <b>Termômetro</b> mede a temperatura. <b>Higrômetro</b> e psicrômetro medem a umidade. <b>Pluviômetro</b> mede a chuva.</li>
+        <li><b>Umidade relativa</b> de 100% é o ar saturado. Quando a temperatura cai até o <b>ponto de orvalho</b>, o vapor condensa e formam-se nuvens e nevoeiro.</li>
+        <li><b>Nevoeiro</b> é uma nuvem rente à superfície. Forma-se com umidade de 95% ou mais e vento fraco.</li>
+        <li>Nuvens: <b>cumulonimbus</b> (Cb) é a nuvem de <b>trovoada</b>, a mais perigosa, com chuva forte, rajadas e às vezes granizo; tem forma de torre ou de bigorna. <b>Cumulus</b> isolados, como couve-flor, indicam bom tempo. <b>Stratus</b> são baixos e cinzentos e dão chuvisco (garoa). <b>Cirrus</b> são altos, finos e brancos.</li>
+        <li>Nuvens <b>estratiformes</b> (em camadas) dão chuva fraca e contínua. As <b>cumuliformes</b> (verticais) dão <b>pancadas</b> fortes e localizadas.</li>
+        <li>Céu avermelhado ao pôr do sol: bom tempo no dia seguinte. Avermelhado ao nascer do sol: o tempo tende a piorar.</li>
+        <li><b>Previsão oficial</b>: o Centro de Hidrografia da Marinha (CHM) publica de graça o boletim e os <b>avisos de mau tempo</b> da <b>METAREA V</b>, a área marítima de responsabilidade do Brasil.</li></ul>`,
+        lembre: "Beaufort 4 = cuidado. Beaufort 6 = fique no cais. Cumulonimbus = trovoada." },
       { t: "Marés", html: `
         <ul><li>A maré é causada principalmente pela <b>Lua</b>. Em geral há 2 <b>preamares</b> (cheias) e 2 <b>baixa-mares</b> por dia.</li>
         <li><b>Amplitude</b>: a diferença entre a preamar e a baixa-mar. É máxima na lua nova e na cheia (<b>sizígia</b>) e mínima nos quartos (<b>quadratura</b>).</li>
@@ -285,7 +343,10 @@ export const CURSO = [
       { t: "Comunicações (VHF)", html: `
         <ul><li><b>Canal 16 do VHF</b>: chamada e socorro, em escuta permanente.</li>
         <li><b>MAYDAY</b>: perigo e socorro (vida em risco). <b>PAN-PAN</b>: urgência. <b>SÉCURITÉ</b>: aviso de segurança.</li>
-        <li>"<b>SILÊNCIO</b>" (Seelonce): usado pela estação que controla uma emergência para calar as demais.</li></ul>`,
+        <li>"<b>SILÊNCIO</b>" (Seelonce): usado pela estação que controla uma emergência para calar as demais.</li>
+        <li>Navegando, mantenha o VHF ligado e em escuta no <b>canal 16</b> (ou no <b>canal 70</b>, se o rádio tiver <b>DSC</b>, a chamada digital). No canal 70 é <b>proibido falar</b>: ele só transmite dados DSC.</li>
+        <li>Em HF, a frequência de socorro é <b>4125 kHz</b>. A chamada de socorro é atendida pelas estações costeiras (Embratel), que repassam ao <b>Salvamar Brasil</b>, responsável pela busca e salvamento.</li>
+        <li>O rádio precisa ser homologado pela <b>ANATEL</b>, que também emite a <b>licença da estação</b> do barco.</li></ul>`,
         lembre: "Canal 16 = chamada e socorro. Mayday = socorro." },
       { t: "Bandeiras e cerimonial", html: `
         <ul><li>A Bandeira Nacional é içada na popa <b>entre 8h e o pôr do sol</b>.</li>
@@ -293,6 +354,13 @@ export const CURSO = [
         <li>Embandeiramento em grande gala: <b>7 de setembro e 15 de novembro</b>.</li></ul>` },
     ],
     dicas: [
+      { kw: ["beaufort"], t: "Escala Beaufort: força 4 já é risco para barco pequeno. Com força 6 ou mais, não saia." },
+      { kw: ["nuvem", "nuvens", "cumulonimbus", "trovoada"], t: "Cumulonimbus é a nuvem de trovoada, a mais perigosa para o navegante." },
+      { kw: ["umidade", "orvalho"], t: "Ar saturado = umidade relativa de 100%. Esfriou até o ponto de orvalho: forma-se nuvem ou nevoeiro." },
+      { kw: ["metarea", "boletim", "aviso de mau tempo"], t: "A Marinha (CHM) publica a previsão e os avisos de mau tempo da METAREA V, a área do Brasil." },
+      { kw: ["gnss", "glonass", "galileo", "satélite", "satelite"], t: "GNSS: GPS (EUA), GLONASS (Rússia), Galileo (Europa) e BeiDou (China)." },
+      { kw: ["canal 70", "dsc"], t: "Canal 70 = chamada digital (DSC). É proibido falar nele." },
+      { kw: ["anatel", "licença de estação", "licenca de estacao"], t: "Rádio de bordo: homologado pela ANATEL, que emite a licença da estação." },
       { kw: ["milha"], t: "Milha náutica = 1.852 m. Nó = 1 milha por hora." },
       { kw: ["barômetro", "barometro", "pressão"], t: "Barômetro caindo = sistema instável chegando (mau tempo)." },
       { kw: ["brisa", "terral"], t: "A brisa marítima sopra de dia (do mar para a terra). O terral sopra à noite." },
@@ -358,7 +426,13 @@ export const CURSO = [
         lembre: "Motor desligado, gente fora, bico encostado, não encher até a boca, ventilar antes de ligar." },
     ],
     dicas: [
-      { kw: ["fulgor"], t: "Ponto de fulgor: a menor temperatura em que o combustível solta vapores que pegam fogo com chama, sem manter a queima. Gasolina e etanol já fazem isso na temperatura ambiente." },
+      { kw: ["base das chamas"], t: "Dirija o jato do extintor para a base das chamas, onde está o combustível queimando." },
+      { kw: ["abandonar imediatamente"], t: "Num incêndio, avise os outros barcos, vista os coletes e tente combater com o extintor. Só abandone o barco se não houver controle." },
+      { kw: ["halon"], t: "O halon foi banido (desde 2000) porque destrói a camada de ozônio." },
+      { kw: ["ponto de combustão", "ponto de combustao", "continuarem queimando"], t: "Ponto de fulgor: o vapor pega fogo mas apaga ao tirar a chama. Ponto de combustão: continua queimando sozinho." },
+      { kw: ["reação química", "reacao quimica", "luz e calor"], t: "Combustão: reação entre combustível, comburente (oxigênio) e calor, que libera luz e calor." },
+      { kw: ["vento"], t: "O vento alimenta e espalha o fogo: guine para deixar as chamas a sotavento das pessoas." },
+      { kw: ["fulgor", "ponto de fulgor"], t: "Ponto de fulgor: a menor temperatura em que o combustível solta vapores que pegam fogo com chama, sem manter a queima. Gasolina e etanol já fazem isso na temperatura ambiente." },
       { kw: ["abastec"], t: "Para abastecer: motor desligado, passageiros fora, sem fumar, não encher até a boca e ventilar o compartimento do motor antes da partida." },
       { kw: ["combustão é", "combustao e", "queima"], t: "Combustão é a queima: uma reação química entre combustível e comburente que libera calor e luz." },
       { kw: ["comburente", "oxigênio", "oxigenio"], t: "O comburente é o oxigênio do ar." },
@@ -401,12 +475,23 @@ export const CURSO = [
         <li><b>Balsa salva-vidas</b>: fica num casulo fechado e infla sozinha. A luz dela é alimentada por bateria <b>ativada pela água</b>.</li>
         <li><b>Sinais de socorro</b>: <b>de dia</b>, o <b>fumígeno</b> (fumaça laranja). <b>De noite</b>, o <b>foguete com paraquedas</b> e o <b>facho manual</b> (luz vermelha).</li></ul>`,
         lembre: "Dia = fumaça. Noite = luz." },
+      { t: "Na balsa salva-vidas", html: `
+        <ul><li>A cobertura da balsa é <b>laranja</b>, para ser vista de longe. A balsa não tem propulsão e não é à prova de fogo.</li>
+        <li><b>Água</b>: a ração é de latas de 350 ml, <b>duas por dia</b> para cada náufrago (700 ml). <b>Não beba no primeiro dia</b>: o corpo ainda tem reserva. Nunca beba água do mar.</li>
+        <li>Use a âncora flutuante para reduzir a deriva e ficar perto do local do naufrágio, onde as buscas começam.</li>
+        <li>O efeito do frio depende muito do <b>vento</b>: abrigue-se dele e fique sob a cobertura.</li></ul>`,
+        lembre: "Balsa laranja. Água: 2 latas de 350 ml por dia, nada no 1º dia, nunca água do mar." },
       { t: "Homem ao mar", html: `
         <ol><li>Grite "<b>HOMEM AO MAR</b>" pelo bordo em que a pessoa caiu.</li>
         <li><b>Guine imediatamente para o mesmo bordo</b> da queda. Assim a popa e o hélice se afastam da vítima.</li>
         <li>Jogue a boia e mantenha uma pessoa <b>só apontando</b> para a vítima, sem perdê-la de vista.</li>
         <li>Reaproxime-se com cuidado e mantenha a vítima longe do hélice.</li></ol>
-        <p>A bandeira "<b>O</b>" (Oscar) sinaliza homem ao mar.</p>`,
+        <p>A bandeira "<b>O</b>" (Oscar) sinaliza homem ao mar.</p>
+        <p><b>Manobras padrão</b> para voltar até a pessoa:</p>
+        <ul><li><b>Curva de Williamson</b>: guine <b>60°</b> para o bordo da queda e depois inverta todo o leme até o rumo oposto. É a mais indicada <b>à noite, com mar grosso ou visibilidade ruim</b>, quando se perdeu a pessoa de vista.</li>
+        <li><b>Curva de Boutakow</b>: guinada de <b>70°</b> para um bordo e depois leme todo ao contrário até o rumo oposto. Use-a para voltar <b>exatamente sobre a própria esteira</b>.</li>
+        <li><b>Curva de Anderson</b>: guinada direta para o bordo da queda, para quando a pessoa <b>está à vista</b>. É a mais rápida.</li>
+        <li>Pare a cerca de 10 m da pessoa, com o motor em neutro perto dela.</li></ul>`,
         lembre: "Caiu por boreste? Leme a BORESTE. A popa (e o hélice) se afasta da vítima." },
       { t: "Sobrevivência na água", html: `
         <ul><li>O tempo de sobrevivência depende principalmente da <b>temperatura da água</b>.</li>
@@ -415,6 +500,13 @@ export const CURSO = [
         <li>Em água quente, para poupar energia, flutue relaxado e mergulhe o rosto entre as respirações ("flutuação de sobrevivência").</li></ul>` },
     ],
     dicas: [
+      { kw: ["classe 3", "classe iii", "águas restritas", "aguas restritas"], t: "Material classe III: feito para a navegação interior (águas abrigadas)." },
+      { kw: ["velocidade do vento", "temperatura ambiente"], t: "O vento aumenta muito a perda de calor: abrigue-se dele, sob a cobertura da balsa." },
+      { kw: ["williamson"], t: "Curva de Williamson: 60° para o bordo da queda e leme todo ao contrário. À noite ou sem ver a pessoa." },
+      { kw: ["boutakow", "esteira"], t: "Curva de Boutakow: 70° e leme contrário, para voltar exatamente sobre a própria esteira." },
+      { kw: ["por dia por pessoa", "ml por dia", "quantidade de água"], t: "Ração de água da balsa: 2 latas de 350 ml por dia (700 ml). Nada no primeiro dia. Nunca água do mar." },
+      { kw: ["cobertura da balsa", "alaranjada"], t: "A cobertura da balsa é laranja para ser avistada de longe." },
+      { kw: ["foguete", "à noite", "a noite"], t: "À noite, sinalize com o foguete de estrela vermelha com paraquedas ou o facho manual." },
       { kw: ["classe v", "classe 5"], t: "Colete classe V: esportes como moto aquática, esqui e banana-boat." },
       { kw: ["colete"], t: "Um colete por pessoa, vestido com a parte flutuante para a frente e por cima da roupa. Quanto mais abrigada a água, maior o número da classe." },
       { kw: ["fumígeno", "fumigeno", "diurno"], t: "De dia, use o fumígeno (fumaça laranja). À noite, foguete com paraquedas e facho." },
@@ -444,7 +536,9 @@ export const CURSO = [
       { t: "Princípios", html: `
         <p><b>Primeiros socorros</b> são ações imediatas para <b>salvar a vida, aliviar a dor e evitar o agravamento</b> até a chegada do socorro especializado.</p>
         <ol><li>Garanta a sua segurança e a da vítima.</li><li>Peça ajuda (canal 16 do VHF, 193 ou 192).</li><li>Verifique a consciência, a respiração e os sangramentos.</li></ol>
-        <p>Em feridos graves, um objetivo importante é <b>evitar o estado de choque</b>: deite a vítima, aqueça-a e acalme-a.</p>` },
+        <p>Em feridos graves, um objetivo importante é <b>evitar o estado de choque</b>: deite a vítima, aqueça-a e acalme-a.</p>
+        <p><b>Ordem de avaliação (XABCDE)</b>: <b>X</b>, grande hemorragia (estanque primeiro); <b>A</b>, vias aéreas livres e <b>proteção da coluna cervical</b>; <b>B</b>, respiração; <b>C</b>, circulação; <b>D</b>, estado neurológico (está consciente?); <b>E</b>, exposição (procure outras lesões e evite o frio).</p>
+        <p>Se a vítima caiu ou bateu forte, suspeite de lesão na coluna: <b>não a movimente</b> sem necessidade.</p>` },
       { t: "Parada cardiorrespiratória (RCP)", html: `
         <ul><li>A vítima não responde e não respira normalmente? Comece a <b>massagem cardíaca externa</b>.</li>
         <li>Mãos no <b>centro do peito</b> (metade inferior do esterno), braços esticados, <b>100 a 120 compressões por minuto</b>.</li>
@@ -464,12 +558,26 @@ export const CURSO = [
         <ul><li><b>Fratura</b>: <b>imobilize</b> com tábua, papelão ou jornal grosso. <b>Nunca tente pôr o osso no lugar.</b></li>
         <li>Exposição ao calor (exaustão): pele fria e úmida, pulso fraco. Leve a vítima para a sombra e hidrate-a.</li>
         <li><b>Choque elétrico</b>: desligue a energia antes de tocar na vítima. Depois, faça RCP se for preciso.</li></ul>` },
+      { t: "Convulsão, engasgo, intoxicação e picadas", html: `
+        <ul><li><b>Convulsão</b>: afaste objetos em que ela possa se machucar e vire o rosto de lado para não engasgar com vômito ou saliva. <b>Nunca ponha o dedo na boca</b> nem segure os movimentos. Depois da crise, mantenha a vítima deitada até recuperar a consciência e leve-a ao médico.</li>
+        <li><b>Engasgo</b> (mão no pescoço, tosse, falta de ar, chiado): se tossir, deixe tossir. Se não conseguir respirar, faça a <b>manobra de Heimlich</b>: por trás, punho fechado acima do umbigo, puxões rápidos para dentro e para cima. Em <b>bebê</b> (menos de 1 ano): de bruços no antebraço, cabeça mais baixa, <b>5 tapas nas costas</b> entre as escápulas, e depois olhe a boca.</li>
+        <li><b>Intoxicação ou envenenamento</b>: <b>não provoque vômito</b>. Ligue para o CIATox (0800 722 6001) ou o SAMU (192).</li>
+        <li><b>Picada de animal peçonhento</b>: lave com água e sabão e leve a vítima logo ao hospital, de preferência com uma foto do animal. <b>Não amarre, não corte, não fure, não chupe</b> e não ponha nada no local.</li>
+        <li><b>Intermação</b> (insolação): muito tempo em ambiente quente. Leve a vítima para a sombra, refresque-a e hidrate-a.</li></ul>`,
+        lembre: "Convulsão: nada na boca. Engasgo: Heimlich. Veneno: não provoque vômito. Picada: não amarre nem corte." },
       { t: "Afogamento", html: `
         <ul><li>Tire a vítima da água com segurança, sem virar uma segunda vítima.</li>
         <li>Se ela <b>respira</b>, deite-a <b>de lado</b> (posição lateral de segurança) e aqueça-a.</li>
         <li>Se <b>não respira</b>, inicie as ventilações e a RCP. Não perca tempo tentando "tirar a água".</li></ul>` },
     ],
     dicas: [
+      { kw: ["convuls"], t: "Convulsão: afaste objetos, vire o rosto de lado e nunca ponha o dedo na boca da vítima." },
+      { kw: ["engasg", "heimlich"], t: "Engasgo sem conseguir respirar: manobra de Heimlich. Bebê: 5 tapas nas costas, de bruços no antebraço." },
+      { kw: ["envenen", "intoxica", "vomitar"], t: "Envenenamento: hoje a orientação é NÃO provocar vômito. Ligue para o CIATox (0800 722 6001)." },
+      { kw: ["picada", "peçonh", "cobra"], t: "Picada: não amarre, não corte, não chupe. Leve ao hospital com uma foto do animal." },
+      { kw: ["interma", "aquecidos", "insola"], t: "Intermação: muito tempo no calor. Sombra, refresco e hidratação." },
+      { kw: ["vias aéreas", "vias aereas", "desobstru"], t: "Antes de ventilar, desobstrua as vias aéreas: olhe a boca e incline a cabeça para trás." },
+      { kw: ["acidentada", "gravemente"], t: "Vítima grave: estanque grandes hemorragias e verifique as vias aéreas e a respiração (XABCDE)." },
       { kw: ["massagem", "coração", "coracao", "cardía", "cardia", "esterno"], t: "Coração parado: massagem cardíaca externa no centro do peito, 100 a 120 por minuto." },
       { kw: ["boca a boca", "respira"], t: "Antes de ventilar, verifique se há corpos estranhos na boca e incline a cabeça para trás." },
       { kw: ["hemorragia", "sangue", "estancar"], t: "Hemorragia: compressão direta no local com um pano limpo. Externa é quando se vê o sangue." },
@@ -559,7 +667,9 @@ export const CURSO = [
         <li><b>Aluguel (charter)</b>: é permitido só para recreação ou esporte de quem aluga. Sem tripulação, quem aluga precisa ter habilitação compatível com a área. É proibido sublocar ou usar o barco comercialmente.</li></ul>`,
         lembre: "Equipamento = classificação do TIE. Carteira = área onde você está navegando. Miúda: só colete (III ou V)." },
       { t: "Infrações e penalidades", html: `
-        <ul><li>As penas são <b>multa</b>, <b>suspensão</b> e <b>cancelamento</b> da habilitação. Quem define o valor e o prazo, dentro dos limites do RLESTA, é o <b>representante da Autoridade Marítima</b>.</li>
+        <ul><li>As penas são <b>multa</b>, <b>suspensão</b> e <b>cancelamento</b> da habilitação e <b>demolição</b> de obras e benfeitorias. Quem define o valor e o prazo, dentro dos limites do RLESTA, é o <b>representante da Autoridade Marítima</b>.</li>
+        <li>Medidas administrativas: <b>impedimento de saída</b> do barco, <b>apreensão</b>, <b>embargo</b> de construção, reparo ou alteração do barco e embargo de obras às margens. Se a irregularidade da apreensão não for resolvida em <b>90 dias</b>, o barco pode ser <b>leiloado</b> ou incorporado aos bens da União.</li>
+        <li>Embarcação <b>estrangeira</b> com irregularidade que ameace pessoas, o tráfego ou o meio ambiente pode ser obrigada a <b>sair das águas jurisdicionais</b> brasileiras.</li>
         <li>A suspensão é de no <b>máximo 12 meses</b>. Depois de um cancelamento, só se pode tirar nova habilitação após <b>2 anos</b>.</li>
         <li>Suspensão de até <b>60 dias</b>: trafegar em área de banhistas, descumprir o RIPEAM, exceder a lotação.</li>
         <li><b>Embriaguez</b>: suspensão de até <b>120 dias</b>. Se repetir, a habilitação é <b>cancelada</b>. Conta como embriaguez a partir de <b>0,25 mg de álcool por litro de ar</b> no etilômetro (ou 0,05% no sangue).</li>
@@ -571,10 +681,23 @@ export const CURSO = [
         <ul><li>Exige a habilitação de <b>Motonauta</b> (prova de 20 questões em 1h30, com nota mínima 5) e a moto inscrita na Capitania.</li>
         <li>Condutor e passageiros usam <b>colete classe III ou V</b>. O condutor usa a <b>chave de segurança</b> (corta-motor) presa ao punho ou ao colete.</li>
         <li>Só pode navegar <b>entre o nascer e o pôr do sol</b>, a partir de <b>200 m</b> da linha de base. Para entrar ou sair da praia, vá na perpendicular, abaixo de <b>3 nós</b>.</li>
-        <li><b>Proibido</b> levar passageiro à frente do condutor e exceder a lotação do TIE. Criança com <b>menos de 7 anos</b> não pode ir na garupa. De <b>7 a 11 anos</b>, só com autorização dos pais.</li></ul>`,
+        <li><b>Proibido</b> levar passageiro à frente do condutor e exceder a lotação do TIE. Criança com <b>menos de 7 anos</b> não pode ir na garupa. De <b>7 a 11 anos</b>, só com autorização dos pais.</li>
+        <li>A moto é movida por <b>hidrojato</b> e não tem leme: quem direciona é o jato. Por isso ela <b>só faz curva acelerada</b>. Soltou o acelerador, perdeu a direção.</li>
+        <li>A manete da mão direita acelera. Muitos modelos têm outra manete para a <b>ré</b>, que também serve de freio numa emergência.</li>
+        <li>Se a moto virar, desvire-a pelo lado indicado no adesivo da popa, para não entrar água no motor.</li></ul>`,
         lembre: "Moto aquática: só de dia, a 200 m da praia, colete III ou V e chave de segurança presa ao corpo." },
     ],
     dicas: [
+      { kw: ["área reservada a banhistas", "area reservada a banhistas"], t: "Trafegar em área reservada a banhistas: suspensão de até 60 dias." },
+      { kw: ["perpendicular", "aproximação deverá"], t: "Entre a praia e a linha de base: sempre na perpendicular e abaixo de 3 nós." },
+      { kw: ["estrangeira", "águas jurisdicionais", "aguas jurisdicionais"], t: "Barco estrangeiro irregular que ameace a segurança ou o meio ambiente pode ser obrigado a sair das águas brasileiras." },
+      { kw: ["apreensão", "apreensao", "90 dias", "leiloada"], t: "Apreensão não regularizada em 90 dias: o barco pode ser leiloado ou incorporado à União." },
+      { kw: ["desembarque"], t: "Para garantir a segurança, o comandante pode ordenar o desembarque de qualquer pessoa." },
+      { kw: ["médio porte", "medio porte", "24 metros"], t: "Miúda: até 6 m. Médio porte: mais de 6 m e menos de 24 m. Grande porte (iate): 24 m ou mais." },
+      { kw: ["normam", "normas da autoridade"], t: "NORMAM = Normas da Autoridade Marítima, criadas com base na LESTA (Lei 9.537/97)." },
+      { kw: ["3200", "3.200", "valor máximo das multas"], t: "Pelo RLESTA (Decreto 2.596/98), as multas vão de R$ 40 a R$ 3.200." },
+      { kw: ["comerciais", "atividades comerciais"], t: "Embarcação de esporte e recreio não pode ser usada em atividade comercial." },
+      { kw: ["hidrojato", "moto aquática", "moto aquatica"], t: "Moto aquática não tem leme: só faz curva acelerada, porque quem direciona é o jato." },
       { kw: ["lesta", "9.537", "regulament"], t: "LESTA = Lei 9.537/97. RLESTA = Decreto 2.596/98, que a regulamenta (R de Regulamento)." },
       { kw: ["arrais"], t: "Arrais-Amador: navegação interior." },
       { kw: ["mestre"], t: "Mestre-Amador: navegação costeira, até 20 milhas da costa. Para fazer a prova, é preciso já ser Arrais." },

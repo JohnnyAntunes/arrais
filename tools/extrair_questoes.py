@@ -4,6 +4,7 @@ Fontes:
   - cap N.txt + cap N-resp.txt  (questionário DPC 1996, alternativas a-d, gabarito separado)
   - anexo.txt + anexo-resp.txt
   - S1..S4.pdf (simulados com alternativas A-E; a correta está em vermelho)
+  - simulado-ARRAIS-AMADOR-1.pdf, -2.pdf e Simulado-3.pdf (alternativas a-e, gabarito no final)
 
 Uso:  python tools/extrair_questoes.py
 Gera também tools/relatorio_extracao.txt com problemas encontrados.
@@ -251,6 +252,52 @@ def de_pdf():
     return qs
 
 
+# simulados com gabarito no final ("1 -D"): questões "N - enunciado" e alternativas "a) ..."
+SIMULADOS_GAB = [("simulado-ARRAIS-AMADOR-1.pdf", "sa1"), ("simulado-ARRAIS-AMADOR-2.pdf", "sa2"), ("Simulado-3.pdf", "sa3")]
+RE_QG = re.compile(r"^\s*(\d{1,2})\s*[-–]+\s*[-–]?\s*(.*)$")
+RE_AG = re.compile(r"^\s*([a-e])\s*\)\s*(.*)$")
+RE_GAB = re.compile(r"^\s*(\d{1,2})\s*[-–]\s*([A-E])\s*$")
+
+
+def de_pdf_gabarito():
+    import fitz  # PyMuPDF
+    qs = []
+    for nome, pref in SIMULADOS_GAB:
+        p = FONTE / nome
+        if not p.exists():
+            continue
+        linhas = [l for pg in fitz.open(p) for l in pg.get_text().splitlines() if l.strip()]
+        i_gab = max(i for i, l in enumerate(linhas) if l.strip().upper() == "GABARITO")
+        gab = {}
+        for l in linhas[i_gab + 1:]:
+            m = RE_GAB.match(l)
+            if m: gab[int(m.group(1))] = m.group(2).lower()
+        perg, cur, alt = [], None, None
+        for l in linhas[:i_gab]:
+            if l.strip().upper().startswith("SIMULADO ARRAIS"):
+                continue
+            m = RE_QG.match(l)
+            if m and (cur is None or len(cur["alts"]) >= 2) and int(m.group(1)) == (cur["num"] + 1 if cur else 1):
+                cur = {"num": int(m.group(1)), "enun": m.group(2), "alts": {}}
+                perg.append(cur); alt = None; continue
+            m = RE_AG.match(l)
+            if m and cur is not None:
+                alt = m.group(1); cur["alts"][alt] = m.group(2); continue
+            if cur is None:
+                continue
+            if alt: cur["alts"][alt] += " " + l.strip()
+            else: cur["enun"] += " " + l.strip()
+        for q in perg:
+            q["enun"] = limpa(q["enun"]); q["alts"] = {k: limpa(v) for k, v in q["alts"].items()}
+            letra = gab.get(q["num"])
+            if not letra or letra not in q["alts"] or len(q["alts"]) < 2:
+                RELATORIO.append(f"{nome} q{q['num']}: sem gabarito ou alternativas incompletas -> descartada"); continue
+            qs.append({"id": f"{pref}-{q['num']:03d}", "tema": classifica(q["enun"] + " " + " ".join(q["alts"].values())),
+                       "fonte": nome, "enunciado": q["enun"], "alternativas": q["alts"], "correta": letra})
+        RELATORIO.append(f"{nome}: {len(perg)} questões lidas, gabarito com {len(gab)} itens")
+    return qs
+
+
 # termos que dependem de norma que mudou desde 1996-2002 -> marcar para revisão
 REVISAR_KW = ["portaria", "0026/94", "normam-03", "normam 03", "rtm", "regulamento para o tráfego marítimo", "decreto 87", "ministério da marinha",
               "dpem", "cruzeiros", "reais", "r$", "ufir", "inscrição", "tie", "título de inscrição", "carteira de habilitação", "validade", "renova"]
@@ -264,9 +311,25 @@ def deduplica(qs):
             orig = chaves[k]
             orig.setdefault("tambem_em", []).append(q["fonte"])
             continue
+        # simulados novos: também descarta quase-duplicatas (mesma pergunta com redação levemente diferente)
+        if q["id"].startswith("sa") and q["id"] not in NAO_FUNDIR:
+            ne, nc = norm(q["enunciado"]), norm(q["alternativas"][q["correta"]])
+            parecida = next((o for o in finais if (o["id"] in QUASE_DUP.get(q["id"], ()) or
+                             difflib.SequenceMatcher(None, norm(o["enunciado"]), ne).ratio() > 0.86) and
+                             difflib.SequenceMatcher(None, norm(o["alternativas"][o["correta"]]), nc).ratio() > 0.8), None)
+            if parecida:
+                parecida.setdefault("tambem_em", []).append(q["fonte"])
+                RELATORIO.append(f"{q['id']}: quase igual a {parecida['id']} -> fundida")
+                continue
         chaves[k] = q
         finais.append(q)
     return finais
+
+
+# quase-duplicatas conferidas à mão que a similaridade automática não pega
+# parecidas no texto mas perguntas diferentes (cardinal sul x norte)
+NAO_FUNDIR = {"sa2-038"}
+QUASE_DUP = {"sa2-016": ("cap7-001",), "sa3-020": ("sa2-010",), "sa3-022": ("sa3-008",)}
 
 
 # ajustes manuais de tema (revisados um a um) e de revisão
@@ -275,6 +338,8 @@ TEMA_MANUAL = {
     "s1-015": "marinharia", "s1-018": "incendio", "s1-026": "sobrevivencia", "s1-034": "balizamento", "s1-038": "legislacao",
     "s2-019": "ripeam", "s2-024": "navegacao", "s2-028": "marinharia", "s2-032": "socorros",
     "s3-022": "navegacao", "s3-024": "ripeam", "s4-007": "marinharia", "s4-009": "legislacao", "s4-010": "ripeam", "s4-019": "marinharia",
+    "sa2-008": "socorros", "sa2-009": "legislacao", "sa2-024": "socorros", "sa2-018": "sobrevivencia", "sa2-034": "ripeam",
+    "sa3-008": "legislacao", "sa3-022": "legislacao", "sa3-013": "marinharia", "sa3-037": "balizamento", "sa1-010": "legislacao",
 }
 REVISAR_MANUAL = {
     "s4-018": "A diretriz atual (AHA/ILCOR) é de 100 a 120 compressões por minuto.",
@@ -290,10 +355,26 @@ REVISAR_MANUAL = {
     "cap8-016": "Pela NORMAM-211 atual, são de porte obrigatório o TIE (ou a PRPM, só acima de 100 AB) e a carteira do condutor (CHA). Hoje a alternativa 'documento de habilitação do condutor' também está correta.",
     "cap8-015": "Pela NORMAM-211 atual, barco de médio porte com 12 m ou mais leva 2 boias, pelo menos uma com retinida, e iluminação automática (fora da navegação interior). A norma atual não fala em fumígeno na boia.",
     "s2-010": "Pela NORMAM-211 atual, o colete classe V serve para esportes, embarcações miúdas e embarcações de médio porte na navegação interior. Hoje 'Miúdas' e 'De médio porte' também estão corretas.",
+    "sa1-025": "Questão ambígua: o gabarito do simulado marca 'evitar acúmulo de peso próximo à proa', mas carregar os pesos junto à quilha, perto de meia-nau, também está correto (é a regra básica de estabilidade).",
+    "sa3-010": "Desatualizada: a orientação atual é NÃO provocar vômito em caso de envenenamento ou intoxicação. Ligue para o CIATox (0800 722 6001) ou o SAMU (192) e siga a orientação deles.",
+    "sa1-005": "A orientação atual para afogado que não respira é iniciar ventilação e RCP, não tentar expelir água. Se ele respira, deite-o de lado (posição lateral de segurança) e aqueça-o.",
+    "sa2-005": "A apostila ENAG (com base na NORMAM) mostra outra insígnia para o Capitão-Amador: duas âncoras douradas com dois barretes dourados. Nenhuma alternativa corresponde a isso. As insígnias são de uso opcional.",
     "s1-021": "Pelo programa atual da prova (Anexo 5-A da NORMAM-211), o Arrais também estuda noções de estabilidade e o uso do GPS (GNSS). Hoje mais de uma alternativa está correta.",
+}
+# gabarito do simulado errado: letra correta e explicação
+CORRIGE_GABARITO = {
+    "sa1-021": ("e", "O gabarito original do simulado marca 'manobra restrita', mas está errado. Três esferas em linha vertical indicam embarcação encalhada (RIPEAM, regra 30). A de manobra restrita mostra esfera, losango e esfera."),
+    "sa3-038": ("d", "O gabarito original do simulado está errado. As luzes de bordo, de mastro e de alcançado são setorizadas (cada uma cobre um arco definido), e é isso que mostra para onde a embarcação está indo."),
 }
 # conferidas com a NORMAM-211/DPC de 2026 e corretas: saem da lista de revisão
 CONFERIDA = {
+    "sa1-010": "Conferida com a NORMAM-211 (2026): barcos a remo ou a vela podem navegar a partir de 100 m da linha de base; a motor, a partir de 200 m.",
+    "sa3-008": "Conferida com a NORMAM-211 (2026): o trânsito entre a praia e a linha de base é feito perpendicularmente a ela, abaixo de 3 nós.",
+    "sa3-022": "Conferida com a NORMAM-211 (2026): o trânsito entre a praia e a linha de base é feito perpendicularmente a ela, abaixo de 3 nós.",
+    "sa1-011": "Conferida com a NORMAM-211 (2026): lavrado o auto de infração, o infrator tem 15 dias úteis para apresentar defesa.",
+    "sa2-040": "Conferida com a NORMAM-211 (2026), item 7.10.3: passados 90 dias da apreensão sem regularização, a embarcação pode ser leiloada ou incorporada aos bens da União.",
+    "sa1-012": "Pela NORMAM-211 (2026), o material classe III é o fabricado para a navegação interior.",
+    "sa2-018": "A ração de água da balsa vem em latas de 350 ml, duas por dia para cada náufrago (700 ml). Não se bebe no primeiro dia.",
     "cap8-025": "Conferida com a NORMAM-211 (2026): a CHA vale 10 anos e se renova sem exame. Exceção: 5 anos para quem tem 65 anos ou mais.",
     "cap8-004": "Conferida com a NORMAM-211 (2026): o registro no Tribunal Marítimo, com a PRPM, é para embarcações com mais de 100 AB. As demais só são inscritas (TIE).",
     "cap8-027": "Conferida com a NORMAM-211 (2026), item 2.10.2: naufrágio e abandono cancelam a inscrição.",
@@ -304,7 +385,10 @@ CONFERIDA = {
 
 
 def main():
-    qs = de_txt() + de_pdf()
+    qs = de_txt() + de_pdf() + de_pdf_gabarito()
+    for q in qs:
+        if q["id"] in CORRIGE_GABARITO:
+            q["correta"] = CORRIGE_GABARITO[q["id"]][0]
     antes = len(qs)
     qs = deduplica(qs)
     RELATORIO.append(f"duplicadas removidas: {antes - len(qs)}")
@@ -320,6 +404,8 @@ def main():
                 q["nota"] = "Questão de material antigo: a norma pode ter mudado (hoje vale a NORMAM-211/DPC). Confira antes de confiar."
         if q["id"] in REVISAR_MANUAL:
             q["revisar"] = True; q["nota"] = REVISAR_MANUAL[q["id"]]
+        if q["id"] in CORRIGE_GABARITO:
+            q["correta"], q["nota"] = CORRIGE_GABARITO[q["id"]]
         if q["id"] in CONFERIDA:
             q["revisar"] = False; q["nota"] = CONFERIDA[q["id"]]
         assert q["correta"] in q["alternativas"]

@@ -1,10 +1,30 @@
-TOTAL: 417
-por fonte: {'cap 1.txt': 40, 'cap 2.txt': 40, 'cap 3.txt': 38, 'cap 4.txt': 20, 'cap 5.txt': 29, 'cap 6.txt': 30, 'cap 7.txt': 30, 'cap 8.txt': 28, 'anexo.txt': 32, 'S1.pdf': 39, 's2.pdf': 33, 's3.pdf': 28, 's4.pdf': 30}
-por tema: {'ripeam': 66, 'balizamento': 59, 'marinharia': 66, 'navegacao': 32, 'incendio': 53, 'socorros': 45, 'sobrevivencia': 42, 'legislacao': 54}
-marcadas p/ revisar: 31
+TOTAL: 491
+por fonte: {'cap 1.txt': 40, 'cap 2.txt': 40, 'cap 3.txt': 38, 'cap 4.txt': 20, 'cap 5.txt': 29, 'cap 6.txt': 30, 'cap 7.txt': 30, 'cap 8.txt': 28, 'anexo.txt': 32, 'S1.pdf': 39, 's2.pdf': 33, 's3.pdf': 28, 's4.pdf': 30, 'simulado-ARRAIS-AMADOR-1.pdf': 24, 'simulado-ARRAIS-AMADOR-2.pdf': 26, 'Simulado-3.pdf': 24}
+por tema: {'ripeam': 72, 'balizamento': 73, 'marinharia': 78, 'navegacao': 32, 'incendio': 65, 'socorros': 54, 'sobrevivencia': 50, 'legislacao': 67}
+marcadas p/ revisar: 34
 
 cap 5.txt q8: questão vazia ou incompleta -> descartada
 cap 8.txt q5: conteúdo fora de uso (Classificação fora de uso D - Alto-mar 3 - A vela j - Esp. e) -> descartada
 cap 8.txt q26: questão vazia ou incompleta -> descartada
 s5.pdf: idêntico a S1.pdf -> ignorado
-duplicadas removidas: 30
+simulado-ARRAIS-AMADOR-1.pdf: 40 questões lidas, gabarito com 40 itens
+simulado-ARRAIS-AMADOR-2.pdf: 40 questões lidas, gabarito com 40 itens
+Simulado-3.pdf: 40 questões lidas, gabarito com 40 itens
+sa1-003: quase igual a s4-003 -> fundida
+sa1-005: quase igual a cap7-023 -> fundida
+sa1-014: quase igual a s2-003 -> fundida
+sa1-021: quase igual a s3-008 -> fundida
+sa1-033: quase igual a s1-036 -> fundida
+sa2-015: quase igual a s2-030 -> fundida
+sa2-016: quase igual a cap7-001 -> fundida
+sa2-017: quase igual a cap7-021 -> fundida
+sa2-022: quase igual a cap5-018 -> fundida
+sa2-035: quase igual a cap2-012 -> fundida
+sa3-006: quase igual a cap3-030 -> fundida
+sa3-020: quase igual a sa2-010 -> fundida
+sa3-021: quase igual a s3-005 -> fundida
+sa3-022: quase igual a sa3-008 -> fundida
+sa3-032: quase igual a s1-004 -> fundida
+sa3-036: quase igual a cap2-040 -> fundida
+sa3-038: quase igual a cap1-039 -> fundida
+duplicadas removidas: 76

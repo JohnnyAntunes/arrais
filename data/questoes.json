@@ -42,6 +42,9 @@
    "d": "A que avistar a outra pelo seu bombordo, isto é, a que vê a luz verde"
   },
   "correta": "d",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -105,6 +108,9 @@
    "d": "A que vem contra a corrente deverá se posicionar na margem de bombordo mais próxima, e a outra no meio do rio, não havendo preferência de manobra entre elas"
   },
   "correta": "c",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -334,7 +340,8 @@
   },
   "correta": "d",
   "tambem_em": [
-   "s3.pdf"
+   "s3.pdf",
+   "simulado-ARRAIS-AMADOR-1.pdf"
   ],
   "revisar": false
  },
@@ -594,6 +601,9 @@
    "d": "Setorizadas para melhor identificar o movimento da embarcação, à noite"
   },
   "correta": "d",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -795,6 +805,9 @@
    "d": "Amarela"
   },
   "correta": "a",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -960,6 +973,9 @@
    "d": "Perigo isolado"
   },
   "correta": "a",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -1215,6 +1231,9 @@
    "d": "Apenas um auxílio nas manobras de socorro de embarcações, em águas restritas"
   },
   "correta": "a",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -1356,7 +1375,8 @@
   "tambem_em": [
    "s2.pdf",
    "s3.pdf",
-   "s4.pdf"
+   "s4.pdf",
+   "Simulado-3.pdf"
   ],
   "revisar": false
  },
@@ -1448,6 +1468,9 @@
    "d": "Boreste, bombordo e trim"
   },
   "correta": "a",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -1493,6 +1516,9 @@
    "d": "Almirantado"
   },
   "correta": "c",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -1584,7 +1610,8 @@
   },
   "correta": "a",
   "tambem_em": [
-   "s3.pdf"
+   "s3.pdf",
+   "Simulado-3.pdf"
   ],
   "revisar": false
  },
@@ -2186,6 +2213,9 @@
    "d": "Extintores portáteis"
   },
   "correta": "d",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -2291,6 +2321,9 @@
    "d": "Que ocorre em líquidos inflamáveis"
   },
   "correta": "d",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -2351,6 +2384,9 @@
    "d": "Apertar o gatilho e direcioná-lo sobre os líquidos inflamáveis"
   },
   "correta": "a",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -2472,7 +2508,8 @@
   },
   "correta": "b",
   "tambem_em": [
-   "s3.pdf"
+   "s3.pdf",
+   "simulado-ARRAIS-AMADOR-1.pdf"
   ],
   "revisar": true
  },
@@ -2504,6 +2541,9 @@
    "d": "Sistemas existente apenas em navios de grande porte"
   },
   "correta": "a",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -2804,6 +2844,9 @@
    "d": "Ser afastada do contato com a corrente elétrica utilizando material não condutor de eletricidade"
   },
   "correta": "d",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -2984,6 +3027,9 @@
    "d": "Operações de emergência a vítimas, em acidentes de trânsito"
   },
   "correta": "b",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -2999,6 +3045,9 @@
    "d": "Para ser utilizado, como meio de flutuação, quando o passageiro desejar pelar na água, para nadar um pouco"
   },
   "correta": "a",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3209,6 +3258,10 @@
    "d": "Dividir os pesos entre as laterais da embarcação"
   },
   "correta": "a",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf",
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3302,6 +3355,9 @@
    "d": "Como brinquedo"
   },
   "correta": "b",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3333,7 +3389,8 @@
   },
   "correta": "a",
   "tambem_em": [
-   "s4.pdf"
+   "s4.pdf",
+   "simulado-ARRAIS-AMADOR-1.pdf"
   ],
   "revisar": true
  },
@@ -3743,6 +3800,9 @@
    "d": "Termo de responsabilidade"
   },
   "correta": "d",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3803,6 +3863,9 @@
    "d": "5 anos, renovável sem obrigatoriedade de exames"
   },
   "correta": "c",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -4403,6 +4466,9 @@
    "e": "É o conjunto de boias, pilares e balizas, que servem para indicar um caminho em terra desde a praia até o interior"
   },
   "correta": "b",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -4438,7 +4504,8 @@
   },
   "correta": "c",
   "tambem_em": [
-   "s4.pdf"
+   "s4.pdf",
+   "simulado-ARRAIS-AMADOR-2.pdf"
   ],
   "revisar": false
  },
@@ -4859,6 +4926,9 @@
    "e": "Preto e branco"
   },
   "correta": "c",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -4892,6 +4962,9 @@
    "e": "Mestre-arrais"
   },
   "correta": "a",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -4985,6 +5058,9 @@
    "e": "Ventiladores portáteis"
   },
   "correta": "a",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5196,6 +5272,9 @@
    "e": "Cento e oitenta dias"
   },
   "correta": "a",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5352,6 +5431,9 @@
    "e": "Quando estiver em locais onde haja perigo de furto ou roubo"
   },
   "correta": "c",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5384,7 +5466,8 @@
   "correta": "e",
   "tambem_em": [
    "s3.pdf",
-   "s4.pdf"
+   "s4.pdf",
+   "Simulado-3.pdf"
   ],
   "revisar": false
  },
@@ -5402,7 +5485,8 @@
   },
   "correta": "b",
   "tambem_em": [
-   "s4.pdf"
+   "s4.pdf",
+   "Simulado-3.pdf"
   ],
   "revisar": false
  },
@@ -5539,6 +5623,9 @@
    "e": "Arrastando"
   },
   "correta": "c",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5584,6 +5671,9 @@
    "e": "Com capacidade de manobra restrita"
   },
   "correta": "b",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5615,7 +5705,8 @@
   },
   "correta": "d",
   "tambem_em": [
-   "s4.pdf"
+   "s4.pdf",
+   "Simulado-3.pdf"
   ],
   "revisar": false
  },
@@ -5632,6 +5723,10 @@
    "e": "Folgando primeiro os cabos de ré e, após, folgando os de vante lentamente"
   },
   "correta": "c",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf",
+   "Simulado-3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5693,6 +5788,9 @@
    "e": "Cabos elétricos antichama"
   },
   "correta": "d",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5934,6 +6032,9 @@
    "e": "Força humana"
   },
   "correta": "a",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -6160,6 +6261,9 @@
    "e": "Mudará para melhor"
   },
   "correta": "b",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -6338,6 +6442,1136 @@
    "c": "Boreste é o lado esquerdo da embarcação,bombordo é o lado direito da embarcação, avante fica na frente e a ré fica atrás",
    "d": "Alheta é um dos bordos da embarcação, boreste é o lado direito da embarcação, bombordo é o lado esquerdo da embarcação",
    "e": "Través é um dos bordos da embarcação, boreste é o lado direito da embarcação, bombordo é o lado esquerdo da embarcação"
+  },
+  "correta": "b",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sa1-001",
+  "tema": "socorros",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "A vítima de hemorragia deve ser aquecida para:",
+  "alternativas": {
+   "a": "Aumentar a pressão sanguínea",
+   "b": "Alimentar o calor",
+   "c": "Evitar sangramento",
+   "d": "Evitar o estado de choque",
+   "e": "Melhorar seu conforto"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa1-002",
+  "tema": "sobrevivencia",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "O dispositivo utilizado pelo náufrago para chamar a atenção, à noite, chama-se:",
+  "alternativas": {
+   "a": "Fumígeno",
+   "b": "Luz estroboscópica",
+   "c": "Heliógrafo",
+   "d": "Apito",
+   "e": "Foguete pirotécnico"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa1-006",
+  "tema": "legislacao",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Qual das proposições abaixo não está correta, com relação ao uso de embarcação de esporte e recreio:",
+  "alternativas": {
+   "a": "O seu uso para atividades comerciais",
+   "b": "A sua condução por um profissional da Marinha Mercante, devidamente habilitado",
+   "c": "A sua condução por um Marítimo Regional, devidamente habilitado",
+   "d": "O seu empréstimo a uma pessoa habilitada responsável",
+   "e": "O seu empréstimo a um oficial da Marinha do Brasil, sendo esse do Corpo da Armada"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa1-008",
+  "tema": "legislacao",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "A embarcação estrangeira que apresentar irregularidades representando ameaça de danos ao meio ambiente, a tripulação, a terceiros ou a segurança do tráfego aquaviário, pode ser ordenada a:",
+  "alternativas": {
+   "a": "Assinar um termo de responsabilidade",
+   "b": "Entrar em quarentena",
+   "c": "Sair das águas jurisdicionais",
+   "d": "Pagar uma multa estipulada pela autoridade marítima",
+   "e": "Repatriar a tripulação"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sa1-010",
+  "tema": "legislacao",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Considerando as áreas seletivas para navegação, definidas pela NORMAM 03, as embarcações utilizando propulsor a remo ou a vela poderão trafegar a partir de:",
+  "alternativas": {
+   "a": "100 metros da linha base",
+   "b": "50 metros da linha básica",
+   "c": "150 metros da praia",
+   "d": "20 metros da praia",
+   "e": "200 metros da linha base"
+  },
+  "correta": "a",
+  "revisar": false,
+  "nota": "Conferida com a NORMAM-211 (2026): barcos a remo ou a vela podem navegar a partir de 100 m da linha de base; a motor, a partir de 200 m."
+ },
+ {
+  "id": "sa1-011",
+  "tema": "legislacao",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Após lavrado o auto de infração, o infrator disporá de:",
+  "alternativas": {
+   "a": "7 (sete) dias úteis para apresentar sua defesa",
+   "b": "30 (trinta) dias úteis de prazo para apresentar sua defesa",
+   "c": "60 (sessenta) dias úteis de prazo para apresentar sua defesa",
+   "d": "30 (trinta) dias corridos de prazo para apresentar sua defesa",
+   "e": "15 (quinze) dias úteis de prazo para apresentar sua defesa"
+  },
+  "correta": "e",
+  "revisar": false,
+  "nota": "Conferida com a NORMAM-211 (2026): lavrado o auto de infração, o infrator tem 15 dias úteis para apresentar defesa."
+ },
+ {
+  "id": "sa1-012",
+  "tema": "sobrevivencia",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "As balsas salva-vidas empregadas em embarcações que operam em águas restritas são classificadas como:",
+  "alternativas": {
+   "a": "CLASSE 1",
+   "b": "CLASSE 3",
+   "c": "CLASSE 2",
+   "d": "CLASSE 4",
+   "e": "CLASSE 5"
+  },
+  "correta": "b",
+  "revisar": false,
+  "nota": "Pela NORMAM-211 (2026), o material classe III é o fabricado para a navegação interior."
+ },
+ {
+  "id": "sa1-017",
+  "tema": "incendio",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Qual dos procedimentos citados abaixo não será adequado quando ocorrer um incêndio a bordo da embarcação:",
+  "alternativas": {
+   "a": "Colocar as pessoas a barlavento das chamas, fazendo com que as mesmas coloquem colete salva-vidas",
+   "b": "Informar as outras embarcações a sua situação de perigo",
+   "c": "Abandonar imediatamente a embarcação sem tentar combater o incêndio devido ao risco de explosão",
+   "d": "Tentar combater o incêndio utilizando o extintor portátil existente a bordo",
+   "e": "Guinar a embarcação de maneira que as chamas se afastem das pessoas"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sa1-020",
+  "tema": "ripeam",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Embarcação menor que 50 metros de comprimento exibindo uma luz branca onde melhor possa ser visto, está:",
+  "alternativas": {
+   "a": "Fundeada",
+   "b": "Manobra restrita",
+   "c": "Com carga perigosa",
+   "d": "Navegando",
+   "e": "Sem governo"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa1-022",
+  "tema": "ripeam",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Uma embarcação, à noite, exibindo três luzes circulares verdes, formando um triangulo, além das luzes de navegação, há que se ter atenção porque será uma embarcação:",
+  "alternativas": {
+   "a": "Em operação de mergulho",
+   "b": "Em operações submarinas",
+   "c": "Engajada na pesca",
+   "d": "Em operações de remoção de minas",
+   "e": "Em operações de dragagem"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa1-024",
+  "tema": "balizamento",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Marcas de tope do sinal cardinal norte são:",
+  "alternativas": {
+   "a": "Dois cones pretos, lado a lado, com os vértices para cima",
+   "b": "Dois cones pretos, um sobre o outro base a base",
+   "c": "Dois cones pretos, um sobre o outro, com os vértices para cima",
+   "d": "Dois cones pretos, um sobre o outro ponta a ponta",
+   "e": "Dois cones pretos, um sobre o outro, com os vértices para baixo"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sa1-025",
+  "tema": "marinharia",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Em relação à distribuição de peso a bordo, é correto afirmar que:",
+  "alternativas": {
+   "a": "Devemos retirar pesos das partes baixas do barco",
+   "b": "Devemos manter todos os tanques com líquidos a meia carga",
+   "c": "Devemos começar a carregar os pesos colocando-os junto à quilha, próximo a meia-nau",
+   "d": "Devemos colocar todos os pesos preferencialmente nas partes altas do barco",
+   "e": "Devemos evitar acúmulo de peso próximo à proa"
+  },
+  "correta": "e",
+  "revisar": true,
+  "nota": "Questão ambígua: o gabarito do simulado marca 'evitar acúmulo de peso próximo à proa', mas carregar os pesos junto à quilha, perto de meia-nau, também está correto (é a regra básica de estabilidade)."
+ },
+ {
+  "id": "sa1-026",
+  "tema": "ripeam",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "De acordo com o Regulamento Internacional Para Evitar o Abalroamentos no Mar (RIPEAM), em rumos cruzados, com risco de abalroamento, entre um barco a vela e um barco a motor, como devem proceder as embarcações?",
+  "alternativas": {
+   "a": "Somente o barco a vela manobra",
+   "b": "Ambas desviam para bombordo",
+   "c": "Ambas desviam para boreste",
+   "d": "Ambas mantêm o rumo e a velocidade",
+   "e": "Somente o barco a motor manobra"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa1-027",
+  "tema": "marinharia",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Diz-se que um barco com muito peso na proa e popa e pouco peso na meia nau está correndo risco no meio em caso de enfrentar ondas fortes e altas. Nesta situação diz-se que ele está com:",
+  "alternativas": {
+   "a": "Alquebramento",
+   "b": "Desgovernada",
+   "c": "Aprumado",
+   "d": "Trimado",
+   "e": "Contra-alquebramento"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa1-028",
+  "tema": "sobrevivencia",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "O colete salva-vidas deve ser vestido:",
+  "alternativas": {
+   "a": "Com a parte flutuante para a frente, por cima das roupas",
+   "b": "Com a parte flutuante para a frente, por baixo das roupas",
+   "c": "Com a parte flutuante para trás, por cima das roupas",
+   "d": "Com a parte flutuante para trás, após retirar as roupas",
+   "e": "Com a parte flutuante para frente, após retirar as roupas"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa1-029",
+  "tema": "incendio",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "O extintor de espuma química atua no foco de incêndio basicamente pelo princípio de:",
+  "alternativas": {
+   "a": "Abafamento",
+   "b": "Retirada",
+   "c": "Resfriamento",
+   "d": "Espalhamento",
+   "e": "Quebra de reação em cadeia"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa1-030",
+  "tema": "legislacao",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "O valor máximo das multas previsto no Decreto 2.596/98 – RELESTA, é:",
+  "alternativas": {
+   "a": "5200",
+   "b": "3200",
+   "c": "4200",
+   "d": "6200",
+   "e": "7200"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa1-031",
+  "tema": "incendio",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Qual a razão para NÃO utilizarmos água num incêndio classe B?",
+  "alternativas": {
+   "a": "A água não afasta o oxigênio da reação química",
+   "b": "A água causaria danos ao material em chamas",
+   "c": "A água espalha ainda mais o combustível e aumentaria o fogo",
+   "d": "A água não consegue resfriar o combustível",
+   "e": "A água nos daria um choque elétrico neste tipo de incêndio"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sa1-034",
+  "tema": "socorros",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Em uma queimadura de 3º grau:",
+  "alternativas": {
+   "a": "A derme foi completamente destruída",
+   "b": "A superfície é macia e molhada",
+   "c": "A característica é a presença de bolhas",
+   "d": "A derme fica avermelhada e levemente sensível",
+   "e": "Não há dor"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa1-035",
+  "tema": "incendio",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "A bordo de seu barco de lazer (motorizado), qual o combustível mais perigoso e mais inflamável, sendo, portanto, motivo de cuidados especiais?",
+  "alternativas": {
+   "a": "Madeira",
+   "b": "Combustíveis líquidos",
+   "c": "Papéis",
+   "d": "Fibra de vidro",
+   "e": "Painéis elétricos"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa1-036",
+  "tema": "legislacao",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "A quantidade máxima de pessoas autorizadas a embarcar, incluindo a tripulação é chamada:",
+  "alternativas": {
+   "a": "Guarnição",
+   "b": "Capacidade máxima",
+   "c": "Efetivo",
+   "d": "Lotação",
+   "e": "Tripulação"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa1-037",
+  "tema": "socorros",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Antes de aplicar respiração artificial numa vitima com parada respiratória é recomendado:",
+  "alternativas": {
+   "a": "Verificar se a pressão arterial esta alta",
+   "b": "Limpar a boca da vitima de possíveis bactérias antes de soprar a sua boca",
+   "c": "Verificar se os batimentos cardíacos estão muito rápidos",
+   "d": "Desobstruir as vias aéreas superiores",
+   "e": "Desobstruir a saída de ar pelo nariz"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa1-038",
+  "tema": "incendio",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Ao usarmos um extintor portátil devemos dirigir o jato que contém o produto químico:",
+  "alternativas": {
+   "a": "Todas as partes da chamas",
+   "b": "Meia altura das chamas",
+   "c": "Parte inferior do combustível em chamas",
+   "d": "A base das chamas",
+   "e": "A parte alta das chamas"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa1-039",
+  "tema": "balizamento",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "As boias que indicam um quadrante (norte, sul, leste, oeste) seguro onde o navegante deve seguir:",
+  "alternativas": {
+   "a": "Sinais laterais",
+   "b": "Sinais de águas seguras",
+   "c": "Sinais especiais",
+   "d": "Sinais cardinais",
+   "e": "Sinais de perigo isolado"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa2-001",
+  "tema": "marinharia",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Um barco atracado em local de grande amplitude de maré deve ter o cuidado de:",
+  "alternativas": {
+   "a": "Manter as espias tesadas na maré baixa",
+   "b": "Manter as espias folgadas na maré alta",
+   "c": "Sempre folgar as espias em qualquer situação",
+   "d": "Controlar a tensão das espias de acordo com a maré",
+   "e": "Sempre tesar as espias em qualquer situação"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa2-002",
+  "tema": "marinharia",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Um corpo total ou parcialmente mergulhado num líquido é submetido à ação de uma força de intensidade igual ao peso do volume do líquido deslocado pelo corpo, de direção vertical, do sentido de baixo para cima, esta se referindo a (ao):",
+  "alternativas": {
+   "a": "Lei de Newton",
+   "b": "Peso na água doce, que é diferente na água salgada",
+   "c": "Empuxo, que é igual ao deslocamento",
+   "d": "Principio de Torricelli",
+   "e": "Pressão no casco dividida pelo volume do casco"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sa2-003",
+  "tema": "socorros",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Uma pessoa que passou longo tempo em ambientes muito aquecidos, poderá ser vítima de:",
+  "alternativas": {
+   "a": "Hipotermia",
+   "b": "Intermação",
+   "c": "Choque anafilático",
+   "d": "Hemostasia",
+   "e": "Reação"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa2-004",
+  "tema": "incendio",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Na lancha a um incêndio a bordo e a existência de vento no momento do incêndio, é correto afirmar que:",
+  "alternativas": {
+   "a": "O vento propaga o fogo",
+   "b": "O vento aumenta a possibilidade de um inicio de incêndio",
+   "c": "O vento apaga o fogo",
+   "d": "O vento não influencia o fogo",
+   "e": "O vento auxilia os tripulantes a extinguir o incêndio"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa2-005",
+  "tema": "legislacao",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "O símbolo da categoria de Capitão-Amador, que poderá ser bordado ou pintado nas lapelas, camisetas ou boné, constituído de:",
+  "alternativas": {
+   "a": "Uma estrela dourada",
+   "b": "Quatro estrelas douradas",
+   "c": "Uma âncora dourada",
+   "d": "Duas estrelas douradas",
+   "e": "Três estrelas douradas"
+  },
+  "correta": "e",
+  "revisar": true,
+  "nota": "A apostila ENAG (com base na NORMAM) mostra outra insígnia para o Capitão-Amador: duas âncoras douradas com dois barretes dourados. Nenhuma alternativa corresponde a isso. As insígnias são de uso opcional."
+ },
+ {
+  "id": "sa2-006",
+  "tema": "marinharia",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Para arrancarmos a âncora (suspender) devemos posicionar o barco de forma que a amarra esteja na posição:",
+  "alternativas": {
+   "a": "Perpendicular",
+   "b": "Horizontal",
+   "c": "Inclinada para ré",
+   "d": "Inclinada para vante",
+   "e": "Vertical"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa2-007",
+  "tema": "incendio",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Por que razão a água combate o fogo por resfriamento?",
+  "alternativas": {
+   "a": "Molha os combustíveis eliminando o comburente",
+   "b": "Reduz a temperatura do ambiente",
+   "c": "Retira o material aquecido da área",
+   "d": "Reduz a temperatura do oxigênio",
+   "e": "Abaixa a temperatura de ignição"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa2-008",
+  "tema": "socorros",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Posso imobilizar uma perna ou braço quebrado aplicando uma técnica chamada de:",
+  "alternativas": {
+   "a": "Talas com gaze e esparadrapo, e algo rígido",
+   "b": "Envolvimento cirúrgico",
+   "c": "Enrolamento",
+   "d": "Redução óssea",
+   "e": "Tensionamento muscular"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa2-009",
+  "tema": "legislacao",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Segundo o artigo 4º da Lei Federal 9.537/97 – LESTE – a Autoridade Marítima tem poderes para criar normas complementares para regulamentar diversos aspectos da navegação. Estas Normas da Autoridade Maritima são chamadas de:",
+  "alternativas": {
+   "a": "NORMB",
+   "b": "NORTEC",
+   "c": "NORIP",
+   "d": "NPCP",
+   "e": "NORMAM"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa2-010",
+  "tema": "incendio",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "A reação química que ocorre com a presença do combustível, do comburente, da temperatura de ignição, do desprendimento de luz e calor, chama-se:",
+  "alternativas": {
+   "a": "Ebulição",
+   "b": "Ignição",
+   "c": "Combustão",
+   "d": "Evaporação",
+   "e": "Oxidação"
+  },
+  "correta": "c",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sa2-011",
+  "tema": "incendio",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "A temperatura mínima na qual um combustível desprende gases suficientes para serem inflamados por uma fonte externa de calor, mas não em quantidade suficiente para manter a combustão chama-se:",
+  "alternativas": {
+   "a": "Temperatura de ignição",
+   "b": "Ponto de fulgor",
+   "c": "Ponto de orvalho",
+   "d": "Ponto de ebulição",
+   "e": "Ponto de detonação"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa2-012",
+  "tema": "socorros",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "A primeira providencia do navegante diante de uma pessoa gravemente acidentada a bordo, devera ser:",
+  "alternativas": {
+   "a": "Verificar a respiração",
+   "b": "Aliviar a dor",
+   "c": "Verificar os batimentos cardíacos",
+   "d": "Aplicar massagem cardíaca",
+   "e": "Verificar as queimaduras"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa2-013",
+  "tema": "ripeam",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "De acordo com o Regulamento Internacional Para Evitar Abalroamentos no Mar (RIPEAM), durante a noite, quando você avista uma forte luz encarnada vinda da direção de uma embarcação, provavelmente, um artefato pirotécnico, o que significa?",
+  "alternativas": {
+   "a": "Que a embarcação está com manobra restrita",
+   "b": "Que a embarcação está com manobra restrita devido a seu calado",
+   "c": "Que a embarcação está em perigo e necessita de auxilio",
+   "d": "Que é uma manobra com aeronaves"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sa2-014",
+  "tema": "marinharia",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "É correto afirmar que à medida que vamos retirando peso de bordo:",
+  "alternativas": {
+   "a": "A borda livre e o calado permanecem inalterados",
+   "b": "Somente a borda livre aumenta",
+   "c": "Somente o calado aumenta",
+   "d": "A bordo livre diminui e o calado aumenta",
+   "e": "A borda livre aumenta e o calado diminui"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa2-018",
+  "tema": "sobrevivencia",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Em naufrágios, a quantidade de água estipulada, na Marinha do Brasil, é de:",
+  "alternativas": {
+   "a": "500 ml por dia por pessoa",
+   "b": "700 ml por dia por pessoa",
+   "c": "350 ml por dia por pessoa",
+   "d": "1000 ml por dia por pessoa",
+   "e": "2000 ml por dia por pessoa"
+  },
+  "correta": "b",
+  "revisar": false,
+  "nota": "A ração de água da balsa vem em latas de 350 ml, duas por dia para cada náufrago (700 ml). Não se bebe no primeiro dia."
+ },
+ {
+  "id": "sa2-019",
+  "tema": "sobrevivencia",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "O dispositivo utilizado pelo náufrago para chamar a atenção, de uso diurno, chama-se:",
+  "alternativas": {
+   "a": "Fumígeno",
+   "b": "Foguete pirotécnico",
+   "c": "Foguete de luz vermelha",
+   "d": "Apito",
+   "e": "Luz estroboscópica"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa2-021",
+  "tema": "sobrevivencia",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Além de outros fatores, a sobrevivência do náufrago depende do período de permanência em função da temperatura da água do mar. No que diz respeito à temperatura ambiente (temperatura do ar), seus efeitos sobre o pessoal estão intimamente ligados:",
+  "alternativas": {
+   "a": "As nuvens",
+   "b": "As correntes marítimas",
+   "c": "A pressão atmosférica",
+   "d": "A velocidade do vento",
+   "e": "Aos sistemas frontais"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa2-024",
+  "tema": "socorros",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Para imobilizar o braço, eu devo deixa-lo:",
+  "alternativas": {
+   "a": "Não há preocupação quanto a posição",
+   "b": "Esticado",
+   "c": "Dobrado, junto ao corpo",
+   "d": "Na posição que quebrou",
+   "e": "Em qualquer posição"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sa2-026",
+  "tema": "socorros",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Como aplicar o torniquete?",
+  "alternativas": {
+   "a": "Utilizando qualquer material isolante, juntamente com uma pomada anti-inflamatória",
+   "b": "Utilizando uma madeira amarrada no local, por tiras de pano grosso",
+   "c": "Utilizando um pano grande sobre pressão, no local da hemorragia",
+   "d": "Utilizando um cabo de fibra sobre pressão, no local da hemorragia",
+   "e": "Pano, por meio de um nó e torcendo-o, a pressão do pano interromperá a hemorragia"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa2-028",
+  "tema": "balizamento",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "A marca de tope do sinal de águas seguras é:",
+  "alternativas": {
+   "a": "Um triângulo encarnado",
+   "b": "Um triângulo verde",
+   "c": "Uma esfera encarnada",
+   "d": "Um triângulo preto",
+   "e": "Uma esfera branca"
+  },
+  "correta": "c",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sa2-030",
+  "tema": "marinharia",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Uma embarcação com um hélice apenas, com rotação no sentido anti-horário, com leme a meio, e em movimento para vante tende a guinar para:",
+  "alternativas": {
+   "a": "Boreste rapidamente",
+   "b": "Bombordo lentamente",
+   "c": "Boreste muito lentamente",
+   "d": "Boreste lentamente",
+   "e": "Bombordo muito rapidamente"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa2-034",
+  "tema": "ripeam",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "O termo \"embarcação com capacidade de manobra restrita\" designa uma embarcação que:",
+  "alternativas": {
+   "a": "Devido a natureza dos seus serviços, se encontra restrita em sua capacidade de manobrar",
+   "b": "Esta com limitação de velocidade",
+   "c": "Está com avarias na âncora",
+   "d": "Está sem propulsão",
+   "e": "Está com seu leme inoperante"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa2-037",
+  "tema": "balizamento",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "No balizamento de uma hidrovia um sinal \"X\" significa:",
+  "alternativas": {
+   "a": "Trocar de margem",
+   "b": "Bifurcação de canal",
+   "c": "Seguir no meio do canal",
+   "d": "Seguir margem",
+   "e": "Proibido parar"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa2-038",
+  "tema": "balizamento",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "As marcas de tope do sinal cardinal sul são:",
+  "alternativas": {
+   "a": "Dois cones pretos, um sobre o outro, com vértices para cima",
+   "b": "Dois cones pretos, um sobre o outro, com os vértices para baixo",
+   "c": "Dois cones pretos, um sobre o outro ponta a ponta",
+   "d": "Dois cones pretos, um sobre o outro base a base",
+   "e": "Dois cones pretos, lado a lado, com os vértices para cima"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa2-039",
+  "tema": "sobrevivencia",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "A Cobertura da balsa salva-vidas é de:",
+  "alternativas": {
+   "a": "Cor alaranjada para facilitar o avistamento",
+   "b": "Fibra de vidro para resistir às intempéries",
+   "c": "Cor branca para aquecer pouco",
+   "d": "Cor azul para combinar com o mar",
+   "e": "Lona amarela para afastar tubarões"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa2-040",
+  "tema": "legislacao",
+  "fonte": "simulado-ARRAIS-AMADOR-2.pdf",
+  "enunciado": "Caso a irregularidade determinante da apreensão da embarcação não seja regularizada em 90 dias, a embarcação:",
+  "alternativas": {
+   "a": "Será leiloada ou incorporada aos bens da União",
+   "b": "Terá sua inscrição cancelada",
+   "c": "Não poderá mais navegar",
+   "d": "Será desmanchada",
+   "e": "Será expropriada"
+  },
+  "correta": "a",
+  "revisar": false,
+  "nota": "Conferida com a NORMAM-211 (2026), item 7.10.3: passados 90 dias da apreensão sem regularização, a embarcação pode ser leiloada ou incorporada aos bens da União."
+ },
+ {
+  "id": "sa3-002",
+  "tema": "legislacao",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "O comandante, no exercício de suas funções e para a garantia da segurança das pessoas, da embarcação e da carga transportada, pode:",
+  "alternativas": {
+   "a": "Ordenar o desembarque de qualquer pessoa",
+   "b": "Multar qualquer tripulante ou passageiro",
+   "c": "Encalhar a embarcação",
+   "d": "Abandonar o barco",
+   "e": "Dispensar o prático"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa3-003",
+  "tema": "legislacao",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Trafegar em área reservada a banhistas poderá suspender o Certificado de Habilitação por até:",
+  "alternativas": {
+   "a": "180 dias",
+   "b": "120 dias",
+   "c": "60 dias",
+   "d": "90 dias",
+   "e": "30 dias"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sa3-005",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "No balizamento fluvial e lacustre, caso uma travessia mais difícil ou um trecho do rio realmente critico à navegação exijam sinais luminosos, os sinais da margem direita exibirão:",
+  "alternativas": {
+   "a": "Luz alternada branca e encarnada",
+   "b": "Luz branca",
+   "c": "Luz verde",
+   "d": "Luz amarela",
+   "e": "Luz encarnada"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sa3-008",
+  "tema": "legislacao",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Embarcações de propulsão a motor ou à vela poderão se aproximar da linha base para fundear, caso não haja nenhum dispositivo contrário estabelecido pela autoridade competente. Toda aproximação deverá ser feita:",
+  "alternativas": {
+   "a": "Perpendicular à linha base e com velocidade até 6 (seis) nós, preservando a segurança dos banhistas",
+   "b": "Paralela a linha base e com velocidade não superior a 3 (três) nós, preservando a segurança dos banhistas",
+   "c": "Paralela a linha base e com velocidade não superior a 5 (cinco) nós, preservando a segurança dos banhistas",
+   "d": "Em qualquer direção em relação à linha base e com velocidade não superior a 6 (seis) nós, preservando a segurança dos banhistas",
+   "e": "Perpendicular à linha base e com velocidade não superior a 3 (três) nós, preservando a segurança dos banhistas"
+  },
+  "correta": "e",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
+  "revisar": false,
+  "nota": "Conferida com a NORMAM-211 (2026): o trânsito entre a praia e a linha de base é feito perpendicularmente a ela, abaixo de 3 nós."
+ },
+ {
+  "id": "sa3-009",
+  "tema": "incendio",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "O incêndio de classe C é aquele que ocorre em:",
+  "alternativas": {
+   "a": "Metais",
+   "b": "Madeiras e papeis",
+   "c": "Materiais elétricos desenergizados",
+   "d": "Óleos e graxas",
+   "e": "Materiais elétricos quando energizados"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa3-010",
+  "tema": "socorros",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Há casos de envenenamento que precisamos fazer a vitima vomitar. Para isso, podemos efetuar o seguinte procedimento:",
+  "alternativas": {
+   "a": "Ministrar purgantes para a vitima",
+   "b": "Ministrar analgésicos para a vitima",
+   "c": "Dar pequenos socos no estômago",
+   "d": "Ministrar laxantes para a vitima",
+   "e": "Provocar a garganta com uma haste"
+  },
+  "correta": "e",
+  "revisar": true,
+  "nota": "Desatualizada: a orientação atual é NÃO provocar vômito em caso de envenenamento ou intoxicação. Ligue para o CIATox (0800 722 6001) ou o SAMU (192) e siga a orientação deles."
+ },
+ {
+  "id": "sa3-011",
+  "tema": "legislacao",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Para efeitos legais, uma embarcação com comprimento inferior a 24 metros e que não se encaixe no conceito de embarcação miúda é chamada de:",
+  "alternativas": {
+   "a": "Iate",
+   "b": "Embarcação de esporte e recreio",
+   "c": "Embarcação de uso restrito",
+   "d": "Embarcação de médio porte",
+   "e": "Embarcação de grande porte"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa3-012",
+  "tema": "incendio",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Qual é o agente extintor que foi banido de uso no ano de 2000, sendo proibido o seu uso, por causar malefícios à camada de ozônio da atmosfera?",
+  "alternativas": {
+   "a": "Gás halon",
+   "b": "Gás carbônico",
+   "c": "Monóxido de carbono",
+   "d": "Pó químico",
+   "e": "Espuma química"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa3-013",
+  "tema": "marinharia",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "São dois cotes, um dado contra o outro, de modo que os dois chicotes saiam por entre eles, em sentidos contrários. Usado(a) para fixar o chicote no mastro, malagueta ou cunho. De que nó de volta estamos falando?",
+  "alternativas": {
+   "a": "Balso do Calafate",
+   "b": "Volta do Fiador",
+   "c": "Catau",
+   "d": "Volta do Fiel",
+   "e": "Balso de Correr"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa3-014",
+  "tema": "sobrevivencia",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Uma pessoa mergulhada em água muito fria, durante um período de tempo, provavelmente será encontrada com sintomas de:",
+  "alternativas": {
+   "a": "Hemostasia",
+   "b": "Hipotensia",
+   "c": "Hiperplexia",
+   "d": "Hipotermia",
+   "e": "Hiperpírexia,"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa3-015",
+  "tema": "ripeam",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "De acordo com o Regulamento Internacional Para Evitar Abalroamento no Mar (RIPEAM), em uma situação de roda a roda entre uma lancha de 20 metros de comprimento e um navio de 180 metros de comprimento em águas costeiras como deverá ser a manobra de ambos para que seja evitado o abalroamento?",
+  "alternativas": {
+   "a": "A lancha deve desviar, e o navio deve manter o rumo e a velocidade",
+   "b": "A lancha deve desviar e o navio manter sua velocidade e alterar seu rumo",
+   "c": "A lancha deve desviar para boreste e o navio para bombordo",
+   "d": "Ambos mantêm o rumo e a velocidade",
+   "e": "Ambos desviam (guinam) para boreste"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa3-017",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Ao me deparar com uma boia cardinal NORTE, eu entendo que é PERIGOSO navegar:",
+  "alternativas": {
+   "a": "A boreste da boia",
+   "b": "A bombordo da boia",
+   "c": "Ao sul da boia",
+   "d": "Ao sul, leste, e oeste da boia",
+   "e": "Ao norte da boia"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa3-018",
+  "tema": "marinharia",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "As partes curvas do costado de uma embarcação, nas imediações da popa, por boreste e bombordo, são chamadas de:",
+  "alternativas": {
+   "a": "Pés de galinha",
+   "b": "Alhetas",
+   "c": "Bocas",
+   "d": "Bochechas",
+   "e": "Longarinas"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa3-019",
+  "tema": "incendio",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "A temperatura do combustível, acima da qual, ele desprende gases em quantidade suficiente para serem inflamados por uma fonte externa de calor e continuarem queimando, mesmo quando retirada esta fonte chama-se:",
+  "alternativas": {
+   "a": "Ponto de aquecimento",
+   "b": "Ponto de fulgor",
+   "c": "Ponto de orvalho",
+   "d": "Ponto de ebulição",
+   "e": "Ponto de combustão"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa3-026",
+  "tema": "marinharia",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "O que é amarra?",
+  "alternativas": {
+   "a": "Corrente ou cabo que serve para prender a âncora ao escovem da embarcação",
+   "b": "Cabo que serve para amarrar a âncora",
+   "c": "Corrente ou cabo que serve para prender a âncora ao porão da amarra",
+   "d": "Corrente que serve para prender a âncora ao anete",
+   "e": "Corrente ou cabo que serve para prender a âncora ao paiol da amarra ou ao convés da embarcação"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa3-027",
+  "tema": "marinharia",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Para desatracar a embarcação devemos, como regra geral:",
+  "alternativas": {
+   "a": "Largar os cabos de vante e abrir a proa dando máquina adiante",
+   "b": "Largar os cabos de ré, procurando manobrar para abrir a popa, aproveitar o efeito do leme para afastar a popa e então largar os cabos de vante",
+   "c": "Largar os cabos de ré, procurando utilizar os cabos de vante para abrir a popa com máquina adiante toda a força",
+   "d": "Largar todos os cabos e dar máquina adiante toda a força, para sair rapidamente do cais",
+   "e": "Largar os cabos de vante e abrir a popa dando máquina adiante"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa3-029",
+  "tema": "marinharia",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Embarcações de dois hélices, ao se aproximarem para atracação, deverão fazê-la com a proa:",
+  "alternativas": {
+   "a": "Num ângulo de 10° a 20° sobre o cais, com velocidade reduzida",
+   "b": "Num ângulo de 45 graus sobre o cais, em seguimento",
+   "c": "Num ângulo de 90 graus com o cais, com seguimento",
+   "d": "Num ângulo de aproximadamente 20 graus com o cais, com seguimento reduzido",
+   "e": "Num ângulo de 50 graus sem seguimento"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa3-030",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "A região de balizamento que engloba o Brasil é chamada:",
+  "alternativas": {
+   "a": "Região Sul",
+   "b": "Região inferior",
+   "c": "Região \"A\"",
+   "d": "Região \"B\"",
+   "e": "Região \"C\""
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa3-031",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "As boias do balizamento podem ser, quanto a apresentação de luzes:",
+  "alternativas": {
+   "a": "Azuis ou brancas",
+   "b": "Cegas ou luminosas",
+   "c": "Esféricas",
+   "d": "Sem marca de tope",
+   "e": "Amarelas"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa3-033",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "O balizamento em que os sinais estão indicados por boias ou balizas posicionadas em relação aos 4 quadrantes, chama-se:",
+  "alternativas": {
+   "a": "Cardinal",
+   "b": "Águas seguras",
+   "c": "Perigo isolado",
+   "d": "Lateral",
+   "e": "Sinal especial"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa3-034",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "O balizamento cujo sinais indicam os lados de bombordo e boreste de uma rota a ser seguida, de acordo com uma direção estipulada chama-se:",
+  "alternativas": {
+   "a": "Cardinal",
+   "b": "Águas Seguras",
+   "c": "Perigo isolado",
+   "d": "Lateral",
+   "e": "Sinal especial"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa3-035",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Ao avistarmos uma baliza mostrando por nosso boreste um triângulo encarnado, significa que:",
+  "alternativas": {
+   "a": "Estamos subindo o rio",
+   "b": "Estamos descendo o rio",
+   "c": "Devemos parar",
+   "d": "Estamos diante de um perigo isolado",
+   "e": "Devemos mudar de margem"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa3-037",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "O objetivo principal dos sinais especiais é:",
+  "alternativas": {
+   "a": "Indicar áreas de regatas",
+   "b": "Indicar uma área ou peculiaridade mencionada em documentos náuticos",
+   "c": "Orientar a navegação em mar aberto",
+   "d": "Orientar a navegação interior",
+   "e": "Proibida a navegação"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa3-039",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Os sinais de perigo isolado servem para indicar:",
+  "alternativas": {
+   "a": "Pedras submersas",
+   "b": "Perigos isolados de tamanho limitado, cercados por águas navegáveis",
+   "c": "Perigos isolados de tamanho limitado, cercados por pedras",
+   "d": "Perigos isolados ilimitados",
+   "e": "Área restrita"
   },
   "correta": "b",
   "revisar": false
