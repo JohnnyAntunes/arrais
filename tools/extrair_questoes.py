@@ -1,0 +1,315 @@
+"""Extrai as questões do material em ../../ (pasta 'simu arrais') para data/questoes.json.
+
+Fontes:
+  - cap N.txt + cap N-resp.txt  (questionário DPC 1996, alternativas a-d, gabarito separado)
+  - anexo.txt + anexo-resp.txt
+  - S1..S4.pdf (simulados com alternativas A-E; a correta está em vermelho)
+
+Uso:  python tools/extrair_questoes.py
+Gera também tools/relatorio_extracao.txt com problemas encontrados.
+"""
+import json, re, sys, unicodedata, difflib
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+SITE = AQUI.parent
+FONTE = SITE.parent
+RELATORIO = []
+NOTAS = {}
+
+TEMA_CAP = {1: "ripeam", 2: "balizamento", 3: "marinharia", 4: "navegacao",
+            5: "incendio", 6: "socorros", 7: "sobrevivencia", 8: "legislacao"}
+
+# correções de digitação evidentes no material original
+CORRECOES = {
+    "bosdos": "bordos", "proferência": "preferência", "fazr ": "fazer ", "porceder": "proceder",
+    "publicaão": "publicação", "prevêo": "prevê o", "superície": "superfície", "home ao mar": "homem ao mar",
+    "Ripeão": "RIPEAM", "sí,": "si,", "dispoem": "disponham", "ma embarcação em faina": "Uma embarcação em faina",
+}
+
+
+def limpa(t: str) -> str:
+    t = t.replace("“", '"').replace("”", '"').replace("‘", "'").replace("’", "'")
+    t = re.sub(r"\s+", " ", t).strip()
+    for a, b in CORRECOES.items():
+        t = t.replace(a, b)
+    t = re.sub(r"\s+([,.;:?!])", r"\1", t)
+    t = t.rstrip(";").strip()
+    if t and t[0].islower():
+        t = t[0].upper() + t[1:]
+    return t
+
+
+def norm(t: str) -> str:
+    t = unicodedata.normalize("NFD", t.lower())
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+RE_Q = re.compile(r"^\s*(\d{1,2})\s*\)\s*(.*)$")
+RE_A = re.compile(r"^\s*([a-eA-E])\s*\)\s*(.*)$")
+
+
+def parse_txt(texto: str):
+    """Retorna lista de (num, enunciado, {letra: texto})."""
+    qs, cur, alt = [], None, None
+    for linha in texto.splitlines():
+        if not linha.strip():
+            continue
+        m = RE_Q.match(linha)
+        if m and (cur is None or cur["alts"]):
+            cur = {"num": int(m.group(1)), "enun": m.group(2), "alts": {}}
+            qs.append(cur); alt = None
+            continue
+        m = RE_A.match(linha)
+        if m and cur is not None:
+            alt = m.group(1).lower()
+            cur["alts"][alt] = m.group(2)
+            continue
+        if cur is None:
+            continue
+        if alt:
+            cur["alts"][alt] += " " + linha.strip()
+        else:
+            cur["enun"] += " " + linha.strip()
+    for q in qs:
+        q["enun"] = limpa(q["enun"])
+        q["alts"] = {k: limpa(v) for k, v in q["alts"].items()}
+    return qs
+
+
+def parse_resp(texto: str):
+    """Gabarito: enunciado repetido seguido de UMA alternativa. Retorna {num: (letra, texto, enunciado)}."""
+    out = {}
+    for q in parse_txt(texto):
+        if q["alts"]:
+            letra, txt = next(iter(q["alts"].items()))
+            # observações do autor do gabarito: "[q.12 considerar ...]" e "obs: ..."
+            for n, nota in re.findall(r"\[q\.\s*(\d+)\s+([^\]]+)\]", txt):
+                NOTAS[(texto[:200], int(n))] = limpa(nota)
+            m = re.search(r"\bobs:\s*(.*)$", txt, re.I)
+            if m:
+                NOTAS[(texto[:200], q["num"])] = limpa(m.group(1))
+            txt = re.split(r"\s-{3,}|\bobs:", txt, flags=re.I)[0]
+            out.setdefault(q["num"], []).append((letra, txt, q["enun"]))
+    return out
+
+
+def ler(p: Path) -> str:
+    b = p.read_bytes()
+    try:
+        return b.decode("utf-8")
+    except UnicodeDecodeError:
+        return b.decode("cp1252")
+
+
+def corta_cabecalho(texto: str) -> str:
+    # remove o "Marque com um X..." e cabeçalhos antes da primeira questão
+    i = texto.find("Marque com um X")
+    return texto[i:] if i >= 0 else texto
+
+
+def casa_gabarito(q, candidatos, fonte):
+    """Escolhe a letra correta casando o texto da resposta com as alternativas."""
+    melhor = None
+    for letra, txt, enun in candidatos:
+        sim_en = difflib.SequenceMatcher(None, norm(enun), norm(q["enun"])).ratio()
+        scores = {k: difflib.SequenceMatcher(None, norm(txt), norm(v)).ratio() for k, v in q["alts"].items()}
+        k_best = max(scores, key=scores.get)
+        cand = (sim_en + scores[k_best], k_best, scores[k_best], letra, sim_en)
+        if melhor is None or cand[0] > melhor[0]:
+            melhor = cand
+    if melhor is None:
+        RELATORIO.append(f"{fonte} q{q['num']}: sem gabarito")
+        return None
+    _, k_best, s_alt, letra, sim_en = melhor
+    if sim_en < 0.6:
+        RELATORIO.append(f"{fonte} q{q['num']}: enunciado do gabarito difere (sim={sim_en:.2f})")
+    if s_alt < 0.75:
+        RELATORIO.append(f"{fonte} q{q['num']}: alternativa do gabarito não casa bem (sim={s_alt:.2f}) -> descartada")
+        return None
+    if k_best != letra:
+        RELATORIO.append(f"{fonte} q{q['num']}: letra do gabarito '{letra}' difere do texto, usado texto -> '{k_best}'")
+    return k_best
+
+
+# ---------------- classificação de tema por palavras-chave (anexo e PDFs) -------------
+TEMAS_KW = [
+    ("balizamento", ["balizamento", "boia", "bóia", "sinal lateral", "cardinal", "marca de tope", "marcas de tope",
+                      "perigo isolado", "aguas seguras", "águas seguras", "sinal especial", "iala", "placa", "canal preferencial", "sinal nautico", "sinal náutico"]),
+    ("incendio", ["incendio", "incêndio", "extintor", "fogo", "combust", "comburente", "chama", "espuma", "co2", "gas carbonico", "gás carbônico", "agente extintor", "ignição", "ignicao"]),
+    ("socorros", ["hemorragia", "queimadura", "fratura", "massagem", "respiração", "respiracao", "vítima", "vitima", "acidentado", "primeiros socorros", "desmaio", "afogad", "choque", "insolação", "torniquete", "envenen", "intoxica", "pulso", "ferid", "calor radiante"]),
+    ("sobrevivencia", ["colete", "salva-vidas", "balsa", "boia salva", "bóia salva", "náufrago", "naufrago", "homem ao mar", "pirotécnic", "pirotecnic", "fumígeno", "fumigeno", "facho", "foguete", "abandono", "hipotermia", "sobreviv", "salvatagem", "agua quente", "águas quentes"]),
+    ("ripeam", ["ripeam", "abalroamento", "luz de mastro", "luzes de", "luz de alcan", "alcançad", "alcancad", "roda a roda", "rumos cruzados", "apito", "sinal sonoro", "sinais sonoros",
+                 "visibilidade restrita", "sem governo", "manobra restrita", "encalhad", "esfera", "balão", "balao", "preferência", "preferencia", "velocidade de segurança", "luzes de navega", "fundeada", "propulsão mecânica"]),
+    ("navegacao", ["carta", "milha", "latitude", "longitude", "rumo", "agulha", "bússola", "bussola", "maré", "mare ", "barômetro", "barometro", "vento", "meteor", "brisa", "terral", "vhf", "canal 16", "mayday", "rádio", "radio", "gps", "publicação náutica", "estima", "nó ", "nós", "frente fria", "nevoeiro", "bandeira", "cerimonial", "convenção"]),
+    ("marinharia", ["leme", "âncora", "ancora", "amarra", "fundeio", "fundear", "atraca", "espia", "spring", "lançante", "travess", "proa", "popa", "boreste", "bombordo", "calado", "borda livre", "pontal", "boca", "costado",
+                     "casco", "obras vivas", "obras mortas", "hélice", "helice", "manobra", "cabo", "nó", "abicad", "derrabad", "estabilidade", "suspender", "garr", "tensa", "filame", "onda", "reboque", "quilha", "convés"]),
+    ("legislacao", ["normam", "lesta", "rlesta", "habilita", "arrais", "mestre-amador", "mestre amador", "capitão-amador", "capitao amador", "motonauta", "infra", "multa", "penalidade", "suspens", "capitania",
+                     "inscri", "lotação", "lotacao", "tripula", "comandante", "documento", "registro", "tie", "seguro", "dpem", "navegação interior", "navegação costeira", "oceânica", "oceanica", "praia", "banhista",
+                     "linha de base", "plataforma", "embarcação miúda", "embarcacao miuda", "esporte e recreio", "certificado", "propriet", "amador", "área de navegação", "area de navegacao", "marina", "rtm"]),
+]
+
+
+def classifica(texto: str) -> str:
+    t = " " + texto.lower() + " "
+    pontos = {}
+    for tema, kws in TEMAS_KW:
+        pontos[tema] = sum(t.count(k) for k in kws)
+    melhor = max(pontos, key=pontos.get)
+    return melhor if pontos[melhor] > 0 else "legislacao"
+
+
+# --------------------------------------------------------------------------------------
+def de_txt():
+    qs = []
+    arquivos = [(f"cap {n}", TEMA_CAP[n]) for n in range(1, 9)] + [("anexo", None)]
+    for base, tema in arquivos:
+        perg = parse_txt(corta_cabecalho(ler(FONTE / f"{base}.txt")))
+        rtxt = ler(FONTE / f"{base}-resp.txt")
+        resp = parse_resp(rtxt)
+        for q in perg:
+            fonte = f"{base}.txt"
+            if len(q["alts"]) < 2 or len(q["enun"]) < 5 or any(len(v) < 1 for v in q["alts"].values()):
+                RELATORIO.append(f"{fonte} q{q['num']}: questão vazia ou incompleta -> descartada"); continue
+            # gabarito: candidatos com mesmo número, senão busca pelo enunciado em todo o gabarito
+            cands = resp.get(q["num"], [])
+            todos = [c for v in resp.values() for c in v]
+            if not cands or max(difflib.SequenceMatcher(None, norm(c[2]), norm(q["enun"])).ratio() for c in cands) < 0.6:
+                cands = todos
+            letra = casa_gabarito(q, cands, fonte)
+            if not letra:
+                continue
+            nota = NOTAS.get((rtxt[:200], q["num"]))
+            if nota and "fora de uso" in nota.lower():
+                RELATORIO.append(f"{fonte} q{q['num']}: conteúdo fora de uso ({nota[:60]}) -> descartada"); continue
+            q["enun"] = q["enun"].rstrip(" *")
+            qs.append({"nota": nota,
+                "id": f"{base.replace(' ', '')}-{q['num']:03d}", "tema": tema or classifica(q["enun"] + " " + " ".join(q["alts"].values())),
+                "fonte": fonte, "enunciado": q["enun"], "alternativas": q["alts"], "correta": letra,
+            })
+    return qs
+
+
+def eh_vermelho(c):
+    r, g, b = c >> 16 & 255, c >> 8 & 255, c & 255
+    return r >= 0xB0 and g < 0x50 and b < 0x50
+
+
+def de_pdf():
+    import fitz  # PyMuPDF
+    qs = []
+    vistos_md5 = {}
+    import hashlib
+    for nome in ["S1.pdf", "s2.pdf", "s3.pdf", "s4.pdf", "s5.pdf"]:
+        p = FONTE / nome
+        if not p.exists():
+            continue
+        h = hashlib.md5(p.read_bytes()).hexdigest()
+        if h in vistos_md5:
+            RELATORIO.append(f"{nome}: idêntico a {vistos_md5[h]} -> ignorado"); continue
+        vistos_md5[h] = nome
+        doc = fitz.open(p)
+        # linhas com flag de cor vermelha
+        linhas = []
+        for pg in doc:
+            for b in pg.get_text("dict")["blocks"]:
+                for l in b.get("lines", []):
+                    txt = "".join(s["text"] for s in l["spans"])
+                    red = any(eh_vermelho(s["color"]) and s["text"].strip() for s in l["spans"])
+                    if txt.strip():
+                        linhas.append((txt, red))
+        perg, cur, alt = [], None, None
+        for txt, red in linhas:
+            m = RE_Q.match(txt)
+            if m and (cur is None or cur["alts"]) and not RE_A.match(txt):
+                cur = {"num": int(m.group(1)), "enun": m.group(2), "alts": {}, "red": set()}
+                perg.append(cur); alt = None; continue
+            m = RE_A.match(txt)
+            if m and cur is not None and m.group(1).isupper():
+                alt = m.group(1).lower(); cur["alts"][alt] = m.group(2)
+                if red: cur["red"].add(alt)
+                continue
+            if cur is None:
+                continue
+            if alt:
+                cur["alts"][alt] += " " + txt.strip()
+                if red: cur["red"].add(alt)
+            else:
+                cur["enun"] += " " + txt.strip()
+        for q in perg:
+            q["enun"] = limpa(q["enun"]); q["alts"] = {k: limpa(v) for k, v in q["alts"].items()}
+            fonte = nome
+            if len(q["red"]) != 1:
+                RELATORIO.append(f"{fonte} q{q['num']}: {len(q['red'])} alternativas em vermelho {sorted(q['red'])} -> descartada"); continue
+            if len(q["alts"]) < 2:
+                RELATORIO.append(f"{fonte} q{q['num']}: alternativas insuficientes -> descartada"); continue
+            qs.append({
+                "id": f"{Path(nome).stem.lower()}-{q['num']:03d}", "tema": classifica(q["enun"] + " " + " ".join(q["alts"].values())),
+                "fonte": fonte, "enunciado": q["enun"], "alternativas": q["alts"], "correta": next(iter(q["red"])),
+            })
+    return qs
+
+
+# termos que dependem de norma que mudou desde 1996-2002 -> marcar para revisão
+REVISAR_KW = ["portaria", "0026/94", "normam-03", "normam 03", "rtm", "regulamento para o tráfego marítimo", "decreto 87", "ministério da marinha",
+              "dpem", "cruzeiros", "reais", "r$", "ufir", "inscrição", "tie", "título de inscrição", "carteira de habilitação", "validade", "renova"]
+
+
+def deduplica(qs):
+    finais, chaves = [], {}
+    for q in qs:
+        k = norm(q["enunciado"])[:120] + "|" + norm(q["alternativas"][q["correta"]])[:60]
+        if k in chaves:
+            orig = chaves[k]
+            orig.setdefault("tambem_em", []).append(q["fonte"])
+            continue
+        chaves[k] = q
+        finais.append(q)
+    return finais
+
+
+# ajustes manuais de tema (revisados um a um) e de revisão
+TEMA_MANUAL = {
+    "anexo-002": "legislacao", "anexo-018": "sobrevivencia", "anexo-023": "sobrevivencia", "anexo-031": "legislacao",
+    "s1-015": "marinharia", "s1-018": "incendio", "s1-026": "sobrevivencia", "s1-034": "balizamento", "s1-038": "legislacao",
+    "s2-019": "ripeam", "s2-024": "navegacao", "s2-028": "marinharia", "s2-032": "socorros",
+    "s3-022": "navegacao", "s3-024": "ripeam", "s4-007": "marinharia", "s4-009": "legislacao", "s4-010": "ripeam", "s4-019": "marinharia",
+}
+REVISAR_MANUAL = {
+    "s4-018": "A diretriz atual (AHA/ILCOR) é de 100 a 120 compressões por minuto.",
+    "s3-037": "A orientação atual para afogado que não respira é iniciar ventilação e RCP, não tentar expelir água.",
+}
+
+
+def main():
+    qs = de_txt() + de_pdf()
+    antes = len(qs)
+    qs = deduplica(qs)
+    RELATORIO.append(f"duplicadas removidas: {antes - len(qs)}")
+    for q in qs:
+        t = (q["enunciado"] + " " + " ".join(q["alternativas"].values())).lower()
+        q["tema"] = TEMA_MANUAL.get(q["id"], q["tema"])
+        q["revisar"] = (q["fonte"].endswith(".txt") and any(k in t for k in REVISAR_KW)) or "boca a boca" in t or "por minuto" in t
+        if q["revisar"] and not q.get("nota"):
+            if q["tema"] in ("socorros", "sobrevivencia") and ("boca" in t or "massagem" in t or "afogad" in t or "minuto" in t or "murro" in t):
+                q["nota"] = ("Questão de material antigo (1996). Pela diretriz atual de RCP para leigos, comece pelas compressões torácicas "
+                             "no centro do peito, 100 a 120 por minuto (30 compressões : 2 ventilações se souber ventilar). Na prova, marque a resposta do gabarito.")
+            else:
+                q["nota"] = "Questão de material antigo: a norma pode ter mudado (hoje vale a NORMAM-211/DPC). Confira antes de confiar."
+        if q["id"] in REVISAR_MANUAL:
+            q["revisar"] = True; q["nota"] = REVISAR_MANUAL[q["id"]]
+        assert q["correta"] in q["alternativas"]
+    out = SITE / "data" / "questoes.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(qs, ensure_ascii=False, indent=1), encoding="utf-8")
+    from collections import Counter
+    por_fonte = Counter(q["fonte"] for q in qs); por_tema = Counter(q["tema"] for q in qs)
+    resumo = [f"TOTAL: {len(qs)}", "por fonte: " + str(dict(por_fonte)), "por tema: " + str(dict(por_tema)),
+              f"marcadas p/ revisar: {sum(q['revisar'] for q in qs)}"]
+    (AQUI / "relatorio_extracao.txt").write_text("\n".join(resumo + [""] + RELATORIO), encoding="utf-8")
+    print("\n".join(resumo)); print(f"{len(RELATORIO)} linhas no relatório")
+
+
+if __name__ == "__main__":
+    main()

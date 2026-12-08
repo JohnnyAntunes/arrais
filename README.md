@@ -1,0 +1,75 @@
+# ArraisFácil: curso e simulados para Arrais-Amador
+
+Site estático para estudar para a habilitação de **Arrais-Amador** (Marinha do Brasil):
+
+- **Curso**: 9 módulos com macetes, figuras interativas (luzes de navegação, boias, manobras do RIPEAM e apitos com som), mini-quiz no fim de cada módulo, flashcards e glossário.
+- **Simulado**: modos por tema, aleatório, **prova oficial** (40 questões, 2 h, aprovação com 50%), revisão inteligente (repetição espaçada), caderno de erros e favoritas.
+- **417 questões** com gabarito, extraídas do material da pasta `simu arrais`.
+- Funciona no celular e offline (PWA instalável). O progresso fica salvo no `localStorage`, sem login e sem servidor.
+
+> Material de estudo **não oficial**. Confira sempre a NORMAM-211/DPC vigente.
+
+## Rodar localmente
+
+```powershell
+python -m http.server 8765
+```
+Depois abra http://localhost:8765. Abrir o `index.html` direto pelo Explorer não funciona, porque o navegador bloqueia o carregamento dos arquivos JSON.
+
+## Publicar grátis no GitHub Pages
+
+1. Crie uma conta em https://github.com, se ainda não tiver.
+2. Crie um repositório **público** (ex.: `arrais`) em *New repository*.
+3. Envie o conteúdo **desta pasta** (`site/`) para o repositório:
+   ```powershell
+   git init
+   git add .
+   git commit -m "Site Arrais"
+   git branch -M main
+   git remote add origin https://github.com/SEU-USUARIO/arrais.git
+   git push -u origin main
+   ```
+   Também dá para arrastar os arquivos na página do repositório, em *Add file › Upload files*.
+4. No repositório, vá em **Settings › Pages** e, em *Source*, escolha **GitHub Actions**.
+5. O workflow `.github/workflows/pages.yml` publica o site a cada push. Em 1 ou 2 minutos ele fica no ar em
+   `https://SEU-USUARIO.github.io/arrais/`.
+
+Alternativas gratuitas: Cloudflare Pages ou Netlify. Basta arrastar a pasta `site/` no painel deles (não há build).
+
+## Atualizar as questões
+
+As questões vêm dos arquivos da pasta-mãe (`../cap N.txt`, `../anexo.txt`, `../S1..s5.pdf`). Para regerar:
+
+```powershell
+pip install pymupdf
+python tools/extrair_questoes.py
+```
+
+O script:
+- converte os `.txt` (Windows-1252) e junta as linhas quebradas;
+- casa o gabarito (`*-resp.txt`) com cada questão pelo número **e** pelo texto;
+- lê os PDFs, onde a alternativa correta está em **vermelho**;
+- remove as duplicadas, classifica o tema e marca com `revisar` o conteúdo antigo (1996–2002) que pode ter mudado;
+- grava `data/questoes.json` e o relatório `tools/relatorio_extracao.txt`.
+
+Ajustes manuais de tema ou de nota ficam em `TEMA_MANUAL` e `REVISAR_MANUAL`, dentro do script.
+
+Depois de mudar qualquer arquivo, troque `VERSAO` em `sw.js` para que quem instalou o app receba a atualização.
+
+## Configurar a prova
+
+`config.json` define o número de questões, o tempo, a nota mínima e a distribuição por tema da prova oficial. Ajuste se a NORMAM mudar.
+
+## Estrutura
+
+```
+index.html          página única
+css/style.css       visual (claro/escuro, responsivo)
+js/app.js           rotas, simulados, resultados, progresso
+js/curso.js         conteúdo do curso + dicas usadas como explicação nas questões
+js/widgets.js       luzes, boias, apitos e animação do RIPEAM
+data/questoes.json  banco de questões
+config.json         formato da prova
+sw.js, manifest     app instalável / offline
+tools/              script de extração
+```
