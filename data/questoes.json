@@ -201,6 +201,9 @@
    "d": "Manobra, risco de colisão e em baixa visibilidade"
   },
   "correta": "c",
+  "tambem_em": [
+   "simu 4.pdf"
+  ],
   "revisar": false
  },
  {
@@ -217,7 +220,8 @@
   },
   "correta": "b",
   "tambem_em": [
-   "s2.pdf"
+   "s2.pdf",
+   "simu 3.pdf"
   ],
   "revisar": false
  },
@@ -234,6 +238,9 @@
    "d": "Estou parando máquinas"
   },
   "correta": "c",
+  "tambem_em": [
+   "simu 2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -434,7 +441,8 @@
   },
   "correta": "d",
   "tambem_em": [
-   "s4.pdf"
+   "s4.pdf",
+   "simu 3.pdf"
   ],
   "revisar": false
  },
@@ -481,6 +489,9 @@
    "d": "Aproximadamente 1 segundo"
   },
   "correta": "b",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -680,7 +691,8 @@
   },
   "correta": "d",
   "tambem_em": [
-   "s3.pdf"
+   "s3.pdf",
+   "simu 3.pdf"
   ],
   "revisar": false
  },
@@ -713,7 +725,8 @@
   },
   "correta": "d",
   "tambem_em": [
-   "s3.pdf"
+   "s3.pdf",
+   "simu 1.pdf"
   ],
   "revisar": false
  },
@@ -730,6 +743,9 @@
    "d": "Delta"
   },
   "correta": "c",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -745,6 +761,9 @@
    "d": "Um casco soçobrado há 10 anos"
   },
   "correta": "b",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -823,6 +842,9 @@
    "d": "Encarnada e amarela"
   },
   "correta": "a",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -1396,6 +1418,9 @@
    "d": "São cabos de aço ou ferro, que servem para prender as amarras às âncoras, em embarcação de esporte e recreio"
   },
   "correta": "a",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -1523,7 +1548,8 @@
   },
   "correta": "c",
   "tambem_em": [
-   "Simulado-3.pdf"
+   "Simulado-3.pdf",
+   "simu 4.pdf"
   ],
   "revisar": false
  },
@@ -1698,6 +1724,9 @@
    "d": "Aproados a ela, com muito seguimento"
   },
   "correta": "a",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -1788,6 +1817,9 @@
    "d": "Tende a girar a proa para o mesmo bordo do hélice que dá adiante"
   },
   "correta": "b",
+  "tambem_em": [
+   "simu 2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -2952,6 +2984,9 @@
    "d": "Aparecimento de bolhas e manchas isoladas, na pele"
   },
   "correta": "a",
+  "tambem_em": [
+   "simu 2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -2967,6 +3002,9 @@
    "d": "Pressionar o local com pano grosso"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3111,6 +3149,9 @@
    "d": "Jogado na água, para o náufrago se apoiar"
   },
   "correta": "a",
+  "tambem_em": [
+   "simu 4.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3171,6 +3212,9 @@
    "d": "Para lazer em proximidades de praias"
   },
   "correta": "c",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3278,7 +3322,8 @@
   "correta": "a",
   "tambem_em": [
    "simulado-ARRAIS-AMADOR-1.pdf",
-   "simulado-ARRAIS-AMADOR-2.pdf"
+   "simulado-ARRAIS-AMADOR-2.pdf",
+   "simu 3.pdf"
   ],
   "revisar": false
  },
@@ -3313,6 +3358,10 @@
    "d": "Verificar se a embarcação está com as acomodações limpas e arrumadas"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 1.pdf",
+   "simu 4.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3329,7 +3378,8 @@
   },
   "correta": "a",
   "tambem_em": [
-   "S1.pdf"
+   "S1.pdf",
+   "simu 1.pdf"
   ],
   "revisar": false
  },
@@ -3361,6 +3411,9 @@
    "d": "A mão direita no nariz e os pés separados"
   },
   "correta": "c",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -3653,6 +3706,9 @@
    "d": "Cartão de Tripulante de Segurança"
   },
   "correta": "c",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -4112,6 +4168,9 @@
    "d": "Ponto de fulgor de um combustível"
   },
   "correta": "c",
+  "tambem_em": [
+   "simu 4.pdf"
+  ],
   "revisar": false
  },
  {
@@ -4526,7 +4585,9 @@
   "correta": "c",
   "tambem_em": [
    "s4.pdf",
-   "simulado-ARRAIS-AMADOR-2.pdf"
+   "simulado-ARRAIS-AMADOR-2.pdf",
+   "simu 1.pdf",
+   "simu 3.pdf"
   ],
   "revisar": false
  },
@@ -4609,6 +4670,9 @@
    "e": "Corpo, anete e cepo"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 4.pdf"
+  ],
   "revisar": false
  },
  {
@@ -4748,6 +4812,9 @@
    "e": "Vermelha"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -4972,6 +5039,9 @@
    "e": "Fundeadouros de navios mercantes"
   },
   "correta": "a",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5131,6 +5201,9 @@
    "e": "Navegar no meio do canal"
   },
   "correta": "a",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5303,6 +5376,9 @@
    "e": "Nos fundeadouros de navios mercantes"
   },
   "correta": "c",
+  "tambem_em": [
+   "simu 4.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5336,6 +5412,9 @@
    "e": "Que tem preferência"
   },
   "correta": "e",
+  "tambem_em": [
+   "simu 2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5417,7 +5496,8 @@
   "tambem_em": [
    "s3.pdf",
    "s4.pdf",
-   "Simulado-3.pdf"
+   "Simulado-3.pdf",
+   "simu 1.pdf"
   ],
   "revisar": false
  },
@@ -5436,7 +5516,8 @@
   "correta": "b",
   "tambem_em": [
    "s4.pdf",
-   "Simulado-3.pdf"
+   "Simulado-3.pdf",
+   "simu 2.pdf"
   ],
   "revisar": false
  },
@@ -5606,6 +5687,10 @@
    "e": "Suspender"
   },
   "correta": "a",
+  "tambem_em": [
+   "simu 1.pdf",
+   "simu 2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5622,7 +5707,8 @@
   },
   "correta": "b",
   "tambem_em": [
-   "simulado-ARRAIS-AMADOR-1.pdf"
+   "simulado-ARRAIS-AMADOR-1.pdf",
+   "simu 3.pdf"
   ],
   "revisar": false
  },
@@ -5639,6 +5725,9 @@
    "e": "Temperatura do ar atmosférico"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -5675,7 +5764,8 @@
   "correta": "c",
   "tambem_em": [
    "simulado-ARRAIS-AMADOR-2.pdf",
-   "Simulado-3.pdf"
+   "Simulado-3.pdf",
+   "simu 2.pdf"
   ],
   "revisar": false
  },
@@ -5739,7 +5829,8 @@
   },
   "correta": "d",
   "tambem_em": [
-   "simulado-ARRAIS-AMADOR-1.pdf"
+   "simulado-ARRAIS-AMADOR-1.pdf",
+   "simu 3.pdf"
   ],
   "revisar": false
  },
@@ -5876,6 +5967,9 @@
    "e": "Sentá-lo e fazer respiração boca a boca"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": true,
   "nota": "A orientação atual para afogado que não respira é iniciar ventilação e RCP, não tentar expelir água."
  },
@@ -5953,7 +6047,8 @@
   },
   "correta": "a",
   "tambem_em": [
-   "simulado-ARRAIS-AMADOR-1.pdf"
+   "simulado-ARRAIS-AMADOR-1.pdf",
+   "simu 2.pdf"
   ],
   "revisar": false
  },
@@ -6030,6 +6125,9 @@
    "e": "As embarcações miúdas"
   },
   "correta": "e",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -6075,6 +6173,9 @@
    "e": "Ponto de aquecimento"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -6199,6 +6300,9 @@
    "e": "Estão atracadas"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -6522,6 +6626,9 @@
    "e": "Dois cones pretos, um sobre o outro, com os vértices para baixo"
   },
   "correta": "c",
+  "tambem_em": [
+   "simu 4.pdf"
+  ],
   "revisar": false
  },
  {
@@ -6718,6 +6825,9 @@
    "e": "Sinais de perigo isolado"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -6854,6 +6964,9 @@
    "e": "NORMAM"
   },
   "correta": "e",
+  "tambem_em": [
+   "simu 2.pdf"
+  ],
   "revisar": false
  },
  {
@@ -6887,6 +7000,9 @@
    "e": "Ponto de detonação"
   },
   "correta": "b",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -6902,6 +7018,9 @@
    "e": "Verificar as queimaduras"
   },
   "correta": "a",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -6992,6 +7111,9 @@
    "e": "Em qualquer posição"
   },
   "correta": "c",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -7040,6 +7162,9 @@
    "e": "Bombordo muito rapidamente"
   },
   "correta": "b",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -7070,6 +7195,10 @@
    "e": "Proibido parar"
   },
   "correta": "a",
+  "tambem_em": [
+   "simu 2.pdf",
+   "simu 4.pdf"
+  ],
   "revisar": false
  },
  {
@@ -7256,6 +7385,9 @@
    "e": "Balso de Correr"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -7361,6 +7493,10 @@
    "e": "Largar os cabos de vante e abrir a popa dando máquina adiante"
   },
   "correta": "b",
+  "tambem_em": [
+   "simu 3.pdf",
+   "simu 4.pdf"
+  ],
   "revisar": false
  },
  {
@@ -7436,6 +7572,9 @@
    "e": "Sinal especial"
   },
   "correta": "d",
+  "tambem_em": [
+   "simu 1.pdf"
+  ],
   "revisar": false
  },
  {
@@ -7482,5 +7621,1391 @@
   },
   "correta": "b",
   "revisar": false
+ },
+ {
+  "id": "sm1-002",
+  "tema": "ripeam",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Uma embarcação com comprimento igual ou superior a 100 metros, fundeada, em visibilidade restrita, deverá soar:",
+  "alternativas": {
+   "a": "O sino a ré",
+   "b": "Um apito longo e o gongo a ré",
+   "c": "Dois apitos curtos a cada 2 minutos",
+   "d": "Um apito longo e o sino a vante",
+   "e": "O sino a vante e o gongo a ré"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm1-003",
+  "tema": "ripeam",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Embarcação aproximando-se de curvas ou de canais estreitos, onde possa haver outras embarcações ocultas por obstáculos deverá, com advertência, dar:",
+  "alternativas": {
+   "a": "Dois apitos longos e dois curtos para indicar que vou fazer a curva",
+   "b": "Dois apitos curtos para chamar atenção e deverá ser respondido pelas outras com um apito longo",
+   "c": "Um apito longo que deverá ser respondido pelas que estiverem ocultas com um apito longo",
+   "d": "Um apito longo e um apito curto para indicar que vou fazer a curva",
+   "e": "Dois apitos longos para indicar que vou fazer a curva e que deverá ser respondido pelas outras com dois apitos curtos"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm1-012",
+  "tema": "sobrevivencia",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Havendo revezamento na balsa salva-vidas e para um melhor conforto de quem está na balsa:",
+  "alternativas": {
+   "a": "Os que estão na água deverão pescar",
+   "b": "As luzes deverão ser apagadas durante à noite",
+   "c": "A água da chuva deverá ser consumida primeiro",
+   "d": "As roupas deverão ser trocadas para que os da balsa permaneçam com roupas secas",
+   "e": "Os que estão na água deverão empurrar a balsa"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm1-015",
+  "tema": "sobrevivencia",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Em um naufrágio, as condições adversas e a limitação de recursos de toda espécie exigem cuidados especiais com a saúde. É necessário economizar energias, não fazer esforços e não falar desnecessariamente. Porém, é conveniente movimentar-se com regularidade a fim de:",
+  "alternativas": {
+   "a": "Manter a circulação sanguínea",
+   "b": "Evitar insolação",
+   "c": "Manter a forma física",
+   "d": "Manter o bom humor",
+   "e": "Evitar o tédio"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm1-017",
+  "tema": "legislacao",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Segundo a RLESTA a navegação realizada entre portos ou pontos do território brasileiro, utilizando a via marítima ou esta e as vias navegáveis interiores, é chamada de:",
+  "alternativas": {
+   "a": "Cabotagem",
+   "b": "Longo curso",
+   "c": "Ortodrômica",
+   "d": "Interior",
+   "e": "Loxodrômica"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm1-019",
+  "tema": "incendio",
+  "fonte": "simu 1.pdf",
+  "enunciado": "O método mais antigo de se apagar incêndios, sendo seu agente universal a água, é chamado de:",
+  "alternativas": {
+   "a": "Retirada do combustível",
+   "b": "Alagamento",
+   "c": "Congelamento",
+   "d": "Abafamento",
+   "e": "Resfriamento"
+  },
+  "correta": "e",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm1-020",
+  "tema": "socorros",
+  "fonte": "simu 1.pdf",
+  "enunciado": "O enegrecimento (carbonização) das partes queimadas, com a pele seca e endurecida, caracteriza uma:",
+  "alternativas": {
+   "a": "Queimadura leve",
+   "b": "Queimadura de 1º",
+   "c": "Queimadura de 2º",
+   "d": "Queimadura de 3º",
+   "e": "Queimadura de 4º"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm1-024",
+  "tema": "ripeam",
+  "fonte": "simu 1.pdf",
+  "enunciado": "De acordo com Regulamento Internacional para Evitar Abalroamento no Mar (RIPEAM), as marcas em forma de balão (esfera), cones, etc deverão ser exibidas:",
+  "alternativas": {
+   "a": "Em situação de manobra",
+   "b": "Apenas em visibilidade restrita",
+   "c": "Apenas durante o dia",
+   "d": "Apenas durante a noite"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm1-025",
+  "tema": "ripeam",
+  "fonte": "simu 1.pdf",
+  "enunciado": "De acordo com Regulamento Internacional para Evitar Abalroamento no Mar (RIPEAM), em que situação você não acenderá as luzes de bordos de seu barco durante o período noturno:",
+  "alternativas": {
+   "a": "Fundeado",
+   "b": "Rebocando",
+   "c": "Navegando de ré",
+   "d": "Sem governo e com seguimento",
+   "e": "Com capacidade de manobra restrita e com seguimento"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm1-026",
+  "tema": "balizamento",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Numa hidrovia interior você se depara com uma placa branca contendo a letra H na cor vermelha. Ela quer lhe indicar que você deve:",
+  "alternativas": {
+   "a": "Trocar de margem",
+   "b": "Seguir pela margem esquerda da hidrovia",
+   "c": "Seguir pelo centro da hidrovia",
+   "d": "Cruzar obliquamente",
+   "e": "Seguir a margem direita da hidrovia"
+  },
+  "correta": "c",
+  "tambem_em": [
+   "simu 2.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm1-028",
+  "tema": "marinharia",
+  "fonte": "simu 1.pdf",
+  "enunciado": "O peso da água deslocada por um barco em águas calmas, que é expresso em unidades de toneladas nos países de sistema métrico decimal é chamado de:",
+  "alternativas": {
+   "a": "Peso",
+   "b": "Arqueação",
+   "c": "Deslocamento",
+   "d": "Flutuação",
+   "e": "Empuxo"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm1-029",
+  "tema": "incendio",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Qual o agente extintor mais efetivo em incêndio classe B, e que também pode ser usado em um incêndio classe A:",
+  "alternativas": {
+   "a": "Gás carbônico",
+   "b": "Pó químico",
+   "c": "Espuma química",
+   "d": "Gás halon",
+   "e": "Água"
+  },
+  "correta": "c",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm1-030",
+  "tema": "sobrevivencia",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Se você é náufrago, mas conseguiu comunicar sua posição para alguém em terra, você deve agora:",
+  "alternativas": {
+   "a": "Tentar remar para chegar na terra mais próxima",
+   "b": "Improvisar uma vela e tentar navegar",
+   "c": "Localizar a terra mais próxima",
+   "d": "Evitar sair do local onde se encontra",
+   "e": "Ir na direção da posição do barco de resgate"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm1-031",
+  "tema": "legislacao",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Um navegante amador habilitado para conduzir embarcações de esporte e/ou recreio, entre portos nacionais e estrangeiros, sem restrições de áreas geográficas, é chamado de:",
+  "alternativas": {
+   "a": "Veleiro",
+   "b": "Motonauta",
+   "c": "Arrais-Amador",
+   "d": "Mestre-Amador",
+   "e": "Capitão-Amador"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm1-032",
+  "tema": "balizamento",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Assinale a alternativa que corresponde ao sinal de águas seguras que é aquele sinal cego ou luminoso, é empregado para indicar a existência de águas navegáveis em todo o seu entorno, o meio de um canal, um ponto de aterragem ou um ponto de espera:",
+  "alternativas": {
+   "a": "O sinal de águas seguras é dotado de marca de tope, duas esferas pretas, uma sobre a outra",
+   "b": "O sinal de águas seguras apresenta-se pintado com faixas verticais encarnadas e brancas e pode exibir uma esfera na cor encarnada como marca de tope",
+   "c": "O sinal de águas seguras apresenta sua estrutura pintada de amarelo na metade superior e de preto na metade inferior e deve exibir, como marca de tope, 2 cones na cor preta um acima do outro, ambos com os vértices voltados para cima",
+   "d": "O sinal de águas seguras apresenta sua estrutura pintada de preto com uma faixa larga horizontal amarela no meio e deve exibir, como marca de tope, 2 cones na cor preta um acima do outro, o superior com vértice voltado para cima e o inferior com o vértice voltado para baixo",
+   "e": "O sinal de águas seguras apresenta sua estrutura pintada de amarelo com uma faixa larga horizontal preta no meio e deve exibir, como marca de tope, 2 cones na cor preta um acima do outro, o superior com vértice voltado para baixo e o inferior com o vértice voltado para cima"
+  },
+  "correta": "b",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm1-035",
+  "tema": "ripeam",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Toda embarcação impossibilitada de manobrar em apoio à atividade de mergulho amador deverá exibir a bandeira ALFA, que significa:",
+  "alternativas": {
+   "a": "Mergulhador na superfície, próximo da embarcação de apoio",
+   "b": "Tenho mergulhador na água, mantenha-se afastado e a baixa velocidade",
+   "c": "Mergulhador realizando mergulho nas proximidades da embarcação de apoio",
+   "d": "Mergulhador a bordo, pronto para iniciar o mergulho",
+   "e": "Tenho mergulhador na água, só se aproxime em último caso"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm1-036",
+  "tema": "sobrevivencia",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Estando em uma balsa salva-vidas, o que se deve fazer quando esta for atacada por um tubarão?",
+  "alternativas": {
+   "a": "Apitar incessantemente",
+   "b": "Desferir golpes de remo no focinho e na cabeça do animal",
+   "c": "Jogar ao mar rações sólidas de sobrevivência",
+   "d": "Gritar freneticamente",
+   "e": "Jogar ao mar restos de peixe para bem longe da balsa"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm1-039",
+  "tema": "legislacao",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Todo aquele que é transportado pela embarcação, não fazendo parte da tripulação e sem estar prestando serviço profissional a bordo, é considerado:",
+  "alternativas": {
+   "a": "Tripulante",
+   "b": "Profissional não tripulante",
+   "c": "Passageiro",
+   "d": "Patrão",
+   "e": "Comandante"
+  },
+  "correta": "c",
+  "tambem_em": [
+   "simu 4.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm1-040",
+  "tema": "ripeam",
+  "fonte": "simu 1.pdf",
+  "enunciado": "Embarcações de propulsão mecânica que não estão obrigadas a exibir a luz de mastro de ré são aquelas menores de:",
+  "alternativas": {
+   "a": "50 metros",
+   "b": "60 metros",
+   "c": "70 metros",
+   "d": "80 metros",
+   "e": "100 metros"
+  },
+  "correta": "a",
+  "tambem_em": [
+   "simu 4.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm2-001",
+  "tema": "legislacao",
+  "fonte": "simu 2.pdf",
+  "enunciado": "As motos aquáticas são definidas como embarcações do tipo:",
+  "alternativas": {
+   "a": "Embarcação de Sobrevivência",
+   "b": "Embarcação Classificada",
+   "c": "Embarcação Miúda",
+   "d": "Embarcação de Grande Porte",
+   "e": "Embarcação de Médio Porte"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm2-002",
+  "tema": "legislacao",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Qual das Carteiras de Habilitação de Amadores (CHA) abaixo pode ser obtida por um cidadão (ã) com menos de 18 anos de idade:",
+  "alternativas": {
+   "a": "Motonauta",
+   "b": "Capitão-Amador",
+   "c": "Veleiro",
+   "d": "Mestre-Amador",
+   "e": "Arrais-Amador"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm2-003",
+  "tema": "balizamento",
+  "fonte": "simu 2.pdf",
+  "enunciado": "As boias que delimitam as laterais de um canal ou canais preferenciais têm as cores:",
+  "alternativas": {
+   "a": "Amarela e preta",
+   "b": "Laranja e preta",
+   "c": "Verde e amarela",
+   "d": "Verde e encarnada",
+   "e": "Verde e preta"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm2-004",
+  "tema": "incendio",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Os símbolos internacionais dos incêndios classe \"A\" e \"D\" são respectivamente:",
+  "alternativas": {
+   "a": "Um quadrado vermelho e um círculo azul",
+   "b": "Um quadrado vermelho e uma estrela verde",
+   "c": "Um triângulo verde e uma estrela amarela",
+   "d": "Uma estrela verde e um triângulo amarelo",
+   "e": "Um triângulo amarelo e uma estrela verde"
+  },
+  "correta": "c",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm2-006",
+  "tema": "incendio",
+  "fonte": "simu 2.pdf",
+  "enunciado": "O agente extintor CO2 tem como inconveniente o seguinte:",
+  "alternativas": {
+   "a": "Não pode ser utilizado em incêndio classe \"C\"",
+   "b": "Não pode ser utilizado em incêndio classe \"B\"",
+   "c": "Não pode ser utilizado em incêndio classe \"A\"",
+   "d": "É utilizado em incêndio classe \"C\"",
+   "e": "Pode asfixiar uma pessoa em ambiente não ventilado"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm2-007",
+  "tema": "marinharia",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Quando em mar ruim, para vencer as ondas grandes, deve-se acelerar e desacelerar o motor da seguinte forma:",
+  "alternativas": {
+   "a": "Acelerar na subida e desacelerar antes da descida",
+   "b": "Não acelerar nem na subida e nem na descida",
+   "c": "Desacelerar na subida e acelerar antes da descida",
+   "d": "Quando subir na onda acelera e continua acelerando na descida",
+   "e": "Manter a velocidade constante tanto na subida quanto na descida"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm2-008",
+  "tema": "socorros",
+  "fonte": "simu 2.pdf",
+  "enunciado": "No socorro de vítimas com queimaduras não se deve:",
+  "alternativas": {
+   "a": "Nenhuma das alternativas",
+   "b": "Resfriar o local com água corrente",
+   "c": "Colocar gaze úmida após o local ter resfriado e a dor ter diminuído",
+   "d": "Desgrudar o tecido da queimadura",
+   "e": "Fazer um curativo com compressa limpa"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm2-009",
+  "tema": "legislacao",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Trafegar com embarcação em área reservada a banhistas ou exclusiva para determinado tipo de embarcação acarreta que tipo de punição?",
+  "alternativas": {
+   "a": "Multa de R$ 3.200,00 ou suspensão da CHA até 60 dias",
+   "b": "Multa de R$ 2.800,00 ou suspensão da CHA até 60 dias",
+   "c": "Multa de R$ 1.600,00 ou suspensão da CHA até 60 dias",
+   "d": "Multa de R$ 800,00 ou suspensão da CHA até 60 dias",
+   "e": "Multa de R$ 2.200,00 ou suspensão da CHA até 60 dias"
+  },
+  "correta": "c",
+  "revisar": true,
+  "nota": "Valores de multa antigos: hoje a multa segue a tabela do RLESTA atualizada (Decreto 2.596/98 e alterações) e os valores mudaram. O que continua valendo: trafegar em área reservada a banhistas dá multa ou suspensão da CHA."
+ },
+ {
+  "id": "sm2-010",
+  "tema": "legislacao",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Segundo a Lei Federal 9.537/97 (LESTA) no caso da pena de cancelamento de CHA, o infrator poderá requerer a sua habilitação, decorridos o prazo mínimo de:",
+  "alternativas": {
+   "a": "2 anos",
+   "b": "3 anos",
+   "c": "6 meses",
+   "d": "90 dias",
+   "e": "12 meses"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm2-011",
+  "tema": "legislacao",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Estão obrigadas a registro no Tribunal Marítimo todas as embarcações:",
+  "alternativas": {
+   "a": "Com comprimento igual a 24 metros, que possuam mais de 50 AB",
+   "b": "De médio porte, com menos de 100 AB",
+   "c": "Com comprimento maior ou igual a 12 metros, que possuam mais de 20 AB",
+   "d": "De médio porte, com mais de 50 AB",
+   "e": "Com comprimento maior ou igual a 24 metros, que possuam mais de 100 AB"
+  },
+  "correta": "e",
+  "tambem_em": [
+   "simu 4.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm2-013",
+  "tema": "legislacao",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Uma infração cometida nas áreas adjacentes às praias poderá ter pena de multa aplicada pelo (a):",
+  "alternativas": {
+   "a": "Polícia Militar",
+   "b": "Órgãos estaduais",
+   "c": "Corpo de Bombeiros",
+   "d": "Polícia Federal",
+   "e": "Órgãos Municipais"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm2-014",
+  "tema": "socorros",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Em caso de hipotermia, após aplicarmos os primeiros socorros, devemos deixar o paciente em posição de restabelecimento que será:",
+  "alternativas": {
+   "a": "Deixar a vítima deitada em decúbito dorsal",
+   "b": "Deixar a vítima sentada e com a cabeça ereta e bem mais alta que o resto do corpo",
+   "c": "Deixar a vítima deitada em decúbito ventral, levemente inclinada para o lado",
+   "d": "Colocar a vítima deitada de lado e com a cabeça mais baixa que o corpo",
+   "e": "Deixar a vítima à vontade para que ela encontre, por si, a posição mais confortável"
+  },
+  "correta": "d",
+  "tambem_em": [
+   "simu 4.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm2-015",
+  "tema": "marinharia",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Para arrancar uma âncora devemos posicionar nosso barco exatamente sobre a âncora e arrancá-la quando a amarra estiver no sentido vertical. Este ato de arrancar a âncora do fundo é chamado de:",
+  "alternativas": {
+   "a": "Suspender",
+   "b": "Desenterrar",
+   "c": "Largar",
+   "d": "Desatracar",
+   "e": "Abicar"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm2-016",
+  "tema": "balizamento",
+  "fonte": "simu 2.pdf",
+  "enunciado": "A sinalização de águas seguras significa:",
+  "alternativas": {
+   "a": "Águas sem circulação",
+   "b": "Águas policiadas",
+   "c": "Águas limítrofes",
+   "d": "Águas rasas",
+   "e": "Águas navegáveis"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm2-017",
+  "tema": "legislacao",
+  "fonte": "simu 2.pdf",
+  "enunciado": "De acordo com a LESTA (Lei 9.537/97), Inspeção Naval é definida como:",
+  "alternativas": {
+   "a": "Atividade de cunho técnico que consiste na fiscalização do cumprimento da LESTA e RLESTA, e das normas e regulamentos dela decorrente",
+   "b": "Ação administrativa, eventual ou periódica, pela qual é verificado o cumprimento de requisitos estabelecidos somente em normas nacionais, referente à prevenção da poluição ambiental e às condições de segurança e habitabilidade de embarcações",
+   "c": "Ação técnica-administrativa, eventual ou periódica, pela qual é verificado o cumprimento de requisitos estabelecidos somente em normas nacionais, referente à prevenção da poluição ambiental e às condições de segurança e habitabilidade de embarcações",
+   "d": "Atividade de cunho administrativo que consiste na fiscalização do cumprimento da LESTA e RLESTA, e das normas e regulamentos dela decorrente",
+   "e": "Ação técnica-administrativa, eventual ou periódica, pela qual é verificado o cumprimento de requisitos estabelecidos somente em normas internacionais, referente à prevenção da poluição ambiental e às condições de segurança e habitabilidade de embarcações"
+  },
+  "correta": "d",
+  "revisar": false,
+  "nota": "Definição do art. 2º da LESTA (Lei 9.537/97), ainda em vigor."
+ },
+ {
+  "id": "sm2-018",
+  "tema": "balizamento",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Quando um navegante vem se aproximando de uma bifurcação de canal e se depara com um balizamento de duas cores, e verifica que a maior profundidade está no canal a seu boreste, quais seriam as duas cores vistas pelo navegante:",
+  "alternativas": {
+   "a": "Preta e encarnada",
+   "b": "Encarnada, com uma faixa horizontal verde",
+   "c": "Verde, com uma faixa horizontal encarnada",
+   "d": "Encarnada, com uma faixa horizontal amarela",
+   "e": "Preta e amarela"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm2-023",
+  "tema": "socorros",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Nos casos de ingestão de substâncias corrosivas, cáusticos em geral e derivados de petróleo, diluir ou neutralizar essas substâncias pela ingestão de:",
+  "alternativas": {
+   "a": "Azeite",
+   "b": "Xarope de ipeca",
+   "c": "Água ou leite",
+   "d": "Chá preto ou café",
+   "e": "Xarope de boldo"
+  },
+  "correta": "c",
+  "revisar": true,
+  "nota": "Desatualizada: hoje NÃO se provoca vômito nem se dá nada para 'neutralizar' (e nada de líquido em ingestão de derivados de petróleo). Ligue para o CIATox (0800 722 6001) ou o SAMU (192) e siga a orientação."
+ },
+ {
+  "id": "sm2-024",
+  "tema": "incendio",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Os incêndios das classes \"A\" e \"B\" são identificados por símbolos internacionais, que são respectivamente:",
+  "alternativas": {
+   "a": "Um quadrado vermelho e um círculo azul",
+   "b": "Um quadrado vermelho e uma estrela verde",
+   "c": "Um triângulo verde e uma estrela amarela",
+   "d": "Uma estrela verde e um triângulo amarelo",
+   "e": "Um triângulo verde e um quadrado vermelho"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm2-025",
+  "tema": "marinharia",
+  "fonte": "simu 2.pdf",
+  "enunciado": "A condição de equilíbrio de uma embarcação, com sua carga de peso sólidos e líquidos bem distribuídos e sua linha d'água respeitada é chamada de:",
+  "alternativas": {
+   "a": "Estanqueidade",
+   "b": "Flutuabilidade",
+   "c": "Estabilidade",
+   "d": "Deslocamento",
+   "e": "Arqueação"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm2-026",
+  "tema": "sobrevivencia",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Sobreviventes de naufrágios durante a Segunda Guerra Mundial apontam o óleo flutuante como origem das maiores dificuldades para o salvamento. Para evitar todos os inconvenientes causados por ele como: elevado risco de sufocação pela irritação das vias respiratórias; e até mesmo de cegueira pela violenta ardência nos olhos, deveremos:",
+  "alternativas": {
+   "a": "Mergulhar a sotavento",
+   "b": "Boiar e deixar a correnteza nos levar",
+   "c": "Nadar por baixo da água até sair fora do óleo",
+   "d": "Nadar na direção do vento",
+   "e": "Mergulhar sobre a mancha de óleo"
+  },
+  "correta": "c",
+  "tambem_em": [
+   "simu 3.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm2-030",
+  "tema": "balizamento",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Uma estrutura fixa com aspecto definido, provida essencialmente de um equipamento luminoso que exiba luz de ritmo e cor determinados, cujo alcance luminoso seja superior a dez (10) milhas náuticas é chamada de:",
+  "alternativas": {
+   "a": "Farol",
+   "b": "Farolete",
+   "c": "Boia luminosa",
+   "d": "Boia de sinalização",
+   "e": "Baliza"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm2-031",
+  "tema": "balizamento",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Em todos os portos brasileiros, ao entrar no porto com sua embarcação, vindo do mar aberto você deverá deixar por boreste de seu barco as boias, laterais de cor:",
+  "alternativas": {
+   "a": "Verde e encarnada",
+   "b": "Amarela",
+   "c": "Branca",
+   "d": "Verde",
+   "e": "Encarnada"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm2-033",
+  "tema": "navegacao",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Os ventos sopram de um centro de alta pressão para um centro de baixa pressão, mas não de forma direta, mas de forma curva, em virtude do movimento de rotação da terra. A esse fenômeno chamamos de:",
+  "alternativas": {
+   "a": "Escala Beaufort",
+   "b": "Ciclone",
+   "c": "Furacão",
+   "d": "Força centrífuga dos ventos",
+   "e": "Força de Coriolis"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm2-035",
+  "tema": "sobrevivencia",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Para sobrevivência de um náufrago é mais importante:",
+  "alternativas": {
+   "a": "Seu estado psicológico do que a eficiência do equipamento que possui",
+   "b": "A temperatura da água do mar",
+   "c": "A exposição aos raios do sol",
+   "d": "A eficiência do equipamento que possui",
+   "e": "A distância de terra"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm2-036",
+  "tema": "navegacao",
+  "fonte": "simu 2.pdf",
+  "enunciado": "O sistema Russo de navegação por satélite, chama-se:",
+  "alternativas": {
+   "a": "WGS",
+   "b": "GLONASS",
+   "c": "COPAS",
+   "d": "DGPS",
+   "e": "NAVSTAR"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm2-037",
+  "tema": "sobrevivencia",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Em um naufrágio, a fadiga e o esgotamento resultantes de grandes privações muitas vezes conduzem a distúrbios mentais que podem tomar forma de extenso nervosismo, atividade excessiva e violenta ou de estafa. O melhor meio de evitá-los é:",
+  "alternativas": {
+   "a": "Nadar uma vez por dia",
+   "b": "Manter-se ocupado com tarefas da balsa",
+   "c": "Procurar dormir e descansar o máximo possível",
+   "d": "Pescar",
+   "e": "Realizar exercícios físicos"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm2-038",
+  "tema": "legislacao",
+  "fonte": "simu 2.pdf",
+  "enunciado": "Quando eu navego, devo ter a bordo de meu barco, além do Título de Inscrição, também os (as):",
+  "alternativas": {
+   "a": "Provisão de Registro de Propriedade Marítima (PRPM), Bilhete de Seguro (DPEM) e Carteira de identidade",
+   "b": "Bilhete de Seguro (DPEM) e Carteira de Identidade",
+   "c": "Carteira de Identidade",
+   "d": "Carteira de Habilitação de Amador (CHA), Carteira de Identidade (RG) e Bilhete de Seguro (DPEM)",
+   "e": "Notas de Arqueação, Nota Fiscal do casco e Nota Fiscal do motor"
+  },
+  "correta": "d",
+  "revisar": true,
+  "nota": "Desatualizada: pela NORMAM-211 atual, os documentos de porte obrigatório são o TIE (ou a PRPM, acima de 100 AB) e a CHA do condutor, com documento de identidade."
+ },
+ {
+  "id": "sm3-005",
+  "tema": "ripeam",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Uma embarcação navegando à vela, quando também usando sua propulsão mecânica, deve exibir a vante, onde melhor possa ser visto:",
+  "alternativas": {
+   "a": "Uma marca em forma de cubo",
+   "b": "Uma marca em forma de cone, com vértice para cima",
+   "c": "Uma marca em forma de losango",
+   "d": "Uma marca em forma de cone, com vértice para baixo",
+   "e": "Uma marca em forma de esfera"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm3-007",
+  "tema": "balizamento",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Na sinalização fluvial, entende-se por margem esquerda a margem:",
+  "alternativas": {
+   "a": "Situada a bombordo da embarcação",
+   "b": "Situada do lado direito do fluxo da corrente",
+   "c": "Situada do lado esquerdo de quem sobe o rio",
+   "d": "Situada do lado esquerdo de quem desce o rio",
+   "e": "Situada a boreste da embarcação"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm3-012",
+  "tema": "ripeam",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Se eu avistar uma outra embarcação e tiver certeza de que está havendo risco de abalroamento, a seguinte situação está sendo apresentada:",
+  "alternativas": {
+   "a": "Marcação variando e distância diminuindo",
+   "b": "Marcação constante e distância aumentando",
+   "c": "Marcação constante e distância diminuindo",
+   "d": "Marcação variando e distância constante",
+   "e": "Marcação variando e distância aumentando"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm3-013",
+  "tema": "incendio",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Os incêndios que envolvem materiais fibrosos ou sólidos que deixam como resíduos brasas ou cinzas são denominados:",
+  "alternativas": {
+   "a": "Incêndio classe \"B\"",
+   "b": "Incêndio classe \"A\"",
+   "c": "Incêndio classe \"C\"",
+   "d": "Incêndio classe \"D\"",
+   "e": "Incêndio classe \"R\""
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm3-015",
+  "tema": "socorros",
+  "fonte": "simu 3.pdf",
+  "enunciado": "A condição na qual o corpo humano perde calor mais rapidamente do que pode ser produzido chama-se:",
+  "alternativas": {
+   "a": "Hemorragia",
+   "b": "Choque",
+   "c": "Hiperglicemia",
+   "d": "Insolação",
+   "e": "Hipotermia"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm3-020",
+  "tema": "incendio",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Extintores utilizados em incêndios classe \"D\" são identificados por meio de:",
+  "alternativas": {
+   "a": "Um quadrado vermelho",
+   "b": "Triângulo amarelo",
+   "c": "Uma estrela amarela",
+   "d": "Um círculo azul",
+   "e": "Um triângulo verde"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm3-022",
+  "tema": "legislacao",
+  "fonte": "simu 3.pdf",
+  "enunciado": "A não existência de extintores a bordo de uma lancha ou a existência de extintores vencidos acarretará:",
+  "alternativas": {
+   "a": "Em nenhuma medida administrativa",
+   "b": "Multa para o comandante do barco e interrupção da singradura",
+   "c": "Repreensão para o comandante da embarcação",
+   "d": "Suspensão da carteira de habilitação do comandante",
+   "e": "Apreensão da embarcação"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm3-023",
+  "tema": "ripeam",
+  "fonte": "simu 3.pdf",
+  "enunciado": "De acordo com Regulamento Internacional para Evitar Abalroamento no Mar (RIPEAM), as luzes de bordos, verde a boreste e encarnada a bombordo, podem ser vistas num ângulo de?",
+  "alternativas": {
+   "a": "122,5º a partir da popa",
+   "b": "102,5º a partir da popa",
+   "c": "112,5º a partir da proa",
+   "d": "135,5º a partir da popa",
+   "e": "132,5º a partir da proa"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm3-024",
+  "tema": "legislacao",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Ao constatar qualquer irregularidade nos sinais náuticos ou auxílios à navegação, qual deve ser a atitude do navegante?",
+  "alternativas": {
+   "a": "Comparar com os últimos Avisos aos Navegantes",
+   "b": "Informar o fato à prefeitura da cidade mais próxima",
+   "c": "Tentar reparar ou reposicionar o sinal",
+   "d": "Não agir, pois não tem competência sobre o assunto, que é da Capitania dos Portos",
+   "e": "Informar o fato ao Agente da Autoridade Marítima local"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm3-025",
+  "tema": "incendio",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Assinale qual das alternativas abaixo está correta:",
+  "alternativas": {
+   "a": "A espuma não pode ser usada para combater fogo na gasolina pois é muito corrosiva",
+   "b": "Não podemos usar água para combater fogo na gasolina pois a temperatura de ignição da gasolina é inferior à temperatura da água",
+   "c": "A espuma combate o fogo na gasolina por resfriamento pois é muito gelada",
+   "d": "A água do mar dissolve a gasolina e se mistura a ela rapidamente, apagando o incêndio",
+   "e": "Podemos usar água para combater o fogo na gasolina pois a água baixa a temperatura de ignição"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm3-026",
+  "tema": "legislacao",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Caso a embarcação seja flagrada sem a dotação completa de extintores de incêndios, além da interrupção da singradura ou impedimento de saída, quais serão as sanções que poderão ser aplicadas?",
+  "alternativas": {
+   "a": "Apreensão da embarcação",
+   "b": "Não há sanções administrativas, só comerciais",
+   "c": "Multa ou suspensão do Certificado de Habilitação de Amador",
+   "d": "Apreensão da embarcação e advertência",
+   "e": "Apreensão da embarcação e Certificado de Habilitação de Amador"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm3-028",
+  "tema": "sobrevivencia",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Dentre as alternativas abaixo, o único que precisa estar permanentemente com o colete salva-vidas vestido é o:",
+  "alternativas": {
+   "a": "Condutor da moto aquática",
+   "b": "Proeiro de qualquer embarcação de grande porte",
+   "c": "Comandante da lancha",
+   "d": "Cozinheiro da embarcação",
+   "e": "Passageiro de uma embarcação de médio porte"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm3-030",
+  "tema": "marinharia",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Em um barco com dois motores (dois eixos e dois hélices), qual será a tendência da proa se um dos hélices estiver numa rotação inferior ao outro?",
+  "alternativas": {
+   "a": "A proa irá ficar instável, variando",
+   "b": "A proa tenderá a seguir uma linha reta",
+   "c": "A proa tenderá a ir para o mesmo bordo do hélice que está com maior rotação",
+   "d": "Não haverá tendências na direção da proa",
+   "e": "A proa tenderá a ir para o mesmo bordo do hélice que está com menor rotação"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm3-032",
+  "tema": "legislacao",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Qual das atividades abaixo não pode ser praticada por um navegante amador?",
+  "alternativas": {
+   "a": "Reboque de kite-surf",
+   "b": "Pesca profissional",
+   "c": "Pesca amadora",
+   "d": "Apoio a regatas a vela",
+   "e": "Reboque de esqui aquático"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm3-034",
+  "tema": "navegacao",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Qual o mais aconselhável e mais rápido procedimento para se analisar e descobrir a profundidade de um local de fundeio?",
+  "alternativas": {
+   "a": "Consultando a carta 12.000",
+   "b": "Consultando o GPS",
+   "c": "Consultando o Aviso aos Navegantes",
+   "d": "Consultando o odômetro",
+   "e": "Consultando a carta náutica daquele local"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm3-036",
+  "tema": "legislacao",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Uma embarcação de esporte e recreio que deseja rebocar algo deverá ter a bordo:",
+  "alternativas": {
+   "a": "Uma pessoa habilitada somente",
+   "b": "Autorização especial para reboque de dispositivo de esporte e recreio",
+   "c": "Um profissional aquaviário para garantir a segurança do dispositivo de reboque",
+   "d": "Além de uma pessoa habilitada na condução da embarcação, outra para observar o dispositivo rebocado",
+   "e": "O material de reboque certificado pela Diretoria de Portos e Costa"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm3-039",
+  "tema": "legislacao",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Uma embarcação de esporte e/ou recreio deve ser registrada no Tribunal Marítimo sempre que sua Arqueação Bruta (AB) exceder a:",
+  "alternativas": {
+   "a": "100",
+   "b": "90",
+   "c": "120",
+   "d": "140",
+   "e": "80"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm3-040",
+  "tema": "ripeam",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Em que situação a embarcação que tem preferência poderá manobrar para evitar um abalroamento:",
+  "alternativas": {
+   "a": "Quando a outra não atender a fonia",
+   "b": "Quando o mar estiver calmo",
+   "c": "Quando a outra a quem cabe manobrar não o está fazendo apropriadamente",
+   "d": "Quando avistar a outra pelo seu través",
+   "e": "Quando avistar a outra por bombordo"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm4-005",
+  "tema": "ripeam",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Deverá ser considerada uma embarcação alcançando outra, toda embarcação que se aproximar de outra, vindo de uma direção de:",
+  "alternativas": {
+   "a": "Mais de 22,5º para ré do través dessa última",
+   "b": "Menos de 112,5º para ré do través dessa última",
+   "c": "Mais de 112,5º para ré do través dessa última",
+   "d": "Menos de 22,5º para ré do través dessa última",
+   "e": "Mais de 22,5º e menos de 112,5º para ré do través dessa última"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm4-006",
+  "tema": "incendio",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Comburente é todo elemento que, associando-se quimicamente ao combustível, é capaz de fazê-lo entrar em combustão. O comburente mais facilmente encontrado na natureza é o:",
+  "alternativas": {
+   "a": "Oxigênio",
+   "b": "Hidrogênio",
+   "c": "Gás carbônico",
+   "d": "Gás hélio",
+   "e": "Nitrogênio"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm4-007",
+  "tema": "sobrevivencia",
+  "fonte": "simu 4.pdf",
+  "enunciado": "As instruções para operar, manusear e lançar os dispositivos pirotécnicos (foguetes) e fumígeno estão contidas:",
+  "alternativas": {
+   "a": "Nos manuais",
+   "b": "Na RLESTA",
+   "c": "Nas embalagens dos mesmos",
+   "d": "Na LESTA",
+   "e": "Na NORMAM-03/DPC"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm4-008",
+  "tema": "socorros",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Qual a frequência ideal de compressão e descompressão do peito, na massagem cardíaca externa?",
+  "alternativas": {
+   "a": "69 vezes por minuto",
+   "b": "30 vezes por minuto",
+   "c": "60 vezes por minuto",
+   "d": "120 vezes por minuto",
+   "e": "50 vezes por minuto"
+  },
+  "correta": "e",
+  "revisar": true,
+  "nota": "Questão de material antigo (1996). Pela diretriz atual de RCP para leigos, comece pelas compressões torácicas no centro do peito, 100 a 120 por minuto (30 compressões : 2 ventilações se souber ventilar). Na prova, marque a resposta do gabarito."
+ },
+ {
+  "id": "sm4-009",
+  "tema": "sobrevivencia",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Hipotermia se dá:",
+  "alternativas": {
+   "a": "Somente em água fresca",
+   "b": "Somente em água quente",
+   "c": "Qualquer água que esfrie o suficiente para baixar a temperatura do corpo a menos de 35º centigrados",
+   "d": "Qualquer água",
+   "e": "Somente em água morna"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm4-010",
+  "tema": "ripeam",
+  "fonte": "simu 4.pdf",
+  "enunciado": "De acordo com Regulamento Internacional para Evitar Abalroamento no Mar (RIPEAM), quando fundeado à noite com minha lancha de nove metros de comprimento, além de exibir uma luz circular branca onde melhor possa ser vista, posso também nessa situação:",
+  "alternativas": {
+   "a": "Acender a luz encarnada a bombordo e verde a boreste",
+   "b": "Acender todas as luzes de mastro",
+   "c": "Iluminar todo convés principal",
+   "d": "Acender somente as luzes necessárias para pesca amadora",
+   "e": "Acender qualquer luz de navegação pois meu barco estará parado"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm4-011",
+  "tema": "ripeam",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Uma luz intermitente amarela cruzando o canal, à noite, poderá ser:",
+  "alternativas": {
+   "a": "Uma embarcação de colchão de ar (hovercraft)",
+   "b": "Uma embarcação dos serviços de praticagem do porto",
+   "c": "Uma embarcação de socorro e salvamento",
+   "d": "Um rebocador do porto se dirigindo para a manobra",
+   "e": "A lancha da Capitania dos Portos realizando Inspeção Naval"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm4-012",
+  "tema": "sobrevivencia",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Sabemos que os coletes salva-vidas são exigidos nas embarcações de esporte e recreio. Das alternativas abaixo, qual deverá, obrigatoriamente, estar usando (vestido) com o colete salva-vidas:",
+  "alternativas": {
+   "a": "Comandante das embarcações",
+   "b": "Somente o condutor da moto aquática",
+   "c": "Somente o passageiro da moto aquática",
+   "d": "Condutor e passageiro da moto aquática",
+   "e": "Todos os passageiros de embarcações de médio porte"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm4-013",
+  "tema": "legislacao",
+  "fonte": "simu 4.pdf",
+  "enunciado": "O Amador terá sua Carteira de Habilitação de Amador (CHA) cancelada, e será excluído do banco de dados da Marinha (SISAMA), sem prejuízo de outras penalidades previstas na legislação em vigor, quando for reincidente nas ações discriminadas abaixo, EXCETO:",
+  "alternativas": {
+   "a": "Entregar a condução da embarcação a pessoa habilitada",
+   "b": "Utilizar a embarcação de esporte e recreio, em atividades comerciais, para transporte de passageiros ou carga",
+   "c": "Utilizar a embarcação para prática de crime",
+   "d": "Conduzir a embarcação em estado de embriaguez alcoólica ou sob efeito de substância tóxica de qualquer natureza",
+   "e": "Entregar a condução da embarcação a pessoa não habilitada"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm4-014",
+  "tema": "socorros",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Na intoxicação por gases a pele assume a cor:",
+  "alternativas": {
+   "a": "Azulada",
+   "b": "Avermelhada",
+   "c": "Acinzentada",
+   "d": "Amarelada",
+   "e": "Esverdeada"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm4-016",
+  "tema": "ripeam",
+  "fonte": "simu 4.pdf",
+  "enunciado": "De acordo com o Regulamento Internacional para Evitar Abalroamento no Mar (RIPEAM), no meio a um forte nevoeiro uma embarcação detectou no radar a presença de outra embarcação navegando por ante a vante de seu través, com risco de abalroamento, mas constatou também que tem preferência sobre a embarcação detectada. Neste caso ela deverá:",
+  "alternativas": {
+   "a": "Soar um apito longo em intervalos não superiores a dois minutos e fazer contato rádio",
+   "b": "Soar um apito longo em intervalos não superiores a dois minutos e reduzir a velocidade ao mínimo que lhe permita manter seu rumo",
+   "c": "Soar dois apitos longo em intervalos não superiores a dois minutos e acender as luzes de navegação",
+   "d": "Soar um apito longo em intervalos não superiores a dois minutos e alterar seu rumo para bombordo",
+   "e": "Soar dois apitos longos em intervalos não superiores a dois minutos e manter seu rumo e velocidade"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm4-017",
+  "tema": "marinharia",
+  "fonte": "simu 4.pdf",
+  "enunciado": "A distância vertical entre o plano de flutuação para imersão máxima e a interseção da face superior do convés com a superfície exterior do casco, no plano transversal a meio navio, é definida como:",
+  "alternativas": {
+   "a": "Borda livre",
+   "b": "Pontal",
+   "c": "Comprimento",
+   "d": "Calado",
+   "e": "Boca"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm4-018",
+  "tema": "sobrevivencia",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Quando praticando navegação interior, em águas abrigadas, uma unidade de \"facho manual\" de luz vermelha será obrigatória somente para:",
+  "alternativas": {
+   "a": "Embarcações de médio porte",
+   "b": "Embarcações motorizadas",
+   "c": "Embarcações de grande porte",
+   "d": "Embarcações menores de 12 metros, exceto miúdas",
+   "e": "Embarcações miúdas"
+  },
+  "correta": "c",
+  "revisar": false,
+  "nota": "Conferida com a NORMAM-211 (2026): na navegação interior, só as embarcações de grande porte (24 m ou mais) levam um facho manual."
+ },
+ {
+  "id": "sm4-020",
+  "tema": "marinharia",
+  "fonte": "simu 4.pdf",
+  "enunciado": "É definido como sendo a distância horizontal entre os pontos extremos da proa a popa de uma embarcação:",
+  "alternativas": {
+   "a": "Comprimento da embarcação",
+   "b": "Convés principal",
+   "c": "Convés de borda livre",
+   "d": "Borda livre",
+   "e": "Pontal"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm4-021",
+  "tema": "legislacao",
+  "fonte": "simu 4.pdf",
+  "enunciado": "A Lei Federal 9.537/97 – Lei de Segurança do Tráfego Aquaviário, foi regulamentada pelo (a):",
+  "alternativas": {
+   "a": "Regulamento do Tráfego Marítimo – RTM",
+   "b": "NORMAM-03",
+   "c": "Decreto 2.596/98 RLESTA",
+   "d": "NORMAM-07",
+   "e": "NORMAM-13"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm4-023",
+  "tema": "incendio",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Se for utilizado em ambientes fechados e de pequeno volume, em qual dos tipos de agentes extintores listados abaixo devemos ter cuidado quanto a uma eventual sufocação?",
+  "alternativas": {
+   "a": "Espuma química",
+   "b": "Espuma mecânica",
+   "c": "Pó químico",
+   "d": "Água",
+   "e": "Gás carbônico"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm4-024",
+  "tema": "sobrevivencia",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Os coletes salva-vidas infláveis devem ser inflados:",
+  "alternativas": {
+   "a": "Ao iniciar a viagem",
+   "b": "Quando já dentro da água",
+   "c": "Somente depois que entrar na balsa",
+   "d": "Antes de abandonar a embarcação",
+   "e": "Antes de pular na água"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sm4-025",
+  "tema": "legislacao",
+  "fonte": "simu 4.pdf",
+  "enunciado": "De acordo com a RLESTA, a navegação realizada exclusivamente nos portos e terminais aquaviários para atendimento de embarcações e instalações portuárias é classificada como:",
+  "alternativas": {
+   "a": "Praticagem",
+   "b": "Interior",
+   "c": "Apoio portuário",
+   "d": "Apoio marítimo",
+   "e": "Abrigada"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm4-026",
+  "tema": "balizamento",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Descreva o RACON e esclareça qual é a sua finalidade:",
+  "alternativas": {
+   "a": "É um auxílio à navegação radar ativo",
+   "b": "É um auxílio à navegação radar interior",
+   "c": "É um auxílio à navegação sonar",
+   "d": "É o mesmo que sextante",
+   "e": "Equipamento usado em conjunto com o prumo de mão"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm4-029",
+  "tema": "legislacao",
+  "fonte": "simu 4.pdf",
+  "enunciado": "As embarcações brasileiras, de esporte e/ou recreio, o horário que a Bandeira Nacional deverá ser içada na popa das embarcações (exceto as miúdas), será:",
+  "alternativas": {
+   "a": "Juntamente com o embandeiramento de grande gala, nos dias previstos na NORMAM",
+   "b": "Em porto estrangeiro, entre 08:00 horas ao pôr do sol",
+   "c": "Em porto nacional, das 08:00 horas ao pôr do sol",
+   "d": "Nas entradas e saídas dos portos, depois do pôr do sol",
+   "e": "Sempre em qualquer situação"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm4-030",
+  "tema": "navegacao",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Qual é o movimento da brisa marítima e brisa terrestre e em que horário?",
+  "alternativas": {
+   "a": "Brisa marítima do mar para terra, a tarde e brisa terrestre da terra para o mar, pela manhã",
+   "b": "Brisa marítima do mar para terra, a tarde e brisa terrestre da terra para o mar, à noite",
+   "c": "Brisa marítima da terra para o mar, pela manhã e brisa terrestre do mar para terra, à noite",
+   "d": "Brisa marítima, a circulação do ar, na costa, à tarde e início da noite e brisa terrestre, a circulação do ar, no litoral, pela madrugada e durante a manhã",
+   "e": "Brisa marítima do mar para terra, a noite e brisa terrestre da terra para o mar, pela manhã"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm4-031",
+  "tema": "legislacao",
+  "fonte": "simu 4.pdf",
+  "enunciado": "O proprietário de uma embarcação foi multado e não concordou com a infração, e fez um pedido de reconsideração, quantos dias de prazo ele tem para fazer este pedido a Autoridade Marítima?",
+  "alternativas": {
+   "a": "30 dias",
+   "b": "10 dias úteis",
+   "c": "5 dias úteis",
+   "d": "15 dias úteis",
+   "e": "120 dias"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm4-032",
+  "tema": "ripeam",
+  "fonte": "simu 4.pdf",
+  "enunciado": "De acordo com o RIPEAM, as luzes de navegação obrigatórias para uma embarcação de mais de 50 metros de comprimento são:",
+  "alternativas": {
+   "a": "Uma luz branca a ré, luzes, verde a boreste e encarnada (vermelha) a bombordo",
+   "b": "Uma luz branca a vante, uma luz branca a ré, uma luz de alcançado branca, luzes verde e encarnada (vermelha), combinadas",
+   "c": "Uma luz branca no mastro de vante, uma luz branca no mastro de ré, mais alta que a de vante, uma luz de alcançado a ré, branca, luzes, verde a boreste e encarnada (vermelha) a bombordo",
+   "d": "Uma luz branca a vante, uma luz branca a ré, luzes, encarnada (vermelha) a boreste e verde a bombordo",
+   "e": "Uma luz branca a vante, uma luz alcançado branca, luzes verde e encarnada (vermelha), combinadas luzes, verde a boreste e encarnada (vermelha) a bombordo"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm4-033",
+  "tema": "marinharia",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Quando houver risco de mau tempo durante um fundeio, qual o procedimento em relação a amarra:",
+  "alternativas": {
+   "a": "Aumentar o peso da amarra e do ferro (âncora)",
+   "b": "Aumentar o calado da embarcação",
+   "c": "Diminuir o comprimento da amarra na água",
+   "d": "Aumentar o comprimento da amarra na água",
+   "e": "Dobrar a amarra – duas amarras na mesma âncora"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sm4-034",
+  "tema": "ripeam",
+  "fonte": "simu 4.pdf",
+  "enunciado": "De acordo com Regulamento Internacional para Evitar Abalroamento no Mar (RIPEAM), em uma situação de risco de abalroamento constatou-se que um dos barcos tem preferência. Sendo assim, o barco que tem preferência deverá em princípio:",
+  "alternativas": {
+   "a": "Diminuir a velocidade e deixar a outra embarcação passar",
+   "b": "Manobrar para bombordo",
+   "c": "Manter seu rumo e velocidade",
+   "d": "Manobrar para boreste",
+   "e": "Aumentar a velocidade"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm4-040",
+  "tema": "socorros",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Qual a frequência de sopros por minuto, numa respiração boca a boca:",
+  "alternativas": {
+   "a": "Na faixa de 20 a 30",
+   "b": "Na faixa de 5 a 10",
+   "c": "Na faixa de 10 a 15",
+   "d": "Na faixa de 15 a 20",
+   "e": "Na faixa de 10 a 16"
+  },
+  "correta": "c",
+  "revisar": true,
+  "nota": "Questão de material antigo (1996). Pela diretriz atual de RCP para leigos, comece pelas compressões torácicas no centro do peito, 100 a 120 por minuto (30 compressões : 2 ventilações se souber ventilar). Na prova, marque a resposta do gabarito."
  }
 ]

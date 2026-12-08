@@ -1,5 +1,5 @@
 // Service worker: funciona offline. Troque VERSAO ao publicar mudanças.
-const VERSAO = "arrais-v7";
+const VERSAO = "arrais-v8";
 const ARQUIVOS = ["./", "index.html", "css/style.css", "js/app.js", "js/curso.js", "js/widgets.js", "js/voz.js", "data/questoes.json", "config.json",
   "manifest.webmanifest", "img/icone.svg", "img/icone-192.png", "img/icone-512.png",
   "img/carta-pedra-perigosa.svg", "img/carta-boia-cega.svg"];

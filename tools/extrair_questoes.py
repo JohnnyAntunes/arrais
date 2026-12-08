@@ -298,6 +298,94 @@ def de_pdf_gabarito():
     return qs
 
 
+# simulados "simu N.pdf" (exportados de um app de simulado): sem gabarito escrito. A resposta vem dos destaques
+# desenhados na página: amarelo = resposta marcada pelo aluno; verde = resposta certa quando o aluno errou.
+SIMULADOS_DESTAQUE = [("simu 1.pdf", "sm1"), ("simu 2.pdf", "sm2"), ("simu 3.pdf", "sm3"), ("simu 4.pdf", "sm4")]
+RE_QD = re.compile(r"^(\d{1,2})\.\s+(?:\[[^\]]*\]\.?\s*)?(.*)$")
+# questões sem destaque e sem equivalente no banco: gabarito conferido pelo site (RIPEAM, NORMAM-211, apostilas)
+GABARITO_MANUAL = {
+    "sm1-002": "e", "sm1-003": "c", "sm1-008": "e", "sm1-011": "b", "sm1-012": "d", "sm1-015": "a", "sm1-017": "a",
+    "sm1-020": "d", "sm1-024": "c", "sm1-025": "a", "sm1-028": "c", "sm1-030": "d", "sm1-031": "e", "sm1-035": "b",
+    "sm1-036": "b", "sm2-015": "a", "sm2-016": "e", "sm4-015": "d",
+}
+# não entram: gabarito incerto
+DESCARTAR = {"sm1-034"}
+
+
+def de_pdf_destaque():
+    import fitz
+    qs = []
+    for nome, pref in SIMULADOS_DESTAQUE:
+        p = FONTE / nome
+        if not p.exists():
+            continue
+        perg, cur, alt = [], None, None
+        for pg in fitz.open(p):
+            hls = [(fitz.Rect(d["rect"]), "verde" if d["fill"][0] < 0.5 else "amarelo") for d in pg.get_drawings() if d.get("fill")]
+            for b in pg.get_text("dict")["blocks"]:
+                for l in b.get("lines", []):
+                    txt = "".join(s["text"] for s in l["spans"]).strip()
+                    if not txt:
+                        continue
+                    lr = fitz.Rect(l["bbox"])
+                    cor = next((c for r, c in hls if r.intersects(lr) and abs((r.y0 + r.y1) / 2 - (lr.y0 + lr.y1) / 2) < 6), None)
+                    m = RE_QD.match(txt)
+                    if m and (cur is None or int(m.group(1)) == cur["num"] + 1):
+                        cur = {"num": int(m.group(1)), "enun": m.group(2), "alts": {}, "cor": {}}; perg.append(cur); alt = None; continue
+                    m = RE_AG.match(txt)
+                    if m and cur is not None:
+                        alt = m.group(1); cur["alts"][alt] = m.group(2)
+                        if cor: cur["cor"][alt] = cor
+                        continue
+                    if cur is None:
+                        continue
+                    if alt:
+                        cur["alts"][alt] += " " + txt
+                        if cor: cur["cor"][alt] = cor
+                    else:
+                        cur["enun"] += " " + txt
+        for q in perg:
+            qid = f"{pref}-{q['num']:03d}"
+            if qid in DESCARTAR:
+                RELATORIO.append(f"{qid}: descartada (gabarito incerto)"); continue
+            if not q["alts"] and re.search("[\uf000-\uf8ff]", q["enun"]):  # alternativas em linha com marcadores
+                partes = [x.strip() for x in re.split("[\uf000-\uf8ff]", q["enun"])]
+                q["enun"], q["alts"] = partes[0], dict(zip("abcde", partes[1:]))
+            q["enun"] = re.sub(r"(?<=[:?])\s*(ok|errei)\s*$", "", limpa(q["enun"]), flags=re.I)
+            q["alts"] = {k: limpa(v) for k, v in q["alts"].items()}
+            if len(q["alts"]) < 2:
+                RELATORIO.append(f"{qid}: alternativas incompletas -> descartada"); continue
+            verdes = [k for k, c in q["cor"].items() if c == "verde"]
+            amarelas = [k for k, c in q["cor"].items() if c == "amarelo"]
+            letra = verdes[0] if len(verdes) == 1 else (amarelas[0] if len(amarelas) == 1 and not verdes else None)
+            letra = GABARITO_MANUAL.get(qid, letra)
+            qs.append({"id": qid, "tema": classifica(q["enun"] + " " + " ".join(q["alts"].values())), "fonte": nome,
+                       "enunciado": q["enun"], "alternativas": q["alts"], "correta": letra})
+        RELATORIO.append(f"{nome}: {len(perg)} questões lidas")
+    return qs
+
+
+def completa_gabarito(qs):
+    """Questão de simulado sem destaque: usa a resposta da mesma pergunta em outra fonte do banco."""
+    com = [o for o in qs if o["correta"]]
+    for q in qs:
+        if q["correta"]:
+            continue
+        ne = norm(q["enunciado"])
+        for o in com:
+            sm = difflib.SequenceMatcher(None, norm(o["enunciado"]), ne)
+            if sm.quick_ratio() < 0.85 or sm.ratio() < 0.85:
+                continue
+            certa = norm(o["alternativas"][o["correta"]])
+            melhor = max(q["alternativas"], key=lambda k: difflib.SequenceMatcher(None, norm(q["alternativas"][k]), certa).ratio())
+            if difflib.SequenceMatcher(None, norm(q["alternativas"][melhor]), certa).ratio() > 0.8:
+                q["correta"] = melhor; RELATORIO.append(f"{q['id']}: gabarito {melhor} tirado de {o['id']}"); break
+    sem = [q["id"] for q in qs if not q["correta"]]
+    for i in sem:
+        RELATORIO.append(f"{i}: sem gabarito -> descartada")
+    return [q for q in qs if q["correta"]]
+
+
 # termos que dependem de norma que mudou desde 1996-2002 -> marcar para revisão
 REVISAR_KW = ["portaria", "0026/94", "normam-03", "normam 03", "rtm", "regulamento para o tráfego marítimo", "decreto 87", "ministério da marinha",
               "dpem", "cruzeiros", "reais", "r$", "ufir", "inscrição", "tie", "título de inscrição", "carteira de habilitação", "validade", "renova"]
@@ -312,7 +400,7 @@ def deduplica(qs):
             orig.setdefault("tambem_em", []).append(q["fonte"])
             continue
         # simulados novos: também descarta quase-duplicatas (mesma pergunta com redação levemente diferente)
-        if q["id"].startswith("sa") and q["id"] not in NAO_FUNDIR:
+        if q["id"].startswith(("sa", "sm")) and q["id"] not in NAO_FUNDIR:
             ne, nc = norm(q["enunciado"]), norm(q["alternativas"][q["correta"]])
             parecida = next((o for o in finais if (o["id"] in QUASE_DUP.get(q["id"], ()) or
                              difflib.SequenceMatcher(None, norm(o["enunciado"]), ne).ratio() > 0.86) and
@@ -329,7 +417,7 @@ def deduplica(qs):
 # quase-duplicatas conferidas à mão que a similaridade automática não pega
 # parecidas no texto mas perguntas diferentes (cardinal sul x norte)
 NAO_FUNDIR = {"sa2-038"}
-QUASE_DUP = {"sa2-016": ("cap7-001",), "sa3-020": ("sa2-010",), "sa3-022": ("sa3-008",)}
+QUASE_DUP = {"sm1-008": ("cap3-041",), "sm2-028": ("sa2-009",), "sm3-008": ("s1-006",), "sm2-019": ("sa2-037",), "sm4-035": ("s2-023",), "sa2-016": ("cap7-001",), "sa3-020": ("sa2-010",), "sa3-022": ("sa3-008",)}
 
 
 # ajustes manuais de tema (revisados um a um) e de revisão
@@ -339,6 +427,10 @@ TEMA_MANUAL = {
     "s2-019": "ripeam", "s2-024": "navegacao", "s2-028": "marinharia", "s2-032": "socorros",
     "s3-022": "navegacao", "s3-024": "ripeam", "s4-007": "marinharia", "s4-009": "legislacao", "s4-010": "ripeam", "s4-019": "marinharia",
     "sa2-008": "socorros", "sa2-009": "legislacao", "sa2-024": "socorros", "sa2-018": "sobrevivencia", "sa2-034": "ripeam",
+    "sm2-001": "legislacao", "sm1-028": "marinharia", "sm2-025": "marinharia", "sm2-036": "navegacao", "sm2-023": "socorros",
+    "sm4-005": "ripeam", "sm4-040": "socorros", "sm3-023": "ripeam", "sm4-011": "ripeam", "sm1-015": "sobrevivencia", "sm2-026": "sobrevivencia",
+    "sm4-035": "legislacao", "sm3-007": "balizamento", "sm3-040": "ripeam", "sm4-007": "sobrevivencia", "sm3-036": "legislacao",
+    "sm3-032": "legislacao", "sm1-035": "ripeam", "sm4-029": "legislacao", "sm4-026": "balizamento", "sm2-028": "legislacao",
     "sa3-008": "legislacao", "sa3-022": "legislacao", "sa3-013": "marinharia", "sa3-037": "balizamento", "sa1-010": "legislacao",
 }
 REVISAR_MANUAL = {
@@ -369,6 +461,9 @@ REVISAR_MANUAL = {
     "s1-027": "Desatualizada: pela NORMAM-211 (2026), os pirotécnicos são obrigatórios em toda embarcação na navegação costeira (2 foguetes, 2 fachos e 2 fumígenos) e oceânica (4 de cada). Na interior, só as de grande porte (24 m ou mais) levam um facho manual.",
     "cap6-028": "Desatualizada: a questão segue a orientação antiga de afrouxar o torniquete de tempos em tempos. Hoje, depois de aplicado, o torniquete NÃO deve ser afrouxado até o atendimento médico; anote a hora da aplicação.",
     "cap8-002": "Questão confusa, de regulamento antigo (RTM): a alternativa marcada descreve um dever do tripulante com redação truncada. Não use como referência.",
+    "sm2-009": "Valores de multa antigos: hoje a multa segue a tabela do RLESTA atualizada (Decreto 2.596/98 e alterações) e os valores mudaram. O que continua valendo: trafegar em área reservada a banhistas dá multa ou suspensão da CHA.",
+    "sm2-038": "Desatualizada: pela NORMAM-211 atual, os documentos de porte obrigatório são o TIE (ou a PRPM, acima de 100 AB) e a CHA do condutor, com documento de identidade.",
+    "sm2-023": "Desatualizada: hoje NÃO se provoca vômito nem se dá nada para 'neutralizar' (e nada de líquido em ingestão de derivados de petróleo). Ligue para o CIATox (0800 722 6001) ou o SAMU (192) e siga a orientação.",
     "s1-021": "Pelo programa atual da prova (Anexo 5-A da NORMAM-211), o Arrais também estuda noções de estabilidade e o uso do GPS (GNSS). Hoje mais de uma alternativa está correta.",
 }
 # gabarito do simulado errado: letra correta e explicação
@@ -395,6 +490,8 @@ CONFERIDA = {
     "s1-031": "Correta também pela diretriz atual: as compressões são feitas na metade inferior do esterno, no centro do peito, 100 a 120 por minuto.",
     "s3-014": "Correta também pela diretriz atual: as compressões são feitas na metade inferior do esterno, no centro do peito, 100 a 120 por minuto.",
     "cap8-023": "Hoje: Veleiro a partir de 8 anos, com autorização dos pais e declaração do curso de vela feito em marina, clube, entidade náutica ou escola. A carteira é facultativa nos barcos miúdos a vela.",
+    "sm4-018": "Conferida com a NORMAM-211 (2026): na navegação interior, só as embarcações de grande porte (24 m ou mais) levam um facho manual.",
+    "sm2-017": "Definição do art. 2º da LESTA (Lei 9.537/97), ainda em vigor.",
     "cap8-010": "Hoje isso se faz pelo aviso de saída, entregue na marina, clube ou Capitania, ou pelo app NAVSEG da Marinha.",
 }
 
@@ -427,10 +524,11 @@ def corrige_texto(qs):
 
 
 def main():
-    qs = de_txt() + de_pdf() + de_pdf_gabarito()
+    qs = de_txt() + de_pdf() + de_pdf_gabarito() + de_pdf_destaque()
     faltou = corrige_texto(qs)
     if faltou:
         print("CORREÇÕES NÃO APLICADAS:", *faltou, sep="\n  ")
+    qs = completa_gabarito(qs)
     for q in qs:
         if q["id"] in CORRIGE_GABARITO:
             q["correta"] = CORRIGE_GABARITO[q["id"]][0]

@@ -1,7 +1,7 @@
-TOTAL: 483
-por fonte: {'cap 1.txt': 40, 'cap 2.txt': 40, 'cap 3.txt': 38, 'cap 4.txt': 20, 'cap 5.txt': 29, 'cap 6.txt': 30, 'cap 7.txt': 30, 'cap 8.txt': 28, 'anexo.txt': 32, 'S1.pdf': 36, 's2.pdf': 31, 's3.pdf': 26, 's4.pdf': 29, 'simulado-ARRAIS-AMADOR-1.pdf': 24, 'simulado-ARRAIS-AMADOR-2.pdf': 26, 'Simulado-3.pdf': 24}
-por tema: {'ripeam': 72, 'balizamento': 73, 'marinharia': 72, 'navegacao': 32, 'incendio': 65, 'socorros': 52, 'sobrevivencia': 50, 'legislacao': 67}
-marcadas p/ revisar: 43
+TOTAL: 573
+por fonte: {'cap 1.txt': 40, 'cap 2.txt': 40, 'cap 3.txt': 38, 'cap 4.txt': 20, 'cap 5.txt': 29, 'cap 6.txt': 30, 'cap 7.txt': 30, 'cap 8.txt': 28, 'anexo.txt': 32, 'S1.pdf': 36, 's2.pdf': 31, 's3.pdf': 26, 's4.pdf': 29, 'simulado-ARRAIS-AMADOR-1.pdf': 24, 'simulado-ARRAIS-AMADOR-2.pdf': 26, 'Simulado-3.pdf': 24, 'simu 1.pdf': 19, 'simu 2.pdf': 27, 'simu 3.pdf': 18, 'simu 4.pdf': 26}
+por tema: {'ripeam': 88, 'balizamento': 82, 'marinharia': 80, 'navegacao': 36, 'incendio': 75, 'socorros': 60, 'sobrevivencia': 63, 'legislacao': 89}
+marcadas p/ revisar: 48
 
 cap 5.txt q8: questão vazia ou incompleta -> descartada
 cap 8.txt q5: conteúdo fora de uso (Classificação fora de uso D - Alto-mar 3 - A vela j - Esp. e) -> descartada
@@ -10,6 +10,36 @@ s5.pdf: idêntico a S1.pdf -> ignorado
 simulado-ARRAIS-AMADOR-1.pdf: 40 questões lidas, gabarito com 40 itens
 simulado-ARRAIS-AMADOR-2.pdf: 40 questões lidas, gabarito com 40 itens
 Simulado-3.pdf: 40 questões lidas, gabarito com 40 itens
+sm1-034: descartada (gabarito incerto)
+simu 1.pdf: 40 questões lidas
+simu 2.pdf: 40 questões lidas
+simu 3.pdf: 40 questões lidas
+simu 4.pdf: 40 questões lidas
+sm1-001: gabarito e tirado de cap1-031
+sm1-004: gabarito d tirado de sa3-034
+sm1-005: gabarito d tirado de cap2-013
+sm1-006: gabarito c tirado de s1-006
+sm1-007: gabarito a tirado de cap2-006
+sm1-009: gabarito c tirado de cap2-007
+sm1-010: gabarito b tirado de cap2-008
+sm1-013: gabarito e tirado de cap7-018
+sm1-014: gabarito e tirado de cap7-024
+sm1-016: gabarito c tirado de cap8-010
+sm1-018: gabarito b tirado de s4-015
+sm1-019: gabarito e tirado de sm3-019
+sm1-021: gabarito d tirado de sa2-012
+sm1-022: gabarito c tirado de s2-033
+sm1-023: gabarito a tirado de sa1-039
+sm1-026: gabarito c tirado de sm2-029
+sm1-027: gabarito b tirado de s3-007
+sm1-029: gabarito c tirado de sm3-033
+sm1-032: gabarito b tirado de sm3-038
+sm1-033: gabarito c tirado de s1-038
+sm1-037: gabarito d tirado de cap7-017
+sm1-038: gabarito d tirado de s2-009
+sm1-039: gabarito c tirado de sm4-003
+sm1-040: gabarito a tirado de sm4-004
+sm2-014: gabarito d tirado de sm4-039
 sa1-003: quase igual a s4-003 -> fundida
 sa1-005: quase igual a cap7-023 -> fundida
 sa1-014: quase igual a s2-003 -> fundida
@@ -26,4 +56,33 @@ sa3-022: quase igual a sa3-008 -> fundida
 sa3-032: quase igual a s1-004 -> fundida
 sa3-036: quase igual a cap2-040 -> fundida
 sa3-038: quase igual a cap1-039 -> fundida
-duplicadas removidas: 84
+sm1-001: quase igual a cap1-031 -> fundida
+sm1-004: quase igual a sa3-034 -> fundida
+sm1-006: quase igual a s1-006 -> fundida
+sm1-008: quase igual a cap3-041 -> fundida
+sm1-016: quase igual a cap8-010 -> fundida
+sm1-021: quase igual a sa2-012 -> fundida
+sm1-023: quase igual a sa1-039 -> fundida
+sm1-037: quase igual a cap7-017 -> fundida
+sm1-038: quase igual a s2-009 -> fundida
+sm2-012: quase igual a cap6-025 -> fundida
+sm2-019: quase igual a sa2-037 -> fundida
+sm2-020: quase igual a cap6-024 -> fundida
+sm2-021: quase igual a s3-011 -> fundida
+sm2-022: quase igual a s2-025 -> fundida
+sm2-028: quase igual a sa2-009 -> fundida
+sm2-029: quase igual a sm1-026 -> fundida
+sm2-034: quase igual a s3-013 -> fundida
+sm2-039: quase igual a cap3-047 -> fundida
+sm3-003: quase igual a s3-008 -> fundida
+sm3-004: quase igual a cap1-028 -> fundida
+sm3-008: quase igual a s1-006 -> fundida
+sm3-014: quase igual a s3-019 -> fundida
+sm3-016: quase igual a cap7-008 -> fundida
+sm3-027: quase igual a s1-024 -> fundida
+sm4-001: quase igual a cap7-017 -> fundida
+sm4-022: quase igual a sa1-024 -> fundida
+sm4-035: quase igual a s2-023 -> fundida
+sm4-036: quase igual a cap1-013 -> fundida
+sm4-038: quase igual a cap7-004 -> fundida
+duplicadas removidas: 153
