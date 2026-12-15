@@ -1,0 +1,312 @@
+[
+ {
+  "nota": "Conferida com a NORMAM-211 (2026), item 2.10.2: naufrágio e abandono cancelam a inscrição.",
+  "id": "cap8-027",
+  "tema": "legislacao",
+  "fonte": "cap 8.txt",
+  "enunciado": "São duas situações, que geram o cancelamento da inscrição da embarcação:",
+  "alternativas": {
+   "a": "O nome igual ao de outra já inscrita e a sua apreensão",
+   "b": "O naufrágio e o abandono",
+   "c": "Sua apreensão e a morte de seu proprietário",
+   "d": "A morte de seu proprietário e a sua colisão, com morte acidental"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sa1-008",
+  "tema": "legislacao",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "A embarcação estrangeira que apresentar irregularidades representando ameaça de danos ao meio ambiente, a tripulação, a terceiros ou a segurança do tráfego aquaviário, pode ser ordenada a:",
+  "alternativas": {
+   "a": "Assinar um termo de responsabilidade",
+   "b": "Entrar em quarentena",
+   "c": "Sair das águas jurisdicionais",
+   "d": "Pagar uma multa estipulada pela autoridade marítima",
+   "e": "Repatriar a tripulação"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm3-039",
+  "tema": "legislacao",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Uma embarcação de esporte e/ou recreio deve ser registrada no Tribunal Marítimo sempre que sua Arqueação Bruta (AB) exceder a:",
+  "alternativas": {
+   "a": "100",
+   "b": "90",
+   "c": "120",
+   "d": "140",
+   "e": "80"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa1-020",
+  "tema": "ripeam",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "Embarcação menor que 50 metros de comprimento exibindo uma luz branca onde melhor possa ser vista, está:",
+  "alternativas": {
+   "a": "Fundeada",
+   "b": "Manobra restrita",
+   "c": "Com carga perigosa",
+   "d": "Navegando",
+   "e": "Sem governo"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sm4-010",
+  "tema": "ripeam",
+  "fonte": "simu 4.pdf",
+  "enunciado": "De acordo com Regulamento Internacional para Evitar Abalroamento no Mar (RIPEAM), quando fundeado à noite com minha lancha de nove metros de comprimento, além de exibir uma luz circular branca onde melhor possa ser vista, posso também nessa situação:",
+  "alternativas": {
+   "a": "Acender a luz encarnada a bombordo e verde a boreste",
+   "b": "Acender todas as luzes de mastro",
+   "c": "Iluminar todo convés principal",
+   "d": "Acender somente as luzes necessárias para pesca amadora",
+   "e": "Acender qualquer luz de navegação pois meu barco estará parado"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap1-014",
+  "tema": "ripeam",
+  "fonte": "cap 1.txt",
+  "enunciado": "Um apito curto significa:",
+  "alternativas": {
+   "a": "Estou dando atrás",
+   "b": "Estou guinando para boreste",
+   "c": "Estou guinando para bombordo",
+   "d": "Estou parando máquinas"
+  },
+  "correta": "b",
+  "tambem_em": [
+   "s2.pdf",
+   "simu 3.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap1-030",
+  "tema": "ripeam",
+  "fonte": "cap 1.txt",
+  "enunciado": "O apito curto tem duração de:",
+  "alternativas": {
+   "a": "2 segundos",
+   "b": "4 a 6 segundos",
+   "c": "1 minuto",
+   "d": "Aproximadamente 1 segundo"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "sa3-031",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "As boias do balizamento podem ser, quanto a apresentação de luzes:",
+  "alternativas": {
+   "a": "Azuis ou brancas",
+   "b": "Cegas ou luminosas",
+   "c": "Esféricas",
+   "d": "Sem marca de tope",
+   "e": "Amarelas"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "id": "sm2-016",
+  "tema": "balizamento",
+  "fonte": "simu 2.pdf",
+  "enunciado": "A sinalização de águas seguras significa:",
+  "alternativas": {
+   "a": "Águas sem circulação",
+   "b": "Águas policiadas",
+   "c": "Águas limítrofes",
+   "d": "Águas rasas",
+   "e": "Águas navegáveis"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "sa3-035",
+  "tema": "balizamento",
+  "fonte": "Simulado-3.pdf",
+  "enunciado": "Ao avistarmos uma baliza mostrando por nosso boreste um triângulo encarnado, significa que:",
+  "alternativas": {
+   "a": "Estamos subindo o rio",
+   "b": "Estamos descendo o rio",
+   "c": "Devemos parar",
+   "d": "Estamos diante de um perigo isolado",
+   "e": "Devemos mudar de margem"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap3-043",
+  "tema": "marinharia",
+  "fonte": "cap 3.txt",
+  "enunciado": "Devemos evitar fundear em área:",
+  "alternativas": {
+   "a": "Com pouca profundidade",
+   "b": "Com fundo de lama",
+   "c": "Com possibilidade de ventos e correntes",
+   "d": "Onde o espaço de giro da embarcação seja limitado"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap3-001",
+  "tema": "marinharia",
+  "fonte": "cap 3.txt",
+  "enunciado": "É um fator que não altera as condições de manobra da embarcação:",
+  "alternativas": {
+   "a": "Tipo de leme",
+   "b": "Condições do vento",
+   "c": "Temperatura da água",
+   "d": "Número de propulsores"
+  },
+  "correta": "c",
+  "tambem_em": [
+   "s2.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap3-011",
+  "tema": "marinharia",
+  "fonte": "cap 3.txt",
+  "enunciado": "Havendo corrente no local, que se vai atracar uma lancha, devemos aproveitar seu efeito e:",
+  "alternativas": {
+   "a": "Atracar a favor da corrente, para aproveitar seu efeito de encostar a embarcação ao cais",
+   "b": "Atracar com um cabo dizendo para vante e outro dizendo para ré",
+   "c": "Atracar contra a corrente, passando-se um cabo dizendo para vante e outro dizendo para ré",
+   "d": "Esperar a corrente cessar, para evitar seu efeito, que é prejudicial a manobra de atracação"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap5-017",
+  "tema": "incendio",
+  "fonte": "cap 5.txt",
+  "enunciado": "Para se utilizar o extintor de CO2 deve-se:",
+  "alternativas": {
+   "a": "Retirar o gatilho e apertar a trava de segurança",
+   "b": "Direcioná-lo contra as chamas, invertendo sua posição",
+   "c": "Pressionar o gatilho e dirigir o jato contra as chamas",
+   "d": "Retirar o pino de segurança, segurar o difusor e apertar o gatilho, direcionando o jato, para a base do fogo"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "s1-035",
+  "tema": "incendio",
+  "fonte": "S1.pdf",
+  "enunciado": "Que tipo de extintor é o mais indicado para o combate a um incêndio em equipamentos energizados?",
+  "alternativas": {
+   "a": "Espuma mecânica",
+   "b": "Gás carbônico",
+   "c": "Pó químico",
+   "d": "Espuma química",
+   "e": "Água"
+  },
+  "correta": "b",
+  "tambem_em": [
+   "s2.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm4-009",
+  "tema": "sobrevivencia",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Hipotermia se dá:",
+  "alternativas": {
+   "a": "Somente em água fresca",
+   "b": "Somente em água quente",
+   "c": "Qualquer água que esfrie o suficiente para baixar a temperatura do corpo a menos de 35º centigrados",
+   "d": "Qualquer água",
+   "e": "Somente em água morna"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap7-007",
+  "tema": "sobrevivencia",
+  "fonte": "cap 7.txt",
+  "enunciado": "O que deve ser amarrado na bóia circular, para facilitar o resgate de alguém, que caiu na água?",
+  "alternativas": {
+   "a": "Um cabo flutuante com alça de mão",
+   "b": "Uma retinida com pinha na ponta",
+   "c": "Um foguete pirotécnico",
+   "d": "Uma caixa de primeiros socorros"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
+  "id": "sa1-001",
+  "tema": "socorros",
+  "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
+  "enunciado": "A vítima de hemorragia deve ser aquecida para:",
+  "alternativas": {
+   "a": "Aumentar a pressão sanguínea",
+   "b": "Alimentar o calor",
+   "c": "Evitar sangramento",
+   "d": "Evitar o estado de choque",
+   "e": "Melhorar seu conforto"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap6-006",
+  "tema": "socorros",
+  "fonte": "cap 6.txt",
+  "enunciado": "Qual é o outro sintoma que acompanha a parada cardíaca?",
+  "alternativas": {
+   "a": "Palidez",
+   "b": "Abaixamento rápido da temperatura do corpo",
+   "c": "Menina dos olhos dilatada",
+   "d": "Ruborização da face"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm4-030",
+  "tema": "navegacao",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Qual é o movimento da brisa marítima e brisa terrestre e em que horário?",
+  "alternativas": {
+   "a": "Brisa marítima do mar para terra, a tarde e brisa terrestre da terra para o mar, pela manhã",
+   "b": "Brisa marítima do mar para terra, a tarde e brisa terrestre da terra para o mar, à noite",
+   "c": "Brisa marítima da terra para o mar, pela manhã e brisa terrestre do mar para terra, à noite",
+   "d": "Brisa marítima, a circulação do ar, na costa, à tarde e início da noite e brisa terrestre, a circulação do ar, no litoral, pela madrugada e durante a manhã",
+   "e": "Brisa marítima do mar para terra, a noite e brisa terrestre da terra para o mar, pela manhã"
+  },
+  "correta": "d",
+  "revisar": false
+ }
+]

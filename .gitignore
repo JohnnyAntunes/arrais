@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+supabase/questoes.sql
+supabase/.temp/
+# Banco completo: só no Supabase (plano pago). Não publique.
+data/questoes.json
+tools/questoes_prova.json
+tools/questoes_simulado6.json
+tools/questoes_video.json
+tools/relatorio_extracao.txt
