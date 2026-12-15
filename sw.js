@@ -1,5 +1,5 @@
 // Service worker: funciona offline. Troque VERSAO ao publicar mudanças.
-const VERSAO = "arrais-v38";
+const VERSAO = "arrais-v39";
 const ARQUIVOS = ["./", "index.html", "css/style.css", "js/app.js", "js/curso.js", "js/widgets.js", "js/figuras.js", "js/voz.js", "js/aprender.js", "js/checagem.js", "js/situacoes.js", "js/confusoes.js", "data/questoes-gratis.json", "js/plano.js", "config.json",
   "manifest.webmanifest", "img/icone.svg", "img/icone-192.png", "img/icone-512.png"];
 // Na instalação já baixa o site inteiro: depois da primeira visita, tudo funciona sem internet.
