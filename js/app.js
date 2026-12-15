@@ -790,7 +790,9 @@ function desempenho() {
 }
 
 /* ============================ PLANO (freemium) ============================ */
-function planoPagina() {
+function planoPagina(codigoUrl) {
+  // link com código (#/plano/CODIGO): guarda o código e limpa o endereço, para não reusar ao recarregar
+  if (codigoUrl) { Plano.codigoPendente(codigoUrl); history.replaceState(null, "", location.pathname + "#/plano"); }
   const P = Plano.P, nGratis = (CFG.plano?.gratis || []).length;
   const beneficios = `<ul class="plano-lista"><li>✅ <b>${CFG.plano?.total || Q.length} questões</b> comentadas (no grátis são ${nGratis})</li>
     <li>✅ <b>Prova oficial</b>: 40 questões, 2 horas, como na Marinha</li><li>✅ <b>Caíram na prova</b>: ${(CFG.caiu_na_prova || []).length} questões que alunos contaram ter caído</li>
@@ -798,18 +800,22 @@ function planoPagina() {
     <li>✅ <b>Perguntas e flashcards do curso</b>: teste rápido em cada lição, situações reais e mini-quiz</li>
     <li>✅ Revisão inteligente e caderno de erros com o banco inteiro</li><li>✅ Funciona sem internet depois de baixado</li></ul>`;
   if (!P.ativo) { main.innerHTML = `<h1>⭐ Plano</h1><div class="card"><p>O site está todo aberto: aproveite! 😊</p></div>`; return; }
-  const fmt = (d) => d.toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
+  // acesso curto (código de teste): mostra também a hora
+  const fmt = (d) => d - Date.now() < 3 * DIA ? d.toLocaleString("pt-BR", { day: "2-digit", month: "long", hour: "2-digit", minute: "2-digit" }) : d.toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
+  const pend = Plano.codigoPendente();
+  const codigoHTML = (titulo) => `<div class="card" id="cxCodigo"><h2>${titulo}</h2>${Plano.logado() ? `<p class="muted">Código de cortesia ou de teste: digite e toque em Usar.</p>` : `<p class="muted">Entre com seu e-mail acima. O código fica guardado e é usado assim que você entrar.</p>`}
+      <div class="linha"><input id="codigo" placeholder="SEU-CODIGO" autocapitalize="characters" autocomplete="off" spellcheck="false" value="${esc(pend)}" style="max-width:220px;text-transform:uppercase"><button class="btn sec" id="usarCodigo">Usar código</button></div><p class="muted" id="msgCod"></p></div>`;
   let corpo;
   if (P.completo) corpo = `<div class="card plano-ok"><h2>✅ Você tem o plano completo</h2><p>Acesso liberado até <b>${fmt(P.expira)}</b>${P.email ? ` para <b>${esc(P.email)}</b>` : ""}.${P.offline ? " (sem internet: usando a cópia guardada no aparelho)" : ""}</p>
-      <p><a class="btn laranja" href="#/simulado">Ir para o simulado ▶</a></p><p><button class="btn sec pequeno" id="sair">Sair desta conta</button></p></div>`;
+      <p><a class="btn laranja" href="#/simulado">Ir para o simulado ▶</a></p><p><button class="btn sec pequeno" id="sair">Sair desta conta</button></p></div>${codigoHTML("🎟️ Tem um código?")}`;
   else if (!P.configurado) corpo = `<div class="card"><p>⚙️ O pagamento ainda está sendo configurado. Volte em breve!</p></div>`;
   else if (!Plano.logado()) corpo = `<div class="card"><h2>1. Entre com seu e-mail</h2><p class="muted">Você recebe um link para entrar, sem senha. Use o mesmo e-mail no celular e no computador.</p>
       <div class="campo"><input type="email" id="email" placeholder="seu@email.com" autocomplete="email" style="width:100%;max-width:340px"></div>
-      <button class="btn laranja" id="entrar">Receber link de acesso</button><p class="muted" id="msg"></p></div>`;
+      <button class="btn laranja" id="entrar">Receber link de acesso</button><p class="muted" id="msg"></p></div>${codigoHTML(pend ? "🎟️ Seu código está guardado" : "🎟️ Tem um código de cortesia ou de teste?")}`;
   else corpo = `<div class="card"><h2>2. Libere o plano completo</h2><p>${P.email ? `Conta: <b>${esc(P.email)}</b>. ` : ""}${P.expira ? `Seu acesso venceu em ${fmt(P.expira)}. ` : ""}Pagamento único de <b>${esc(P.preco)}</b>, com acesso por <b>${Math.round(P.dias / 30)} meses</b>. Pix ou cartão, pelo Mercado Pago.</p>
       <button class="btn laranja grande" id="pagar">Pagar e liberar ▶</button>
       <p class="muted" style="margin-top:12px">Já pagou? A liberação leva alguns segundos. <button class="btn sec pequeno" id="verificar">Verificar agora</button></p>
-      <p><button class="btn sec pequeno" id="sair">Sair desta conta</button></p><p class="muted" id="msg"></p></div>`;
+      <p><button class="btn sec pequeno" id="sair">Sair desta conta</button></p><p class="muted" id="msg"></p></div>${codigoHTML("🎟️ Ou use um código de cortesia ou de teste")}`;
   main.innerHTML = `<h1>⭐ Plano completo</h1>${P.erro ? `<div class="card" style="color:var(--err)">${esc(P.erro)}</div>` : ""}
     <div class="card"><p>A <b>matéria do curso é grátis</b>, com ${nGratis} questões fixas para treinar. O plano completo libera:</p>${beneficios}</div>${corpo}`;
   const msg = (t) => { const m = $("#msg"); if (m) m.textContent = t; };
@@ -819,6 +825,18 @@ function planoPagina() {
   });
   $("#pagar")?.addEventListener("click", async () => { msg("Abrindo o Mercado Pago…"); try { await Plano.pagar(); } catch (e) { msg(e.message); } });
   $("#verificar")?.addEventListener("click", () => location.reload());
+  const msgCod = (t) => { const m = $("#msgCod"); if (m) m.textContent = t; };
+  const usar = async (c) => {
+    if (!c) return toast("Digite o código");
+    if (!Plano.logado()) { Plano.codigoPendente(c); msgCod("Código guardado. Entre com seu e-mail acima para usá-lo."); return; }
+    msgCod("Conferindo o código…");
+    try { const d = await Plano.resgatar(c); msgCod(`✅ Código aceito! Acesso liberado até ${fmt(new Date(d.expira_em))}. Carregando…`); setTimeout(() => location.reload(), 1200); }
+    catch (e) { msgCod("❌ " + e.message); Plano.codigoPendente(null); }
+  };
+  $("#usarCodigo")?.addEventListener("click", () => usar($("#codigo").value.trim()));
+  $("#codigo")?.addEventListener("keydown", (e) => { if (e.key === "Enter") usar(e.target.value.trim()); });
+  // voltou do e-mail com um código guardado: usa sozinho
+  if (pend && Plano.logado() && P.configurado) usar(pend);
   $("#sair")?.addEventListener("click", async () => { await Plano.sair(); location.hash = "#/plano"; location.reload(); });
 }
 

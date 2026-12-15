@@ -72,6 +72,12 @@ Passe a **Project URL** e a chave **anon public**. Com elas:
 ## No dia a dia
 - **Banco mudou** (questão nova): o banco completo (`data/questoes.json` e os `tools/questoes_*.json`) fica só no seu computador, fora do GitHub. Rode `python tools/extrair_questoes.py`, depois `python tools/gerar_plano.py`, e cole o `supabase/questoes.sql` no SQL Editor de novo.
 - **Liberar alguém à mão** (cortesia, teste): use o comando que está no fim do `supabase/schema.sql`.
+- **Códigos de cortesia e de teste**: a pessoa digita o código na página do plano ou abre o link `https://johnnyantunes.github.io/arrais/#/plano/CODIGO`. Se ainda não entrou, o código fica guardado e é usado assim que ela entrar com o e-mail. Quem confere o código é o Supabase, pela função `resgatar_codigo`.
+  - **Cortesia** (`tipo 'cortesia'`): soma as horas ao acesso. 2160 h = 90 dias.
+  - **Teste** (`tipo 'teste'`): libera por algumas horas, por exemplo 24. Cada conta só usa **um** código de teste, e ele não encurta um acesso que já está valendo.
+  - Cada código tem limite de usos (`usos_max`) e, se quiser, uma data final (`valido_ate`).
+  - Os comandos para criar, desativar e ver os usos estão no fim do `supabase/schema.sql`.
+  - **Nunca escreva um código de verdade neste repositório**: ele é público. Para ver os códigos, use o SQL Editor.
 - **Ver quem pagou**: no Supabase, abra **Table Editor → pagamentos / acessos**.
 
 ## Limites e cuidados

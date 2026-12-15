@@ -86,3 +86,15 @@ export async function sair() {
 }
 
 export const logado = () => !!ler(K_AUTH);
+
+/* Códigos de cortesia e de teste: conferidos no Supabase (função resgatar_codigo). */
+const K_COD = "arrais.codigo";
+export const codigoPendente = (c) => (c === undefined ? ler(K_COD) || "" : grava(K_COD, c ? String(c).trim().toUpperCase() : null));
+export async function resgatar(codigo) {
+  const t = await token(); if (!t) throw new Error("Entre com seu e-mail primeiro");
+  const r = await rede(fetch(`${base()}/rest/v1/rpc/resgatar_codigo`, { method: "POST", headers: cab(t), body: JSON.stringify({ p_codigo: String(codigo).trim() }) }));
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok || !d.ok) throw new Error(d.erro || "Não foi possível usar o código");
+  grava(K_COD, null);
+  return d;
+}
