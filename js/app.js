@@ -79,9 +79,35 @@ const caiu = (q) => (CFG.caiu_na_prova || []).includes(q.id);
 // Plano grátis (freemium): estes modos ficam para o plano completo.
 const gratis = () => Plano.P.ativo && !Plano.P.completo;
 const totalBanco = () => (gratis() ? CFG.plano.total : Q.length);
-const MODOS_PAGOS = ["prova", "caiu"];
-const bloqueado = (k) => gratis() && MODOS_PAGOS.includes(k);
-const avisoGratis = () => gratis() ? `<div class="card plano-aviso"><b>⭐ Plano grátis:</b> o curso todo e ${Q.length} questões. <a href="#/plano">Desbloqueie as ${totalBanco()} questões, a prova oficial e as que caíram na prova →</a></div>` : "";
+// No grátis só existe a lista fixa de questões (config "plano.gratis", sempre a mesma ordem).
+// Todo modo que sorteia ou monta treino (tema, aleatório, prova, revisão...) é do plano completo.
+const bloqueado = (k) => gratis() && k !== "gratis";
+const listaGratis = () => (CFG.plano?.gratis || []).map((id) => QID[id]).filter(Boolean);
+const avisoGratis = () => gratis() ? `<div class="card plano-aviso"><b>⭐ Plano grátis:</b> a matéria do curso e ${Q.length} questões fixas. <a href="#/plano">Desbloqueie as ${totalBanco()} questões, os simulados, a prova oficial e as perguntas e flashcards do curso →</a></div>` : "";
+const trancadoHTML = (frase) => `<div class="card plano-aviso trancado-box">🔒 ${frase} <a href="#/plano">Ver o plano completo →</a></div>`;
+
+/* Anúncio do plano completo: aparece no grátis ao abrir o curso e as questões. */
+function anuncio(motivo) {
+  if (!gratis() || $("#anuncio")) return;
+  const pr = CFG.plano || {}, dias = pr.dias || 90, porDia = (parseFloat(String(pr.preco || "").replace(/[^\d,]/g, "").replace(",", ".")) / dias) || 0;
+  const el = document.createElement("div"); el.id = "anuncio"; el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", "Plano completo");
+  el.innerHTML = `<div class="anuncio-box"><span class="anuncio-tag">ANÚNCIO</span>
+    <div class="anuncio-topo">⭐</div><h2>Passe na prova de Arrais de primeira</h2>
+    ${motivo ? `<p class="anuncio-motivo">${esc(motivo)}</p>` : ""}
+    <ul class="plano-lista"><li>✅ <b>${pr.total || totalBanco()} questões</b> comentadas (no grátis são ${(pr.gratis || []).length})</li>
+      <li>✅ <b>Prova oficial</b> cronometrada: 40 questões, 2 horas</li><li>✅ <b>Caíram na prova</b>: as que alunos contaram ter caído</li>
+      <li>✅ <b>Perguntas e flashcards</b> em todas as lições do curso</li><li>✅ Revisão inteligente e caderno de erros</li></ul>
+    <p class="anuncio-preco"><b>${esc(pr.preco || "")}</b> por ${Math.round(dias / 30)} meses${porDia ? ` <small>(menos de R$ ${(Math.ceil(porDia * 100) / 100).toFixed(2).replace(".", ",")} por dia)</small>` : ""}</p>
+    <a class="btn laranja grande" href="#/plano" id="anuncioSim">Quero o plano completo ▶</a>
+    <button class="btn-link" id="anuncioNao" disabled>Continuar no grátis (3)</button></div>`;
+  document.body.append(el); document.body.classList.add("com-anuncio");
+  const fecha = () => { el.remove(); document.body.classList.remove("com-anuncio"); document.removeEventListener("keydown", esc_); };
+  const nao = $("#anuncioNao"); let s = 3;
+  const t = setInterval(() => { s--; if (s > 0) nao.textContent = `Continuar no grátis (${s})`; else { clearInterval(t); nao.disabled = false; nao.textContent = "Continuar no grátis"; } }, 1000);
+  const esc_ = (e) => { if (e.key === "Escape" && !nao.disabled) fecha(); };
+  document.addEventListener("keydown", esc_);
+  nao.addEventListener("click", fecha); $("#anuncioSim").addEventListener("click", () => { clearInterval(t); fecha(); });
+}
 const SELO_PROVA = `<span class="chip prova" title="Alunos contaram que esta questão caiu na prova real">🎯 caiu na prova</span>`;
 const pendentesRevisao = () => Q.filter((q) => { const s = S.stats[q.id]; return s && s.due <= Date.now() && (s.box < 3 || !s.ult); });
 const errosAtuais = () => Q.filter((q) => S.stats[q.id] && S.stats[q.id].ult === 0);
@@ -258,11 +284,16 @@ function avancarAuto() {
 
 /* ============================ roteador ============================ */
 const ROTAS = { plano: planoPagina, "": inicio, curso: cursoLista, modulo: modulo, glossario: glossario, tabelas: tabelas, flash: flashcards, simulado: simuladoConfig, quiz: quiz, resultado: resultado, desempenho: desempenho };
+let areaAnterior = null;
 function rota() {
   pararTimer();
   if (navLeitor) navLeitor = false; else pararLeitor();
   const [nome = "", ...args] = location.hash.replace(/^#\/?/, "").split("/");
   const fn = ROTAS[nome] || inicio;
+  // anúncio ao entrar no curso ou nas questões (vindo de outra área do site)
+  const area = { curso: "curso", modulo: "curso", glossario: "curso", tabelas: "curso", flash: "curso", simulado: "simulado" }[nome] || nome;
+  if (area !== areaAnterior && (area === "curso" || area === "simulado")) setTimeout(() => anuncio(), 300);
+  areaAnterior = area === "quiz" || area === "resultado" ? "simulado" : area;
   $$(".nav a").forEach((a) => a.classList.toggle("ativo", a.dataset.rota === ({ "": "inicio", modulo: "curso", glossario: "curso", tabelas: "curso", flash: "curso", quiz: "simulado", resultado: "simulado" }[nome] ?? nome)));
   fn(...args.map(decodeURIComponent));
   if (!location.hash.includes("#sec")) window.scrollTo(0, 0);
@@ -329,7 +360,7 @@ function inicio() {
     <div class="card" id="cardOffline" style="margin-top:16px"></div>`;
   pintaOffline();
   $$("[data-acao=revisao]").forEach((b) => b.addEventListener("click", () => iniciar({ modo: "revisao" })));
-  const modoDoDia = () => (pendentesRevisao().length ? "revisao" : "aleatorio");
+  const modoDoDia = () => (gratis() ? "gratis" : pendentesRevisao().length ? "revisao" : "aleatorio");
   $$("[data-acao=meta]").forEach((b) => b.addEventListener("click", () => { const n = feitasHoje() >= metaDia() ? 10 : metaDia() - feitasHoje(); iniciar({ modo: modoDoDia(), n: Math.max(5, n) }); }));
   $$("[data-acao=audio]").forEach((b) => b.addEventListener("click", () => iniciar({ modo: modoDoDia(), n: 20, auto: true })));
   $$("[data-treinar]").forEach((b) => b.addEventListener("click", () => iniciar({ modo: "tema", temas: [b.dataset.treinar], n: 10 })));
@@ -351,7 +382,7 @@ function cursoLista() {
     }).join("")}
     <a class="card mod-card" href="#/tabelas" style="--cor:#7b5ea7"><span class="ic">📋</span><h3>Tabelas para comparar</h3><p>Luzes, boias, apitos, extintores, coletes e distâncias lado a lado, com modo de se testar.</p></a>
     <a class="card mod-card" href="#/glossario" style="--cor:#5b6b82"><span class="ic">📖</span><h3>Glossário náutico</h3><p>Os termos de bordo, de A a Z, com busca e flashcards.</p></a>
-    <a class="card mod-card" href="#/flash/todos" style="--cor:#ff7a1a"><span class="ic">🃏</span><h3>Flashcards de macetes</h3><p>Todos os macetes do curso em cartões para memorizar.</p></a>
+    <a class="card mod-card" href="${gratis() ? "#/plano" : "#/flash/todos"}" style="--cor:#ff7a1a"><span class="ic">${gratis() ? "🔒" : "🃏"}</span><h3>Flashcards de macetes</h3><p>Todos os macetes do curso em cartões para memorizar.${gratis() ? ` <b class="trava">Plano completo</b>` : ""}</p></a>
     </div>`;
   $("#ouvirTudo")?.addEventListener("click", () => lerModulo(CURSO[0].id, 0));
 }
@@ -360,27 +391,35 @@ function modulo(id, secIr) {
   const i = CURSO.findIndex((m) => m.id === id), m = CURSO[i];
   if (!m) return cursoLista();
   const t = TEMAS[m.tema] || { icone: "🎓", nome: "" }, prox = CURSO[i + 1], ant = CURSO[i - 1];
+  const trava = gratis(); // no grátis: só a matéria; perguntas (teste rápido, situações, mini-quiz) e flashcards são do plano completo
   main.innerHTML = `
     <p><a href="#/curso">← Curso</a></p>
     <h1>${t.icone} ${esc(m.titulo)}</h1><p class="muted">${esc(m.resumo)}</p>
     ${Voz.suportado ? `<p><button class="btn laranja" data-ler="0">🔊 Ler em voz alta</button> <small class="muted">continua sozinho para o próximo módulo</small></p>` : ""}
     <div class="mod-layout">
       <aside class="toc card"><b>Neste módulo</b><ol>${m.secoes.map((s, k) => `<li class="${S.secoes[m.id + "/" + k] ? "feita" : ""}"><a href="#/modulo/${m.id}" data-ir="sec${k}">${esc(s.t)}</a></li>`).join("")}</ol>
-        ${m.tema ? `<a class="btn laranja pequeno" style="width:100%" href="javascript:void 0" data-mini>🎯 Mini-quiz</a>` : ""}
-        <a class="btn sec pequeno" style="width:100%;margin-top:8px" href="#/flash/${m.id}">🃏 Flashcards</a>
+        ${m.tema ? `<a class="btn laranja pequeno" style="width:100%" href="javascript:void 0" data-mini>${trava ? "🔒" : "🎯"} Mini-quiz</a>` : ""}
+        <a class="btn sec pequeno" style="width:100%;margin-top:8px" href="${trava ? "#/plano" : `#/flash/${m.id}`}">${trava ? "🔒" : "🃏"} Flashcards</a>
         ${GRUPOS.some((g) => g.tema === m.tema) ? `<a class="btn sec pequeno" style="width:100%;margin-top:8px" href="#/tabelas/${m.tema}">📋 Tabelas para comparar</a>` : ""}</aside>
       <div>
         ${m.secoes.map((s, k) => `<section class="card secao" id="sec${k}"><h2><span class="n">${k + 1}</span>${esc(s.t)}${Voz.suportado ? `<button class="btn-ouvir" data-ler="${k}" aria-label="Ouvir a partir desta seção" title="Ouvir a partir daqui">🔊</button>` : ""}</h2>${s.html}${s.lembre ? `<div class="lembre">${esc(s.lembre)}</div>` : ""}</section>`).join("")}
         <div class="card">
           <label class="switch"><input type="checkbox" id="chkEst" ${S.estudado[m.id] ? "checked" : ""}> <b>Marcar como estudado</b></label>
-          ${m.tema ? `<p>Teste agora com <b>${CFG.mini_quiz_questoes} questões</b> de ${esc(t.nome)}, com correção na hora.</p><button class="btn laranja" data-mini>🎯 Fazer mini-quiz</button>` : ""}
+          ${m.tema && !trava ? `<p>Teste agora com <b>${CFG.mini_quiz_questoes} questões</b> de ${esc(t.nome)}, com correção na hora.</p><button class="btn laranja" data-mini>🎯 Fazer mini-quiz</button>` : ""}
         </div>
+        ${trava && m.tema ? trancadoHTML(`<b>Teste rápido de cada lição, situações reais, mini-quiz e flashcards</b> deste módulo fazem parte do plano completo.`) : ""}
         <div class="linha" style="justify-content:space-between;margin-top:16px">
           ${ant ? `<a class="btn sec" href="#/modulo/${ant.id}">← ${esc(ant.titulo)}</a>` : "<span></span>"}
           ${prox ? `<a class="btn" href="#/modulo/${prox.id}">${esc(prox.titulo)} →</a>` : `<a class="btn" href="#/simulado">Ir para o simulado →</a>`}
         </div>
       </div>
     </div>`;
+  if (trava) {
+    // situações reais são perguntas: no grátis, um aviso no lugar; "tente antes de ver" e teste rápido não aparecem
+    $$('[data-widget="situacoes"]').forEach((el) => { el.removeAttribute("data-widget"); el.outerHTML = trancadoHTML(`<b>Situações reais</b> (o que você faz nesta cena?) fazem parte do plano completo.`); });
+    montarWidgets(main);
+    $$("[data-mini]").forEach((b) => b.addEventListener("click", () => anuncio("O mini-quiz do módulo faz parte do plano completo.")));
+  } else {
   montarWidgets(main);
   montarTentar(main);
   montarTestes(main, m, Q, {
@@ -389,11 +428,12 @@ function modulo(id, secIr) {
     registra: (id, ok) => { registra(id, ok); salvar(); },
     feito: (k) => { const c = m.id + "/" + k; if (!S.secoes[c]) { S.secoes[c] = Date.now(); salvar(); $$(".toc li")[k]?.classList.add("feita"); } },
   });
+  $$("[data-mini]").forEach((b) => b.addEventListener("click", () => iniciar({ modo: "mini", temas: [m.tema], n: CFG.mini_quiz_questoes, voltar: `#/modulo/${m.id}` })));
+  }
   if (secIr != null && $("#sec" + secIr)) setTimeout(() => $("#sec" + secIr).scrollIntoView({ block: "start" }), 0);
   $$("[data-ler]").forEach((b) => b.addEventListener("click", () => lerModulo(m.id, +b.dataset.ler)));
   $$("[data-ir]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); $("#" + a.dataset.ir).scrollIntoView({ behavior: "smooth" }); }));
   $("#chkEst").addEventListener("change", (e) => { S.estudado[m.id] = e.target.checked; salvar(); toast(e.target.checked ? "Módulo marcado como estudado ✓" : "Marcação removida"); });
-  $$("[data-mini]").forEach((b) => b.addEventListener("click", () => iniciar({ modo: "mini", temas: [m.tema], n: CFG.mini_quiz_questoes, voltar: `#/modulo/${m.id}` })));
 }
 
 /* ============================ TABELAS PARA COMPARAR ============================ */
@@ -409,7 +449,7 @@ function tabelas(tema) {
         <button class="btn-link" data-emb>embaralhar linhas</button></div>
       <div style="overflow-x:auto"><table class="tab"><thead><tr>${g.tabela.cab.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
         <tbody>${g.tabela.linhas.map((l) => `<tr>${l.map((c, j) => `<td data-col="${j}"><span class="v">${esc(c)}</span><button class="oculto" aria-label="Mostrar">?</button></td>`).join("")}</tr>`).join("")}</tbody></table></div>
-      ${n >= 3 ? `<p style="margin:10px 0 0"><button class="btn sec pequeno" data-treino="${g.id}">🔀 Treinar com ${Math.min(n, 15)} questões</button></p>` : ""}
+      ${n >= 3 || gratis() ? `<p style="margin:10px 0 0"><button class="btn sec pequeno" data-treino="${g.id}">${gratis() ? "🔒 Treinar com questões (plano completo)" : `🔀 Treinar com ${Math.min(n, 15)} questões`}</button></p>` : ""}
     </section>`; }).join("")}`;
   $$(".tabcomp").forEach((sec) => {
     sec.querySelectorAll("input[data-col]").forEach((c) => c.addEventListener("change", () => sec.querySelectorAll(`td[data-col="${c.dataset.col}"]`).forEach((td) => td.classList.toggle("esc", c.checked))));
@@ -422,13 +462,14 @@ function tabelas(tema) {
 function glossario() {
   main.innerHTML = `<p><a href="#/curso">← Curso</a></p><h1>📖 Glossário náutico</h1>
     <input class="busca" type="search" placeholder="Buscar termo…" aria-label="Buscar termo no glossário" id="gb">
-    <p><a class="btn sec pequeno" href="#/flash/glossario">🃏 Estudar com flashcards</a></p>
+    <p><a class="btn sec pequeno" href="${gratis() ? "#/plano" : "#/flash/glossario"}">${gratis() ? "🔒 Flashcards (plano completo)" : "🃏 Estudar com flashcards"}</a></p>
     <div class="glos" id="gl"></div>`;
   const pinta = (f = "") => { $("#gl").innerHTML = GLOSSARIO.filter(([a, b]) => norm(a + b).includes(norm(f))).sort().map(([a, b]) => `<div><b>${esc(a)}</b><br><span class="muted">${esc(b)}</span></div>`).join("") || `<p class="vazio">Nada encontrado.</p>`; };
   $("#gb").addEventListener("input", (e) => pinta(e.target.value)); pinta();
 }
 
 function flashcards(id) {
+  if (gratis()) { main.innerHTML = `<p><a href="#/curso">← Curso</a></p><h1>🃏 Flashcards</h1>${trancadoHTML("<b>Os flashcards</b> fazem parte do plano completo.")}`; anuncio("Os flashcards fazem parte do plano completo."); return; }
   let cartas;
   if (id === "glossario") cartas = GLOSSARIO.map(([a, b]) => [a, b]);
   else cartas = CURSO.filter((m) => id === "todos" || m.id === id).flatMap((m) => m.secoes.filter((s) => s.lembre).map((s) => [`${(TEMAS[m.tema] || { icone: "🎓" }).icone} ${s.t}`, s.lembre]));
@@ -451,6 +492,7 @@ function flashcards(id) {
 
 /* ============================ SIMULADO: configuração ============================ */
 const MODOS = {
+  gratis: { em: "📋", nome: "Questões grátis", desc: "Sempre as mesmas questões, na mesma ordem." },
   tema: { em: "🎯", nome: "Por tema", desc: "Escolha os assuntos e a quantidade." },
   aleatorio: { em: "🎲", nome: "Aleatório", desc: "Questões sorteadas de todo o banco." },
   caiu: { em: "🎯", nome: "Caíram na prova", desc: "Questões que alunos contaram ter caído na prova real." },
@@ -463,18 +505,21 @@ const MODOS = {
 let cfgModo = "tema";
 function simuladoConfig() {
   const p = CFG.prova;
-  if (bloqueado(cfgModo)) cfgModo = "tema";
+  if (bloqueado(cfgModo)) cfgModo = "gratis";
+  if (!gratis() && cfgModo === "gratis") cfgModo = "tema";
   main.innerHTML = `<h1>📝 Simulado</h1><p class="muted">Escolha o modo. Nos treinos a resposta aparece na hora, com explicação. Na prova, só no final.</p>${avisoGratis()}
-    <div class="modos">${Object.entries(MODOS).map(([k, m]) => `<button class="modo ${k === cfgModo ? "sel" : ""} ${bloqueado(k) ? "trancado" : ""}" data-m="${k}" aria-pressed="${k === cfgModo}"><span class="em">${bloqueado(k) ? "🔒" : m.em}</span><b>${m.nome}</b><small>${m.desc}${k === "revisao" ? ` <b>(${pendentesRevisao().length})</b>` : k === "erros" ? ` <b>(${errosAtuais().length})</b>` : k === "favoritas" ? ` <b>(${S.fav.length})</b>` : k === "caiu" ? ` <b>(${gratis() ? (CFG.caiu_na_prova || []).length : Q.filter(caiu).length})</b>` : ""}${bloqueado(k) ? `<br><b class="trava">Plano completo</b>` : ""}</small></button>`).join("")}</div>
+    <div class="modos">${Object.entries(MODOS).filter(([k]) => k !== "gratis" || gratis()).map(([k, m]) => `<button class="modo ${k === cfgModo ? "sel" : ""} ${bloqueado(k) ? "trancado" : ""}" data-m="${k}" aria-pressed="${k === cfgModo}"><span class="em">${bloqueado(k) ? "🔒" : m.em}</span><b>${m.nome}</b><small>${m.desc}${k === "revisao" ? ` <b>(${pendentesRevisao().length})</b>` : k === "erros" ? ` <b>(${errosAtuais().length})</b>` : k === "favoritas" ? ` <b>(${S.fav.length})</b>` : k === "caiu" ? ` <b>(${gratis() ? (CFG.caiu_na_prova || []).length : Q.filter(caiu).length})</b>` : ""}${bloqueado(k) ? `<br><b class="trava">Plano completo</b>` : ""}</small></button>`).join("")}</div>
     <div class="card" style="margin-top:16px" id="opc"></div>`;
-  $$(".modo").forEach((b) => b.addEventListener("click", () => { if (bloqueado(b.dataset.m)) { location.hash = "#/plano"; return; } cfgModo = b.dataset.m; simuladoConfig(); }));
+  $$(".modo").forEach((b) => b.addEventListener("click", () => { if (bloqueado(b.dataset.m)) { anuncio(`"${MODOS[b.dataset.m].nome}" faz parte do plano completo.`); return; } cfgModo = b.dataset.m; simuladoConfig(); }));
   const opc = $("#opc");
   const qtd = (max, def) => `<div class="campo"><label for="nq">Quantidade de questões: <span id="nqv">${Math.min(def, max)}</span></label><input type="range" id="nq" min="${Math.min(5, max)}" max="${Math.max(5, max)}" step="${max < 25 ? 1 : 5}" value="${Math.min(def, max)}"></div>`;
   const opcoes = `<div class="campo"><label class="switch"><input type="checkbox" id="ocR" ${S.ocultarRevisar ? "checked" : ""}> Ocultar questões de material antigo marcadas "⚠ revisar"</label></div>
     <div class="campo"><label class="switch"><input type="checkbox" id="emb" ${S.embaralhar ? "checked" : ""}> Embaralhar a ordem das alternativas</label></div>
     ${Voz.suportado ? `<div class="campo voz-opc"><label class="switch"><input type="checkbox" id="vauto" ${S.vozAuto ? "checked" : ""}> <span>🔊 <b>Modo automático com voz</b>: lê a pergunta e as alternativas, espera alguns segundos e revela a resposta com a explicação, passando sozinho para a próxima</span></label>
       <div id="vesp" ${S.vozAuto ? "" : "hidden"} style="margin-top:10px"><label for="vespR">Tempo para pensar: <b id="vespV">${S.vozEspera}</b> s</label><input type="range" id="vespR" min="2" max="20" value="${S.vozEspera}"></div></div>` : ""}`;
-  if (cfgModo === "tema") {
+  if (cfgModo === "gratis") {
+    opc.innerHTML = `<p>As <b>${listaGratis().length} questões do plano grátis</b>, sempre as mesmas e na mesma ordem, de todos os temas da prova. Com correção e explicação na hora.</p>${opcoes}<button class="btn laranja grande" id="ir">Começar ▶</button>`;
+  } else if (cfgModo === "tema") {
     opc.innerHTML = `<div class="campo"><span class="rot">Temas</span><div class="chips-sel">${Object.entries(TEMAS).map(([k, t]) => `<label><input type="checkbox" name="tm" value="${k}"><span>${t.icone} ${t.nome} <small class="muted">${Q.filter((q) => q.tema === k).length}</small></span></label>`).join("")}</div>
       <p><button class="btn sec pequeno" id="todos">Marcar todos</button></p></div>${qtd(60, 10)}${opcoes}<button class="btn laranja grande" id="ir">Começar ▶</button>`;
     $("#todos").addEventListener("click", () => $$("[name=tm]").forEach((c) => (c.checked = true)));
@@ -526,8 +571,11 @@ function selecionar(pool, n) {
   return pool.map((q) => [peso(q), q]).sort((a, b) => b[0] - a[0]).slice(0, n).map((x) => x[1]);
 }
 function iniciar({ modo, temas, grupos, n = 10, voltar, auto = false }) {
+  // no grátis nenhum modo sorteia questões: só a lista fixa
+  if (bloqueado(modo)) return anuncio("Este treino faz parte do plano completo.");
   let base = Q.filter((q) => !(S.ocultarRevisar && q.revisar)), qs, titulo, limite = 0;
-  if (modo === "tema" || modo === "mini") {
+  if (modo === "gratis") { qs = listaGratis(); titulo = "Questões grátis"; }
+  else if (modo === "tema" || modo === "mini") {
     qs = selecionar(base.filter((q) => temas.includes(q.tema)), n);
     titulo = modo === "mini" ? `Mini-quiz: ${TEMAS[temas[0]].nome}` : `Por tema: ${temas.map((t) => TEMAS[t].nome).join(", ")}`;
   } else if (modo === "aleatorio") { qs = embaralha(base).slice(0, n); titulo = "Simulado aleatório"; }
@@ -746,7 +794,9 @@ function planoPagina() {
   const P = Plano.P, nGratis = (CFG.plano?.gratis || []).length;
   const beneficios = `<ul class="plano-lista"><li>✅ <b>${CFG.plano?.total || Q.length} questões</b> comentadas (no grátis são ${nGratis})</li>
     <li>✅ <b>Prova oficial</b>: 40 questões, 2 horas, como na Marinha</li><li>✅ <b>Caíram na prova</b>: ${(CFG.caiu_na_prova || []).length} questões que alunos contaram ter caído</li>
-    <li>✅ Revisão inteligente, caderno de erros e assuntos que se confundem com o banco inteiro</li><li>✅ Funciona sem internet depois de baixado</li></ul>`;
+    <li>✅ Simulados por tema, aleatórios e de assuntos que se confundem</li>
+    <li>✅ <b>Perguntas e flashcards do curso</b>: teste rápido em cada lição, situações reais e mini-quiz</li>
+    <li>✅ Revisão inteligente e caderno de erros com o banco inteiro</li><li>✅ Funciona sem internet depois de baixado</li></ul>`;
   if (!P.ativo) { main.innerHTML = `<h1>⭐ Plano</h1><div class="card"><p>O site está todo aberto: aproveite! 😊</p></div>`; return; }
   const fmt = (d) => d.toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
   let corpo;
@@ -761,7 +811,7 @@ function planoPagina() {
       <p class="muted" style="margin-top:12px">Já pagou? A liberação leva alguns segundos. <button class="btn sec pequeno" id="verificar">Verificar agora</button></p>
       <p><button class="btn sec pequeno" id="sair">Sair desta conta</button></p><p class="muted" id="msg"></p></div>`;
   main.innerHTML = `<h1>⭐ Plano completo</h1>${P.erro ? `<div class="card" style="color:var(--err)">${esc(P.erro)}</div>` : ""}
-    <div class="card"><p>O <b>curso inteiro é grátis</b>, com ${nGratis} questões para treinar. O plano completo libera:</p>${beneficios}</div>${corpo}`;
+    <div class="card"><p>A <b>matéria do curso é grátis</b>, com ${nGratis} questões fixas para treinar. O plano completo libera:</p>${beneficios}</div>${corpo}`;
   const msg = (t) => { const m = $("#msg"); if (m) m.textContent = t; };
   $("#entrar")?.addEventListener("click", async () => {
     const email = $("#email").value.trim(); if (!/^\S+@\S+\.\S+$/.test(email)) return toast("Digite um e-mail válido");

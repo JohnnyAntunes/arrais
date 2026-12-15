@@ -330,3 +330,19 @@ body.sem-rede::before { content: "📴 Sem internet: o site continua funcionando
 .modo .trava { color: var(--laranja, #f28c28); }
 .plano-lista { list-style: none; padding: 0; } .plano-lista li { margin: .35em 0; }
 .plano-ok { border-left: 4px solid var(--ok, #2e9e5b); }
+
+/* Anúncio do plano completo (só no grátis) */
+#anuncio { position: fixed; inset: 0; z-index: 1000; background: rgba(6, 17, 32, .72); display: grid; place-items: center; padding: 16px; animation: anuncioEntra .25s ease-out; }
+#anuncio .anuncio-box { position: relative; background: var(--card, #fff); color: var(--tx); border-radius: 18px; max-width: 440px; width: 100%; padding: 26px 22px 18px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.35); border-top: 6px solid var(--laranja, #ff7a1a); max-height: 92vh; overflow-y: auto; }
+#anuncio .anuncio-tag { position: absolute; top: 10px; left: 12px; font-size: .68rem; letter-spacing: .08em; color: var(--mut); border: 1px solid currentColor; border-radius: 4px; padding: 1px 5px; }
+#anuncio .anuncio-topo { font-size: 2.4rem; line-height: 1; }
+#anuncio h2 { margin: 8px 0 6px; font-size: 1.3rem; }
+#anuncio .anuncio-motivo { margin: 0 0 6px; color: var(--laranja, #ff7a1a); font-weight: 600; }
+#anuncio .plano-lista { text-align: left; margin: 10px 0; }
+#anuncio .anuncio-preco { font-size: 1.15rem; margin: 10px 0 14px; }
+#anuncio .btn.grande { display: block; width: 100%; }
+#anuncio #anuncioNao { display: block; margin: 12px auto 0; }
+#anuncio #anuncioNao:disabled { opacity: .5; cursor: default; }
+body.com-anuncio { overflow: hidden; }
+.trancado-box { margin: 14px 0; }
+@keyframes anuncioEntra { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }

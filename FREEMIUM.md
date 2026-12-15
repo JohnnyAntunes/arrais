@@ -1,6 +1,6 @@
 # ArraisFácil: modelo freemium
 
-**O que é grátis:** o curso inteiro e 20 questões (lista `plano.gratis` no `config.json`).
+**O que é grátis:** a matéria do curso e 30 questões fixas (lista `plano.gratis` no `config.json`, sempre na mesma ordem, no modo "Questões grátis"). Todos os outros modos de simulado, as perguntas do curso (teste rápido, tente antes de ver, situações reais, mini-quiz) e os flashcards são do plano completo. No grátis, um anúncio do plano aparece ao entrar no curso e no simulado.
 
 **O que é pago:** as 604 questões, a prova oficial e o modo "Caíram na prova".
 - Pagamento único pelo Mercado Pago (Pix ou cartão).

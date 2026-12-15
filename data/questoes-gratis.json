@@ -45,6 +45,51 @@
   "revisar": false
  },
  {
+  "id": "s4-025",
+  "tema": "legislacao",
+  "fonte": "s4.pdf",
+  "enunciado": "Quantas horas de treinamento em embarcações de esporte e/ou recreio ou similares o interessado deverá comprovar para a habilitação na categoria de Arrais amador?",
+  "alternativas": {
+   "a": "3 horas",
+   "b": "6 horas",
+   "c": "7 horas",
+   "d": "10 horas",
+   "e": "20 horas"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap8-006",
+  "tema": "legislacao",
+  "fonte": "cap 8.txt",
+  "enunciado": "É passível de ocorrer interrupção de singradura quando:",
+  "alternativas": {
+   "a": "A embarcação estiver sem luzes e marcas, previstas no RIPEAM",
+   "b": "Trafegar em áreas de segurança",
+   "c": "Estiver com excesso de lotação",
+   "d": "Estiver em péssimo estado de conservação"
+  },
+  "correta": "c",
+  "revisar": false
+ },
+ {
+  "id": "sm3-032",
+  "tema": "legislacao",
+  "fonte": "simu 3.pdf",
+  "enunciado": "Qual das atividades abaixo não pode ser praticada por um navegante amador?",
+  "alternativas": {
+   "a": "Reboque de kite-surf",
+   "b": "Pesca profissional",
+   "c": "Pesca amadora",
+   "d": "Apoio a regatas a vela",
+   "e": "Reboque de esqui aquático"
+  },
+  "correta": "b",
+  "revisar": false
+ },
+ {
   "id": "sa1-020",
   "tema": "ripeam",
   "fonte": "simulado-ARRAIS-AMADOR-1.pdf",
@@ -109,6 +154,36 @@
   "revisar": false
  },
  {
+  "id": "s3-001",
+  "tema": "ripeam",
+  "fonte": "s3.pdf",
+  "enunciado": "De acordo com o regulamento Internacional para evitar abalroamentos no mar (RIPEAM), em uma ultrapassagem, realizada em segurança e com espaço suficiente para manobrar, a embarcação a ser ultrapassada deverá:",
+  "alternativas": {
+   "a": "Soar quatro apitos curtos",
+   "b": "Parar as máquinas e seguir só com o seguimento",
+   "c": "Diminuir a velocidade para ajudar na ultrapassagem",
+   "d": "Guinar um pouco para o bordo oposto ao que vai ser ultrapassada",
+   "e": "Manter seu rumo e velocidade"
+  },
+  "correta": "e",
+  "revisar": false
+ },
+ {
+  "id": "s2-015",
+  "tema": "ripeam",
+  "fonte": "s2.pdf",
+  "enunciado": "Termo \"em movimento\" se aplica a todas as embarcações que:",
+  "alternativas": {
+   "a": "Estão amarradas",
+   "b": "Estão encalhadas",
+   "c": "Estão fundeadas",
+   "d": "Não se encontram fundeadas, amarradas a terra ou encalhadas",
+   "e": "Estão atracadas"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
   "id": "sa3-031",
   "tema": "balizamento",
   "fonte": "Simulado-3.pdf",
@@ -151,6 +226,45 @@
    "e": "Devemos mudar de margem"
   },
   "correta": "a",
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap2-023",
+  "tema": "balizamento",
+  "fonte": "cap 2.txt",
+  "enunciado": "Uma bóia com cores brancas e encarnadas em faixas verticais, indica:",
+  "alternativas": {
+   "a": "Águas seguras",
+   "b": "Canal preferencial",
+   "c": "Limite lateral do canal",
+   "d": "Perigo isolado"
+  },
+  "correta": "a",
+  "tambem_em": [
+   "simulado-ARRAIS-AMADOR-2.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "s1-006",
+  "tema": "balizamento",
+  "fonte": "S1.pdf",
+  "enunciado": "A marca de tope de um sinal especial é:",
+  "alternativas": {
+   "a": "Um \"X\" branco",
+   "b": "Um \"X\" preto",
+   "c": "Um \"X\" amarelo",
+   "d": "Um \"E\" branco",
+   "e": "Um \"E\" amarelo"
+  },
+  "correta": "c",
+  "tambem_em": [
+   "s4.pdf",
+   "simulado-ARRAIS-AMADOR-2.pdf",
+   "simu 1.pdf",
+   "simu 3.pdf"
+  ],
   "revisar": false
  },
  {
@@ -202,6 +316,54 @@
   "revisar": false
  },
  {
+  "id": "s3-005",
+  "tema": "marinharia",
+  "fonte": "s3.pdf",
+  "enunciado": "Quando a embarcação é levada pelo vento, maré ou corrente, arrastando pelo fundo sua âncora, diz-se, em linguagem marinheira, que ela está:",
+  "alternativas": {
+   "a": "Agarrando",
+   "b": "Fundeando",
+   "c": "Garrando",
+   "d": "Unhando",
+   "e": "Arrastando"
+  },
+  "correta": "c",
+  "tambem_em": [
+   "Simulado-3.pdf"
+  ],
+  "revisar": false
+ },
+ {
+  "id": "sm4-030",
+  "tema": "navegacao",
+  "fonte": "simu 4.pdf",
+  "enunciado": "Qual é o movimento da brisa marítima e brisa terrestre e em que horário?",
+  "alternativas": {
+   "a": "Brisa marítima do mar para terra, a tarde e brisa terrestre da terra para o mar, pela manhã",
+   "b": "Brisa marítima do mar para terra, a tarde e brisa terrestre da terra para o mar, à noite",
+   "c": "Brisa marítima da terra para o mar, pela manhã e brisa terrestre do mar para terra, à noite",
+   "d": "Brisa marítima, a circulação do ar, na costa, à tarde e início da noite e brisa terrestre, a circulação do ar, no litoral, pela madrugada e durante a manhã",
+   "e": "Brisa marítima do mar para terra, a noite e brisa terrestre da terra para o mar, pela manhã"
+  },
+  "correta": "d",
+  "revisar": false
+ },
+ {
+  "id": "s3-030",
+  "tema": "navegacao",
+  "fonte": "s3.pdf",
+  "enunciado": "Quando citamos a expressão \"vento nordeste\" significa que o vento:",
+  "alternativas": {
+   "a": "Vem da direção nordeste",
+   "b": "Vem da direção norte e leste",
+   "c": "Vai para o norte",
+   "d": "Vai para a direção nordeste",
+   "e": "Vai para o sul"
+  },
+  "correta": "a",
+  "revisar": false
+ },
+ {
   "nota": null,
   "id": "cap5-017",
   "tema": "incendio",
@@ -232,6 +394,21 @@
   "tambem_em": [
    "s2.pdf"
   ],
+  "revisar": false
+ },
+ {
+  "nota": null,
+  "id": "cap5-020",
+  "tema": "incendio",
+  "fonte": "cap 5.txt",
+  "enunciado": "São cuidados que devemos ter com os extintores de CO2:",
+  "alternativas": {
+   "a": "Evitar dirigir o jato diretamente nas chamas para não agitá-las",
+   "b": "Evitar o contato direto do jato com a pele e os olhos",
+   "c": "Evitar utilizá-lo em equipamentos energizados e ter cuidado ao inverter sua posição",
+   "d": "Verificar o nível do agente extintor, abrindo sua tampa, e evitar segurar no difusor para não queimar a mão"
+  },
+  "correta": "b",
   "revisar": false
  },
  {
@@ -292,21 +469,6 @@
    "d": "Ruborização da face"
   },
   "correta": "c",
-  "revisar": false
- },
- {
-  "id": "sm4-030",
-  "tema": "navegacao",
-  "fonte": "simu 4.pdf",
-  "enunciado": "Qual é o movimento da brisa marítima e brisa terrestre e em que horário?",
-  "alternativas": {
-   "a": "Brisa marítima do mar para terra, a tarde e brisa terrestre da terra para o mar, pela manhã",
-   "b": "Brisa marítima do mar para terra, a tarde e brisa terrestre da terra para o mar, à noite",
-   "c": "Brisa marítima da terra para o mar, pela manhã e brisa terrestre do mar para terra, à noite",
-   "d": "Brisa marítima, a circulação do ar, na costa, à tarde e início da noite e brisa terrestre, a circulação do ar, no litoral, pela madrugada e durante a manhã",
-   "e": "Brisa marítima do mar para terra, a noite e brisa terrestre da terra para o mar, pela manhã"
-  },
-  "correta": "d",
   "revisar": false
  }
 ]
